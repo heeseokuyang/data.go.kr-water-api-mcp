@@ -1,0 +1,28 @@
+{
+  "id": "15056933",
+  "title": "경기도_부유쓰레기 수거처리 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056933/openapi.do",
+  "description": "이 데이터는 경기도 내에서 발생하는 부유쓰레기와 하수슬러지 등의 환경오염 유발물질의 수거 및 처리 현황을 연도별로 집계한 자료입니다. 제공 항목에는 쓰레기수거량, 수초수거량, 재활용수량, 소각 및 파분쇄량 등이 포함되어 있으며, 수질오염 및 폐기물 관리 현황을 파악할 수 있습니다. 수질환경 개선을 위한 정책 수립, 재활용 자원 관리, 환경오염 저감 대책 마련 등에 활용될 수 있습니다. 데이터는 Open API 형식으로 제공되며 XML 또는 JSON 포맷으로 접근 가능하고, 인증키를 이용해 연도별 데이터 조회가 가능합니다. 관련 AP",
+  "matched_keywords": [
+    "용수",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 107071,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_부유쓰레기 수거처리 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

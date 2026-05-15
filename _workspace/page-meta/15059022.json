@@ -1,0 +1,16 @@
+{
+  "id": "15059022",
+  "title": "국립생태원_습지평가 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B553084/ecoapi/SmldevalService/wms/getSmldevalWMS",
+    "http://apis.data.go.kr/B553084/ecoapi/SmldevalService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "좌표값, 이미지 너비 및 높이 등을 통해 지정한 범위에 대한 지도 이미지를 조회하는 습지평가 WMS조회 기능"
+  ],
+  "attachment_files": []
+}

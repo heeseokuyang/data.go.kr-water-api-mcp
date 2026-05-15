@@ -1,0 +1,564 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "ㅁ 개요 : 한국수자원공사 국가가뭄정보센터에서 제공하는 가뭄시 비상용수공급 자원 파악을 위한 수도 시설 정보입니다.\n\nㅁ제공속성\n- 수도시설이름 (wtwkNm)\n- 수도시설구분명 (fcltyDivNm)\n- 시설 주소 (baseAddr)\n- 시설용량(㎥/일) (fcltyCpcty)\n- <수도시설이 취수장인 경우 값 표출> 취수방식 (itkplItwtrMthNm)\n- <수도시설이 취수장인 경우 값 표출> 공급정수장 (fltpltNm)\n- <수도시설이 정수장인 경우 값 표출> 급수행정구역 (wspAreaNm)\n- 시설운영여부 (useYn)\n- <수도시설이 취수장인 경우 항목/값 표출> 취수원정보 (itplcInfo)\n- 시설관리기관명 (mgagcNm)\n- 담당자연락처 (chargerCttpc)\n- 일평균시설운영량(㎥/일) (dyrgOperSqty)\n- 일최대시설운영량(㎥/일) (deMaxOperSqty)",
+    "version": "1.0.0",
+    "title": "한국수자원공사_가뭄대응정보_수도시설 제원정보"
+  },
+  "host": "apis.data.go.kr/B500001/drghtWtwkBaseInfo_1",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/wtwkBaseListInfo_1": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "wtwkNm": {
+                              "type": "string",
+                              "description": "수도시설이름",
+                              "properties": {}
+                            },
+                            "fcltyDivNm": {
+                              "type": "string",
+                              "description": "수도시설구분명",
+                              "properties": {}
+                            },
+                            "baseAddr": {
+                              "type": "string",
+                              "description": "시설 주소",
+                              "properties": {}
+                            },
+                            "fcltyCpcty": {
+                              "type": "string",
+                              "description": "시설용량(㎥/일)",
+                              "properties": {}
+                            },
+                            "itkplItwtrMthNm": {
+                              "type": "string",
+                              "description": "<수도시설이 취수장인 경우 값 표출> 취수방식",
+                              "properties": {}
+                            },
+                            "fltpltNm": {
+                              "type": "string",
+                              "description": "<수도시설이 취수장인 경우 값 표출>  공급정수장",
+                              "properties": {}
+                            },
+                            "wspAreaNm": {
+                              "type": "string",
+                              "description": "<수도시설이 정수장인 경우 값 표출> 급수행정구역",
+                              "properties": {}
+                            },
+                            "useYn": {
+                              "type": "string",
+                              "description": "시설운영여부",
+                              "properties": {}
+                            },
+                            "itplcInfo": {
+                              "type": "string",
+                              "description": "<수도시설이 취수장인 경우 항목/값 표출> 취수원정보",
+                              "properties": {}
+                            },
+                            "mgagcNm": {
+                              "type": "string",
+                              "description": "시설관리기관명",
+                              "properties": {}
+                            },
+                            "chargerCttpc": {
+                              "type": "string",
+                              "description": "담당자연락처",
+                              "properties": {}
+                            },
+                            "dyrgOperSqty": {
+                              "type": "string",
+                              "description": "일평균시설운영량(㎥/일)",
+                              "properties": {}
+                            },
+                            "deMaxOperSqty": {
+                              "type": "string",
+                              "description": "일최대시설운영량(㎥/일)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "제원 정보 조회 서비스",
+        "description": "수도 시설 제원 정보 조회 서비스",
+        "operationId": "wtwkBaseListInfo_1",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "sigunCd",
+          "description": "시군코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "응답 결과 형태 : json, xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "wtwkBaseListInfo_1_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "wtwkNm": {
+                      "type": "string",
+                      "description": "수도시설이름"
+                    },
+                    "fcltyDivNm": {
+                      "type": "string",
+                      "description": "수도시설구분명"
+                    },
+                    "baseAddr": {
+                      "type": "string",
+                      "description": "시설 주소"
+                    },
+                    "fcltyCpcty": {
+                      "type": "string",
+                      "description": "시설용량(㎥/일)"
+                    },
+                    "itkplItwtrMthNm": {
+                      "type": "string",
+                      "description": "<수도시설이 취수장인 경우 값 표출> 취수방식"
+                    },
+                    "fltpltNm": {
+                      "type": "string",
+                      "description": "<수도시설이 취수장인 경우 값 표출>  공급정수장"
+                    },
+                    "wspAreaNm": {
+                      "type": "string",
+                      "description": "<수도시설이 정수장인 경우 값 표출> 급수행정구역"
+                    },
+                    "useYn": {
+                      "type": "string",
+                      "description": "시설운영여부"
+                    },
+                    "itplcInfo": {
+                      "type": "string",
+                      "description": "<수도시설이 취수장인 경우 항목/값 표출> 취수원정보"
+                    },
+                    "mgagcNm": {
+                      "type": "string",
+                      "description": "시설관리기관명"
+                    },
+                    "chargerCttpc": {
+                      "type": "string",
+                      "description": "담당자연락처"
+                    },
+                    "dyrgOperSqty": {
+                      "type": "string",
+                      "description": "일평균시설운영량(㎥/일)"
+                    },
+                    "deMaxOperSqty": {
+                      "type": "string",
+                      "description": "일최대시설운영량(㎥/일)"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.kwater.or.kr/openapi-data/service/pubd/drought/drghtWtwkBase/wtwkBaseList",
+      "oprtinNm": "제원 정보 조회 서비스",
+      "oprtinDc": "수도 시설 제원 정보 조회 서비스",
+      "gwSvcNm": "wtwkBaseListInfo_1",
+      "operationId": "wtwkBaseListInfo_1",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sigunCd",
+          "paramtrDc": "시군코드",
+          "paramtrBassValue": "11",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "응답 결과 형태 : json, xml",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/header",
+          "subDefNm": "header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/body",
+          "subDefNm": "body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/items",
+              "subDefNm": "items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/item",
+                  "subDefNm": "item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "wtwkNm",
+                      "paramtrDc": "수도시설이름",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fcltyDivNm",
+                      "paramtrDc": "수도시설구분명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "baseAddr",
+                      "paramtrDc": "시설 주소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fcltyCpcty",
+                      "paramtrDc": "시설용량(㎥/일)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "itkplItwtrMthNm",
+                      "paramtrDc": "<수도시설이 취수장인 경우 값 표출> 취수방식",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fltpltNm",
+                      "paramtrDc": "<수도시설이 취수장인 경우 값 표출>  공급정수장",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wspAreaNm",
+                      "paramtrDc": "<수도시설이 정수장인 경우 값 표출> 급수행정구역",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "useYn",
+                      "paramtrDc": "시설운영여부",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "itplcInfo",
+                      "paramtrDc": "<수도시설이 취수장인 경우 항목/값 표출> 취수원정보",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "mgagcNm",
+                      "paramtrDc": "시설관리기관명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "chargerCttpc",
+                      "paramtrDc": "담당자연락처",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dyrgOperSqty",
+                      "paramtrDc": "일평균시설운영량(㎥/일)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "deMaxOperSqty",
+                      "paramtrDc": "일최대시설운영량(㎥/일)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "15081073",
+  "title": "기후에너지환경부 국립환경과학원_수질 DB",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15081073/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/WaterQualityService/getRadioActiveMaterList",
+    "http://apis.data.go.kr/1480523/WaterQualityService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물이용연구과",
+    "관리부서 전화번호": "var telNo = \"0325608398\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "1111",
+    "키워드": "수질측정망,하천수,호소수",
+    "등록일": "2021-05-04",
+    "수정일": "2023-05-19",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "국립환경과학원_openAPI_활용가이드_수질DB.zip"
+  },
+  "operations": [
+    {
+      "name": "operation_1",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "99",
+          "required": "optional",
+          "sample": "-",
+          "desc": "서비스 키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호 (기본 값 : 1)"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수 (기본 값 : 10)"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "XML",
+          "desc": "결과형식(XML/JSON)"
+        },
+        {
+          "ko": "검색조건 기관",
+          "name": "ptNoList",
+          "size": "7",
+          "required": "optional",
+          "sample": "1003A05,1003A74",
+          "desc": "측정소 다건 검색시 콤마(,) 로 구분 (예시 : ptNoList=1003A05,1003A74 ) 물환경_코드_코드명 엑셀 파일 참조"
+        },
+        {
+          "ko": "검색조건 시작연도",
+          "name": "from_wmyr",
+          "size": "100",
+          "required": "optional",
+          "sample": "2014",
+          "desc": "검색조건 시작연도"
+        },
+        {
+          "ko": "검색조건 종료연도",
+          "name": "to_wmyr",
+          "size": "100",
+          "required": "optional",
+          "sample": "2015",
+          "desc": "검색조건 종료연도"
+        },
+        {
+          "ko": "검색조건 시작회차",
+          "name": "from_wmwk",
+          "size": "100",
+          "required": "optional",
+          "sample": "1",
+          "desc": "검색조건 시작회차"
+        },
+        {
+          "ko": "검색조건 종료회차",
+          "name": "to_wmwk",
+          "size": "100",
+          "required": "optional",
+          "sample": "2",
+          "desc": "검색조건 종료회차"
+        },
+        {
+          "ko": "검색조건 연도",
+          "name": "wmyrList",
+          "size": "100",
+          "required": "optional",
+          "sample": "2014,2015",
+          "desc": "측정년도 다건 검색시 콤마(,)로 구분 (예시 : wmyrList=2014,2015)"
+        },
+        {
+          "ko": "검색조건 회차",
+          "name": "wmwkList",
+          "size": "100",
+          "required": "optional",
+          "sample": "1,2",
+          "desc": "측정회차 다건 검색시 콤마(,)로 구분 (예시 : wmwkList=1,2)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "30",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "행번호",
+          "name": "rn",
+          "size": "1",
+          "required": "optional",
+          "sample": "1",
+          "desc": "행번호"
+        },
+        {
+          "ko": "조사지점코드",
+          "name": "ptNo",
+          "size": "9",
+          "required": "optional",
+          "sample": "1003A05",
+          "desc": "조사지점코드"
+        },
+        {
+          "ko": "조사지점명",
+          "name": "ptNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "영월2",
+          "desc": "조사지점명"
+        },
+        {
+          "ko": "채취일",
+          "name": "wmcymd",
+          "size": "10",
+          "required": "optional",
+          "sample": "2014.09.15",
+          "desc": "채취일"
+        },
+        {
+          "ko": "측정값 Cs-134(세슘)",
+          "name": "act1",
+          "size": "27",
+          "required": "optional",
+          "sample": "불검출",
+          "desc": "측정값 Cs-134(세슘)"
+        },
+        {
+          "ko": "측정값 Cs-137(세슘)",
+          "name": "act2",
+          "size": "27",
+          "required": "optional",
+          "sample": "불검출",
+          "desc": "측정값 Cs-137(세슘)"
+        },
+        {
+          "ko": "측정값 I-131(요드)",
+          "name": "act3",
+          "size": "27",
+          "required": "optional",
+          "sample": "불검출",
+          "desc": "측정값 I-131(요드)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

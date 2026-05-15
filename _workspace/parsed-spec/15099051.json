@@ -1,0 +1,282 @@
+{
+  "id": "15099051",
+  "title": "한국수자원공사_다기능보 운영 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099051/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/multiFunctionBarrierManagementpresentconditon/presentconditonlist",
+    "http://apis.data.go.kr/B500001/dam/multiFunctionBarrierManagementpresentconditon"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "68",
+    "키워드": "보,다기능보,보 운영,저수량,저수율",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_다기능보 운영 정보_v1.5.1.docx"
+  },
+  "operations": [
+    {
+      "name": "K-water에서 관리중인 다기능보 운영정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "전일(선택날짜 기준)",
+          "name": "tdate",
+          "size": "10",
+          "required": "required",
+          "sample": "2018-08-19",
+          "desc": "선택날짜 기준 전일날짜"
+        },
+        {
+          "ko": "전년도(선택날짜 기준)",
+          "name": "ldate",
+          "size": "10",
+          "required": "required",
+          "sample": "2017-08-20",
+          "desc": "선택날짜 기준 전년날짜"
+        },
+        {
+          "ko": "선택날짜",
+          "name": "vdate",
+          "size": "10",
+          "required": "required",
+          "sample": "2018-08-20",
+          "desc": "선택날짜"
+        },
+        {
+          "ko": "시간",
+          "name": "vtime",
+          "size": "2",
+          "required": "required",
+          "sample": "07",
+          "desc": "선택시간"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "16",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "현저수량",
+          "name": "rsvwtqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "2.31",
+          "desc": "현저수량(백만㎥)"
+        },
+        {
+          "ko": "저수율",
+          "name": "rsvwtrt",
+          "size": "20",
+          "required": "optional",
+          "sample": "14.9",
+          "desc": "저수율(%)"
+        },
+        {
+          "ko": "관리수위 저수량",
+          "name": "managewalrsvwtqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "15.5",
+          "desc": "관리수위 저수량(백만㎥)"
+        },
+        {
+          "ko": "수계",
+          "name": "suge",
+          "size": "30",
+          "required": "optional",
+          "sample": "금강",
+          "desc": "수계"
+        },
+        {
+          "ko": "보이름",
+          "name": "brrernm",
+          "size": "30",
+          "required": "optional",
+          "sample": "공주보",
+          "desc": "보이름"
+        },
+        {
+          "ko": "강우량 금일",
+          "name": "rf",
+          "size": "20",
+          "required": "optional",
+          "sample": "0",
+          "desc": "금일 강우량(mm)"
+        },
+        {
+          "ko": "강우량 전일",
+          "name": "prcptqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "전일 강우량(mm)"
+        },
+        {
+          "ko": "금년 누계강우량",
+          "name": "nowprcptqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "572.9",
+          "desc": "강우량 금년 누계(mm)"
+        },
+        {
+          "ko": "전년 누계강우량",
+          "name": "lastprcptqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "899.1",
+          "desc": "강우량 전년 누계(mm)"
+        },
+        {
+          "ko": "예년 누계강우량",
+          "name": "nyearprcptqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "689.9",
+          "desc": "강우량 예년 누계(mm)"
+        },
+        {
+          "ko": "전일 유입량",
+          "name": "inflowqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "38.1",
+          "desc": "전일 유입량(㎥/sec)"
+        },
+        {
+          "ko": "전일 방류량",
+          "name": "totdcwtrqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "38.2",
+          "desc": "전일 방류량 계(㎥/sec)"
+        },
+        {
+          "ko": "어도 방류량",
+          "name": "fishway",
+          "size": "20",
+          "required": "optional",
+          "sample": "0",
+          "desc": "어도 방류량(㎥/sec)"
+        },
+        {
+          "ko": "소수력 방류량",
+          "name": "dvlpdcwtrqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소수력 방류량(㎥/sec)"
+        },
+        {
+          "ko": "가동보 방류량",
+          "name": "spilldcwtrqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "38.2",
+          "desc": "가동보 방류량(㎥/sec)"
+        },
+        {
+          "ko": "고정보 방류량",
+          "name": "etcdcwtrqyone",
+          "size": "20",
+          "required": "optional",
+          "sample": "0",
+          "desc": "고정보 방류량(㎥/sec)"
+        },
+        {
+          "ko": "금일현재 수위",
+          "name": "lowlevel",
+          "size": "20",
+          "required": "optional",
+          "sample": "4.13",
+          "desc": "금일현재 수위(EL.m)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

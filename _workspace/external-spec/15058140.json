@@ -1,0 +1,27 @@
+{
+  "id": "15058140",
+  "title": "경기도_환경오염물질배출업소 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058140/openapi.do",
+  "description": "이 데이터는 경기도 내 시군별 환경오염물질 배출업소 현황을 제공하는 자료로, 각 사업장의 기본 정보와 관리 현황을 포함합니다. 주요 항목은 시군명, 사업장명, 업종명, 대표자명, 관할기관명, 폐수관리등급, 대기관리등급, 폐수종별구분명, 대기종별구분명, 소재지 주소(도로명·지번), 우편번호, WGS84 좌표(위도·경도) 등으로 구성됩니다. 데이터는 환경 관리와 관련된 오염물질 배출 업소의 분포 파악, 업종별 특성 분석, 환경 정책 수립 및 규제 근거 마련, 오염저감 시설 운영 현황 모니터링 등에 활용될 수 있습니다. 특히 폐수관리등급",
+  "matched_keywords": [
+    "폐수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 5057,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_환경오염물질배출업소 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

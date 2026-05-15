@@ -1,0 +1,16 @@
+{
+  "id": "15099046",
+  "title": "한국수자원공사_하수처리장 일일 수질",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/sewerage/waterQuality/day/daylist",
+    "http://apis.data.go.kr/B500001/sewerage/waterQuality"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "한국수자원공사에서 위탁 운영중인 하수처리장의 유입수 및 방류수의 일일 수질 조회 서비스"
+  ],
+  "attachment_files": []
+}

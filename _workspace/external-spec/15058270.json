@@ -1,0 +1,31 @@
+{
+  "id": "15058270",
+  "title": "경기도 하천 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058270/openapi.do",
+  "description": "이 데이터는 경기도 내 하천의 기점, 종점 및 지류에 대한 현황 정보를 제공합니다. 데이터에는 하천명, 하천등급, 기점위치 및 경계위치, 종점위치 및 경계위치, 하천지정일자, 하천고시일내역, 본류 및 지류명, 유로연장(km), 유역면적(㎢), 제방 정비·보강·신설 필요 구간 연장(km), 하천미수립구간 연장 등이 포함되어 있습니다. 경기도 하천의 관리와 유지보수, 하천 정비계획 수립, 수질관리, 홍수 예방 및 재해 대응, 수자원 개발 등에 활용할 수 있는 중요한 기초자료입니다. 또한 국가하천, 지방하천 등 하천등급에 따른 관리 체계",
+  "matched_keywords": [
+    "하천",
+    "수자원",
+    "수질",
+    "홍수",
+    "제방"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 7307,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도 하천 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "15074701",
+  "title": "전라남도_지역별 강우통계 데이터",
+  "org_nm": "전라남도",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15074701/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6460000/rainStatistic/getRainStatisticList",
+    "http://apis.data.go.kr/6460000/rainStatistic"
+  ],
+  "meta": {
+    "분류체계": "환경 - 자연",
+    "제공기관": "전라남도",
+    "관리부서명": "정책기획관실",
+    "관리부서 전화번호": "var telNo = \"0612862744\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "XML",
+    "활용신청": "52",
+    "키워드": "강우,지역별,강우통계,재난안전,대책본부,홍수대비,위기대응",
+    "등록일": "2020-12-21",
+    "수정일": "2025-07-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 심의승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서양식_전라남도지역별강우통계.docx"
+  },
+  "operations": [
+    {
+      "name": "전라남도 지역별 강우통계 데이터를 제공하는 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "지역선택",
+          "name": "searchArea",
+          "size": "100",
+          "required": "optional",
+          "sample": "4672",
+          "desc": "지역선택<4600:전라남도4685:목포시4613:여수시4615:순천시4617:나주시4623:광양시4671:담양군4672:곡성군4673:구례군4677:고흥군4678:보성군4679:화순군4680:장흥군4681:강진군4682:해남군4683:영암군4684:무안군4686:함평군4687:영광군4688:장성군4689:완도군4690:진도군4691:신안군>"
+        },
+        {
+          "ko": "조회년도",
+          "name": "searchYear",
+          "size": "10",
+          "required": "optional",
+          "sample": "2020",
+          "desc": "조회년도"
+        },
+        {
+          "ko": "페이지 크기",
+          "name": "pageSize",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "페이지 크기(기본10)"
+        },
+        {
+          "ko": "시작 페이지",
+          "name": "startPage",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "시작 페이지(기본1)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "쿼리페이지 시작점",
+          "name": "pageIndex",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "쿼리페이지 시작점"
+        },
+        {
+          "ko": "페이지 크기",
+          "name": "pageSize",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "페이지 크기"
+        },
+        {
+          "ko": "시작 페이지",
+          "name": "startPage",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "시작 페이지"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "10",
+          "required": "optional",
+          "sample": "3122",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "년도",
+          "name": "uyear",
+          "size": "50",
+          "required": "optional",
+          "sample": "2020",
+          "desc": "년도"
+        },
+        {
+          "ko": "월",
+          "name": "umonth",
+          "size": "50",
+          "required": "optional",
+          "sample": "01",
+          "desc": "월"
+        },
+        {
+          "ko": "측정위치",
+          "name": "recorderNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "학동",
+          "desc": "측정위치"
+        },
+        {
+          "ko": "지역명",
+          "name": "localNm",
+          "size": "10",
+          "required": "optional",
+          "sample": "여수시",
+          "desc": "지역명"
+        },
+        {
+          "ko": "통계값",
+          "name": "sumData",
+          "size": "10",
+          "required": "optional",
+          "sample": "83",
+          "desc": "통계값"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

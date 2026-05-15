@@ -1,0 +1,314 @@
+{
+  "id": "15099047",
+  "title": "한국수자원공사_용수댐 운영 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099047/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/waterDam/waterDamlist",
+    "http://apis.data.go.kr/B500001/dam/waterDam"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "57",
+    "키워드": "댐,용수댐,운영,저수량,저수율",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_용수댐 운영 정보_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "K-water에서 관리중인 용수댐 운영정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "전일(선택날짜 기준)",
+          "name": "tdate",
+          "size": "10",
+          "required": "optional",
+          "sample": "2018-08-19",
+          "desc": "선택날짜 기준 전일날짜"
+        },
+        {
+          "ko": "전년도(선택날짜 기준)",
+          "name": "ldate",
+          "size": "10",
+          "required": "optional",
+          "sample": "2017-08-20",
+          "desc": "선택날짜 기준 전년날짜"
+        },
+        {
+          "ko": "선택날짜",
+          "name": "vdate",
+          "size": "10",
+          "required": "optional",
+          "sample": "2018-08-20",
+          "desc": "선택날짜"
+        },
+        {
+          "ko": "조회시간",
+          "name": "vtime",
+          "size": "4",
+          "required": "optional",
+          "sample": "07",
+          "desc": "조회시간"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "14",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "전일 방류량(하천,관개)",
+          "name": "river",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "전일 방류량(하천,관개) (㎥/sec)"
+        },
+        {
+          "ko": "전일 방류량(생공용수)",
+          "name": "sangwater",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.025",
+          "desc": "전일 방류량(생공용수) (㎥/sec)"
+        },
+        {
+          "ko": "전일 방류량(여수로)",
+          "name": "spilldcwtrqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "전일 방류량(여수로) (㎥/sec)"
+        },
+        {
+          "ko": "수계",
+          "name": "suge",
+          "size": "30",
+          "required": "optional",
+          "sample": "낙동강",
+          "desc": "수계"
+        },
+        {
+          "ko": "전일누계(전년) 강우량",
+          "name": "thsyracmtlrf",
+          "size": "30",
+          "required": "optional",
+          "sample": "399.0",
+          "desc": "전일누계(전년) 강우량 (㎜)"
+        },
+        {
+          "ko": "전일 방류량(전체)",
+          "name": "total",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.025",
+          "desc": "전일 방류량(전체) (㎥/sec)"
+        },
+        {
+          "ko": "총저수량",
+          "name": "totrf",
+          "size": "30",
+          "required": "optional",
+          "sample": "2.636",
+          "desc": "총저수량 (백만㎥)"
+        },
+        {
+          "ko": "강우량(금일)",
+          "name": "zerosevenhourprcptqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "강우량(금일) (㎜)"
+        },
+        {
+          "ko": "댐이름",
+          "name": "damnm",
+          "size": "30",
+          "required": "optional",
+          "sample": "감포",
+          "desc": "댐이름"
+        },
+        {
+          "ko": "전일유입량",
+          "name": "inflowqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.025",
+          "desc": "전일유입량 (㎥/sec)"
+        },
+        {
+          "ko": "저수위(전년)",
+          "name": "lastlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "29.13",
+          "desc": "저수위(전년) (EL.m)"
+        },
+        {
+          "ko": "저수율(전년)",
+          "name": "lastrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "30.0",
+          "desc": "저수율(전년) (%)"
+        },
+        {
+          "ko": "용수공급계획",
+          "name": "lvlhindstryuswtrplan",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.052",
+          "desc": "용수공급계획 (㎥/sec)"
+        },
+        {
+          "ko": "저수위(현재)",
+          "name": "nowlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "33.71",
+          "desc": "저수위(현재) (EL.m)"
+        },
+        {
+          "ko": "현저수량",
+          "name": "nowrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "1.335",
+          "desc": "현저수량 (백만㎥)"
+        },
+        {
+          "ko": "저수율(현재)",
+          "name": "nowrsvwtqy2",
+          "size": "30",
+          "required": "optional",
+          "sample": "50.6",
+          "desc": "저수율(현재) (%)"
+        },
+        {
+          "ko": "전일누계(금년)강우량",
+          "name": "nowthsyracmtlrf",
+          "size": "30",
+          "required": "optional",
+          "sample": "783.0",
+          "desc": "전일누계(금년)강우량 (㎜)"
+        },
+        {
+          "ko": "전일누계(예년)강우량",
+          "name": "nyearavrgacmtlrf",
+          "size": "30",
+          "required": "optional",
+          "sample": "711.1",
+          "desc": "전일누계(예년)강우량 (㎜)"
+        },
+        {
+          "ko": "저수위(예년)",
+          "name": "nyearlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "35.95",
+          "desc": "저수위(예년) (EL.m)"
+        },
+        {
+          "ko": "저수율(예년)",
+          "name": "nyearrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "63.2",
+          "desc": "저수율(예년) (%)"
+        },
+        {
+          "ko": "강우량(전일)",
+          "name": "prcptqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "강우량(전일) (㎜)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

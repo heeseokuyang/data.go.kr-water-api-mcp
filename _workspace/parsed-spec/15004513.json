@@ -1,0 +1,330 @@
+{
+  "id": "15004513",
+  "title": "부산광역시_상수도 공사 현황",
+  "org_nm": "부산광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15004513/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/WaterSupplyConstructionService/getWaterSupplyConstruction",
+    "http://apis.data.go.kr/6260000/WaterSupplyConstructionService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "부산광역시",
+    "관리부서명": "빅데이터과",
+    "관리부서 전화번호": "var telNo = \"0518882361\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "42",
+    "키워드": "상수도,시공사,공사현황,착공일,완료일,개요,공정율",
+    "등록일": "2019-10-30",
+    "수정일": "2025-08-28",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "부산 상수도 공사 현황 조회.docx"
+  },
+  "operations": [
+    {
+      "name": "부산시 상수도 공사현황 정보(공사명, 공사개요, 발주부서 등)를 제공",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "인증키(URL Encode)",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "5",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "공사번호",
+          "name": "gno",
+          "size": "10",
+          "required": "optional",
+          "sample": "2452",
+          "desc": "공사번호"
+        },
+        {
+          "ko": "JSON방식 호출",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "json",
+          "desc": "JSON방식으로 호출 시 파라미터 resultType=json 입력"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지당 표출 데이터 수"
+        },
+        {
+          "ko": "페이지 수",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지 수"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "17",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "공사번호",
+          "name": "gno",
+          "size": "10",
+          "required": "optional",
+          "sample": "2452",
+          "desc": "공사번호"
+        },
+        {
+          "ko": "공사명",
+          "name": "title",
+          "size": "200",
+          "required": "optional",
+          "sample": "대저2동 덕두시장 주변 노후관개량공사",
+          "desc": "공사명"
+        },
+        {
+          "ko": "발주부서",
+          "name": "dept",
+          "size": "50",
+          "required": "optional",
+          "sample": "상수도사업본부 강서사업소",
+          "desc": "발주부서"
+        },
+        {
+          "ko": "착공일",
+          "name": "startdt",
+          "size": "10",
+          "required": "optional",
+          "sample": "20191016",
+          "desc": "착공일"
+        },
+        {
+          "ko": "완료일",
+          "name": "enddt",
+          "size": "10",
+          "required": "optional",
+          "sample": "20191214",
+          "desc": "완료일"
+        },
+        {
+          "ko": "공사개요",
+          "name": "summary",
+          "size": "500",
+          "required": "optional",
+          "sample": "노후관개량 D40~65mm, L=387m",
+          "desc": "공사개요"
+        },
+        {
+          "ko": "현공정율",
+          "name": "pcent",
+          "size": "10",
+          "required": "optional",
+          "sample": "5",
+          "desc": "현공정율"
+        },
+        {
+          "ko": "중지",
+          "name": "dayStop",
+          "size": "10",
+          "required": "optional",
+          "sample": "-",
+          "desc": "중지"
+        },
+        {
+          "ko": "해제",
+          "name": "restDay",
+          "size": "10",
+          "required": "optional",
+          "sample": "-",
+          "desc": "해제"
+        },
+        {
+          "ko": "계약액합계",
+          "name": "sumGaey",
+          "size": "50",
+          "required": "optional",
+          "sample": "100661100",
+          "desc": "계약액합계"
+        },
+        {
+          "ko": "변경액합계",
+          "name": "sumBeon",
+          "size": "50",
+          "required": "optional",
+          "sample": "-",
+          "desc": "변경액합계"
+        },
+        {
+          "ko": "시공비계약액",
+          "name": "amtgSig",
+          "size": "50",
+          "required": "optional",
+          "sample": "35880100",
+          "desc": "시공비계약액"
+        },
+        {
+          "ko": "시공비변경액",
+          "name": "amtbSig",
+          "size": "50",
+          "required": "optional",
+          "sample": "0",
+          "desc": "시공비변경액"
+        },
+        {
+          "ko": "자재비계약액",
+          "name": "amtgJag",
+          "size": "50",
+          "required": "optional",
+          "sample": "12281000",
+          "desc": "자재비계약액"
+        },
+        {
+          "ko": "자재비변경액",
+          "name": "amtbJag",
+          "size": "50",
+          "required": "optional",
+          "sample": "0",
+          "desc": "자재비변경액"
+        },
+        {
+          "ko": "도로복구비계약액",
+          "name": "amtgDor",
+          "size": "50",
+          "required": "optional",
+          "sample": "52500000",
+          "desc": "도로복구비계약액"
+        },
+        {
+          "ko": "도로복구비변경액",
+          "name": "amtbDor",
+          "size": "50",
+          "required": "optional",
+          "sample": "0",
+          "desc": "도로복구비변경액"
+        },
+        {
+          "ko": "시공사",
+          "name": "hnmDog",
+          "size": "50",
+          "required": "optional",
+          "sample": "동아정밀공업사",
+          "desc": "시공사"
+        },
+        {
+          "ko": "도급대표자명",
+          "name": "nmDog",
+          "size": "10",
+          "required": "optional",
+          "sample": "윤병화",
+          "desc": "도급대표자명"
+        },
+        {
+          "ko": "하도급회사명",
+          "name": "hnmHdog",
+          "size": "50",
+          "required": "optional",
+          "sample": "-",
+          "desc": "하도급회사명"
+        },
+        {
+          "ko": "하도급대표자명",
+          "name": "nmHdog",
+          "size": "10",
+          "required": "optional",
+          "sample": "-",
+          "desc": "하도급대표자명"
+        },
+        {
+          "ko": "현정대리인1직급",
+          "name": "jikHdae1",
+          "size": "20",
+          "required": "optional",
+          "sample": "현장대리인",
+          "desc": "현정대리인1직급"
+        },
+        {
+          "ko": "현정대리인1성명",
+          "name": "nmHdae1",
+          "size": "10",
+          "required": "optional",
+          "sample": "송억석",
+          "desc": "현정대리인1성명"
+        },
+        {
+          "ko": "현정대리인2직급",
+          "name": "jikHdae2",
+          "size": "20",
+          "required": "optional",
+          "sample": "-",
+          "desc": "현정대리인2직급"
+        },
+        {
+          "ko": "현정대리인2성명",
+          "name": "nmHdae2",
+          "size": "10",
+          "required": "optional",
+          "sample": "-",
+          "desc": "현정대리인2성명"
+        },
+        {
+          "ko": "주요자재",
+          "name": "jyJaje",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "주요자재"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

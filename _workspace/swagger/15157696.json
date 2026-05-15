@@ -1,0 +1,200 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "“원자력발전소 실시간 온배수현황” API는 한국수력원자력㈜이 제공하는 공공데이터 서비스입니다. 이 API는 한국수력원자력에서 운영중인 원자력발전소(고리원자력본부, 한빛원자력본부, 월성원자력본부, 한울원자력본부)의 실시간 온배수 현황자료를 XML 형식으로 제공합니다. 발전소코드 파라미터를 이용하여 각 발전소의 실시간 취수구 수온, 취수구 염분, 배수구 수온, 배수구 염분 현황을 조회할 수 있습니다. 이 오픈API 서비스를 통해 발전소별 온배수의 수온 및 염분 변화를 모니터링 할 수 있고 온배수 관리정책 수립, 환경영향평가 등에 활용할 수 있습니다. 평소와 다른 온배수 수온·염분 변화 탐지 시 즉각적인 대응 체계 구축에 활용할 수도 있습니다. 개발계정 기준으로 10,000회 호출이 가능합니다. 운영계정은 활용 사례 등록을 통해 트래픽 증가가 가능합니다.",
+    "version": "1.0.0",
+    "title": "한국수력원자력(주)_원자력발전소 실시간 온배수 현황"
+  },
+  "host": "apis.data.go.kr/B552041/inoutwater",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getinoutwater": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "expl": {
+                              "type": "string",
+                              "description": "아이템 설명",
+                              "properties": {}
+                            },
+                            "name": {
+                              "type": "string",
+                              "description": "아이템 설명",
+                              "properties": {}
+                            },
+                            "time": {
+                              "type": "string",
+                              "description": "갱신 시간",
+                              "properties": {}
+                            },
+                            "value": {
+                              "type": "string",
+                              "description": "안정도",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원자력발전소 실시간 온배수현황 조회",
+        "description": "원자력발전소 실시간 온배수현황을 제공합니다.",
+        "operationId": "getinoutwater",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genName",
+          "description": "발전소 구분 WS : 월성 KR : 고리 YK : 한빛 UJ : 한울",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getinoutwater_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "expl": {
+                      "type": "string",
+                      "description": "아이템 설명"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "아이템 설명"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "갱신 시간"
+                    },
+                    "value": {
+                      "type": "string",
+                      "description": "안정도"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

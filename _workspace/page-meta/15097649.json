@@ -1,0 +1,16 @@
+{
+  "id": "15097649",
+  "title": "충청북도_지역하천 통계정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/chungBukRiverStatDataService/getChungBukRiverStatData",
+    "http://apis.data.go.kr/6430000/chungBukRiverStatDataService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "충청북도 지역하천들의 전월 대비 측정값 변화량을 파악할 수 있는 통계 데이터 조회 서비스"
+  ],
+  "attachment_files": []
+}

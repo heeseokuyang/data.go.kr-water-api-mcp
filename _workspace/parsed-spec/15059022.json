@@ -1,0 +1,121 @@
+{
+  "id": "15059022",
+  "title": "국립생태원_습지평가 서비스",
+  "org_nm": "국립생태원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15059022/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B553084/ecoapi/SmldevalService/wms/getSmldevalWMS",
+    "http://apis.data.go.kr/B553084/ecoapi/SmldevalService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 환경일반",
+    "제공기관": "국립생태원",
+    "관리부서명": "지능정보전략팀",
+    "관리부서 전화번호": "var telNo = \"0419505444\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "97",
+    "키워드": "식생습지지형,생태자연도,평가정보,내륙습지,정밀습지조사,생태공간정,생태평가정보,환경영향평가",
+    "등록일": "2020-02-20",
+    "수정일": "2025-07-28",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "국립생태원_습지평가정보_기술문서.docx"
+  },
+  "operations": [
+    {
+      "name": "좌표값, 이미지 너비 및 높이 등을 통해 지정한 범위에 대한 지도 이미지를 조회하는 습지평가 WMS조회 기능",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "인증키 (URL Encode)",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "레이어 목록",
+          "name": "layers",
+          "size": "50",
+          "required": "optional",
+          "sample": "tbl_opn_smld_evl",
+          "desc": "화면에 표출할 레이어명의 나열, 값은 쉼표로 구분"
+        },
+        {
+          "ko": "좌표체계",
+          "name": "srs",
+          "size": "20",
+          "required": "required",
+          "sample": "EPSG:5186",
+          "desc": "중부원점(GRS80) EPSG:5186 좌표계 지원"
+        },
+        {
+          "ko": "크기 범위",
+          "name": "bbox",
+          "size": "50",
+          "required": "required",
+          "sample": "223576.1654370925,430417.0450339246,230905.90568535033,434530.4799909547",
+          "desc": "크기(extent)를 정의하는 범위(bounding box). 값은srs파라미터 형식에 맞춰 miny,minx,maxy,maxx를 입력"
+        },
+        {
+          "ko": "너비",
+          "name": "width",
+          "size": "4",
+          "required": "required",
+          "sample": "769",
+          "desc": "반환 이미지의 너비(단위: 픽셀)"
+        },
+        {
+          "ko": "높이",
+          "name": "height",
+          "size": "4",
+          "required": "required",
+          "sample": "432",
+          "desc": "반환 이미지의 높이(단위: 픽셀)"
+        },
+        {
+          "ko": "산출물 형식",
+          "name": "format",
+          "size": "20",
+          "required": "optional",
+          "sample": "png",
+          "desc": "반환 이미지 형식(png[기본값], jpeg, gif)"
+        },
+        {
+          "ko": "투명 여부",
+          "name": "transparent",
+          "size": "5",
+          "required": "optional",
+          "sample": "false",
+          "desc": "반환 이미지 배경의 투명 여부(true 또는 false[기본값])"
+        },
+        {
+          "ko": "배경색",
+          "name": "bgcolor",
+          "size": "6",
+          "required": "optional",
+          "sample": "0xFFFFFF",
+          "desc": "반환 이미지의 배경색(형식: 0xRRGGBB)"
+        },
+        {
+          "ko": "예외 보고",
+          "name": "exceptions",
+          "size": "10",
+          "required": "optional",
+          "sample": "BLANK",
+          "desc": "예외 발생 시 처리 방법(BLANK: 빈 이미지, XML[기본값] : 에러 코드, 이름, 설명 정보를 담은 xml, INIMAGE : 에러 정보가 포함된 이미지)"
+        }
+      ],
+      "response": []
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,931 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "비점오염원은 도시, 도로, 농지, 산지, 공사장 등으로서 불특정장소에서 불특정하게 수질오염물질을 배출하는 배출원입니다.\\n도시화 및 기후변화로 인한 강우패턴의 변화로 다양한 오염물질이 하천으로 유입됨과 강우시 발생하는 비점오염물질의 정확한 부하량과 주요 오염원의 파악 필요로 설치된 비점오염물질 측정망 운영을 통한 강우시 발생하는 오염물질의 관리 및 대책수립을 위한 기초자료 확보, 실효성 있는 정책수립에 이바지하는 목적으로 비점오염물질 측정망을 운영관리하고 있습니다.\\n비점오염원관리지역 또는 관리필요지역에 설치 운영하고 있는 국가 비점오염물질 측정망의 측정소에 대한 데이터(측정소명, 위도, 경도, 상세주소 등)를 개방하고 있습니다.",
+    "version": "1.0.0",
+    "title": "한국환경공단_비점오염원_측정소 정보 조회 서비스"
+  },
+  "host": "apis.data.go.kr/B552584/nonpoint",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getNptlMsrstnInfo": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터요청"
+          },
+          "93": {
+            "description": "필수 파라미터 값 누락"
+          },
+          "95": {
+            "description": "범위에서 벗어난 값 입력"
+          },
+          "97": {
+            "description": "유효하지 않은 API Key 인증"
+          },
+          "98": {
+            "description": "numOfRows 파리미터는 100을 넘을 수 없습니다 (입력값:)"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "결과코드,값",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "요청데이터목록",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "description": "조회목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "item",
+                            "properties": {
+                              "telgmRcptnYmd": {
+                                "type": "string",
+                                "description": "연계수신일자",
+                                "properties": {}
+                              },
+                              "msrstnNo": {
+                                "type": "string",
+                                "description": "측정소번호",
+                                "properties": {}
+                              },
+                              "rlvtYr": {
+                                "type": "string",
+                                "description": "해당연도",
+                                "properties": {}
+                              },
+                              "msrstnNm": {
+                                "type": "string",
+                                "description": "측정소명",
+                                "properties": {}
+                              },
+                              "useYn": {
+                                "type": "string",
+                                "description": "사용여부",
+                                "properties": {}
+                              },
+                              "lat": {
+                                "type": "number",
+                                "description": "위도",
+                                "properties": {}
+                              },
+                              "lot": {
+                                "type": "number",
+                                "description": "경도",
+                                "properties": {}
+                              },
+                              "msrstnAddr": {
+                                "type": "string",
+                                "description": "측정소주소",
+                                "properties": {}
+                              },
+                              "msrstnDaddr": {
+                                "type": "string",
+                                "description": "측정소상세주소",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "비점오염원_측정소 정보 조회",
+        "description": "측정소 번호, 해당연도, 측정소명, 사용여부, 위도, 경도, 측정소 주소, 측정소 상세주소, 연계 수신일자의 값을 확인 가능합니다.",
+        "operationId": "getNptlMsrstnInfo",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수(최대100)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "결과 형식(XML,JSON)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "rlvtYr",
+          "description": "해당연도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "msrstnNm",
+          "description": "측정소명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "msrstnAddr",
+          "description": "측정소주소",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getRawData": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터요청"
+          },
+          "93": {
+            "description": "필수 파라미터 값 누락"
+          },
+          "95": {
+            "description": "범위에서 벗어난 값 입력"
+          },
+          "97": {
+            "description": "유효하지 않은 API Key 인증"
+          },
+          "98": {
+            "description": "numOfRows 파리미터는 100을 넘을 수 없습니다 (입력값:)"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "결과코드,값",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "요청데이터목록",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "조회목록",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "msrstnNo": {
+                              "type": "string",
+                              "description": "측정소번호",
+                              "properties": {}
+                            },
+                            "msrstnNm": {
+                              "type": "string",
+                              "description": "측정소명",
+                              "properties": {}
+                            },
+                            "msrmtUnitNm": {
+                              "type": "string",
+                              "description": "측정단위명",
+                              "properties": {}
+                            },
+                            "msrmtYmd": {
+                              "type": "string",
+                              "description": "측정일자",
+                              "properties": {}
+                            },
+                            "msrmtHr": {
+                              "type": "string",
+                              "description": "측정시간",
+                              "properties": {}
+                            },
+                            "plttCd": {
+                              "type": "string",
+                              "description": "오염물질코드",
+                              "properties": {}
+                            },
+                            "plttCdNm": {
+                              "type": "string",
+                              "description": "오염물질코드명",
+                              "properties": {}
+                            },
+                            "msrmtDnst": {
+                              "type": "number",
+                              "description": "측정농도",
+                              "properties": {}
+                            },
+                            "telgmRcptnYmd": {
+                              "type": "string",
+                              "description": "연계수신일자",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "비점오염원_비점측정망 1시간 정보 조회    ",
+        "description": "측정소번호, 측정소명, 측정단위명, 측정일자, 측정시간, 오염물질코드, 오염물질코드명, 측정농도, 연계수신일자에 대한 값을 응답합니다.",
+        "operationId": "getRawData",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수(최대100)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "결과 형식(XML,JSON)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "msrstnNm",
+          "description": "측정소명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "msrmtYmd",
+          "description": "측정일자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "plttCdNm",
+          "description": "오염물질코드명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getNptlMsrstnInfo_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "결과코드,값",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "요청데이터목록",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "조회목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "item",
+                    "properties": {
+                      "telgmRcptnYmd": {
+                        "type": "string",
+                        "description": "연계수신일자"
+                      },
+                      "msrstnNo": {
+                        "type": "string",
+                        "description": "측정소번호"
+                      },
+                      "rlvtYr": {
+                        "type": "string",
+                        "description": "해당연도"
+                      },
+                      "msrstnNm": {
+                        "type": "string",
+                        "description": "측정소명"
+                      },
+                      "useYn": {
+                        "type": "string",
+                        "description": "사용여부"
+                      },
+                      "lat": {
+                        "type": "number",
+                        "description": "위도"
+                      },
+                      "lot": {
+                        "type": "number",
+                        "description": "경도"
+                      },
+                      "msrstnAddr": {
+                        "type": "string",
+                        "description": "측정소주소"
+                      },
+                      "msrstnDaddr": {
+                        "type": "string",
+                        "description": "측정소상세주소"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체수"
+            }
+          }
+        }
+      }
+    },
+    "getNptlMsrstnRawData_response": {
+      "type": "object",
+      "properties": {
+        "resultCode": {
+          "type": "string",
+          "description": "결과코드"
+        },
+        "resultMsg": {
+          "type": "string",
+          "description": "결과메시지"
+        },
+        "numOfRows": {
+          "type": "string",
+          "description": "한 페이지 결과 수"
+        },
+        "pageNo": {
+          "type": "string",
+          "description": "페이지번호"
+        },
+        "totalCount": {
+          "type": "string",
+          "description": "전체 결과 수"
+        }
+      }
+    },
+    "nptlMsrstn/getRawData_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "결과코드,값",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "요청데이터목록",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "조회목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "item",
+                    "properties": {
+                      "msrstnNo": {
+                        "type": "string",
+                        "description": "측정소번호"
+                      },
+                      "msrstnNm": {
+                        "type": "string",
+                        "description": "측정소명"
+                      },
+                      "msrmtUnitNm": {
+                        "type": "string",
+                        "description": "측정단위명"
+                      },
+                      "msrmtYmd": {
+                        "type": "string",
+                        "description": "측정일자"
+                      },
+                      "msrmtHr": {
+                        "type": "string",
+                        "description": "측정시간"
+                      },
+                      "plttCd": {
+                        "type": "string",
+                        "description": "오염물질코드"
+                      },
+                      "plttCdNm": {
+                        "type": "string",
+                        "description": "오염물질코드명"
+                      },
+                      "msrmtDnst": {
+                        "type": "number",
+                        "description": "측정농도"
+                      },
+                      "telgmRcptnYmd": {
+                        "type": "string",
+                        "description": "연계수신일자"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체수"
+            }
+          }
+        }
+      }
+    },
+    "getRawData_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "결과코드,값",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "요청데이터목록",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "조회목록",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "msrstnNo": {
+                      "type": "string",
+                      "description": "측정소번호"
+                    },
+                    "msrstnNm": {
+                      "type": "string",
+                      "description": "측정소명"
+                    },
+                    "msrmtUnitNm": {
+                      "type": "string",
+                      "description": "측정단위명"
+                    },
+                    "msrmtYmd": {
+                      "type": "string",
+                      "description": "측정일자"
+                    },
+                    "msrmtHr": {
+                      "type": "string",
+                      "description": "측정시간"
+                    },
+                    "plttCd": {
+                      "type": "string",
+                      "description": "오염물질코드"
+                    },
+                    "plttCdNm": {
+                      "type": "string",
+                      "description": "오염물질코드명"
+                    },
+                    "msrmtDnst": {
+                      "type": "number",
+                      "description": "측정농도"
+                    },
+                    "telgmRcptnYmd": {
+                      "type": "string",
+                      "description": "연계수신일자"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.kecoapi.or.kr/kecoapi/nptlMsrstn/getRawData",
+      "oprtinNm": "비점오염원_비점측정망 1시간 정보 조회    ",
+      "oprtinDc": "측정소번호, 측정소명, 측정단위명, 측정일자, 측정시간, 오염물질코드, 오염물질코드명, 측정농도, 연계수신일자에 대한 값을 응답합니다.",
+      "gwSvcNm": "getRawData",
+      "operationId": "getRawData",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수(최대100)",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "returnType",
+          "paramtrDc": "결과 형식(XML,JSON)",
+          "paramtrBassValue": "JSON",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "msrstnNm",
+          "paramtrDc": "측정소명",
+          "paramtrBassValue": "N",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "msrmtYmd",
+          "paramtrDc": "측정일자",
+          "paramtrBassValue": "2024",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "plttCdNm",
+          "paramtrDc": "오염물질코드명",
+          "paramtrBassValue": "전기전도도",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "결과코드,값",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/header",
+          "subDefNm": "header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "요청데이터목록",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/body",
+          "subDefNm": "body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "조회목록",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/items",
+              "subDefNm": "items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/item",
+                  "subDefNm": "item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "msrstnNo",
+                      "paramtrDc": "측정소번호",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrstnNm",
+                      "paramtrDc": "측정소명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrmtUnitNm",
+                      "paramtrDc": "측정단위명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrmtYmd",
+                      "paramtrDc": "측정일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrmtHr",
+                      "paramtrDc": "측정시간",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "plttCd",
+                      "paramtrDc": "오염물질코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "plttCdNm",
+                      "paramtrDc": "오염물질코드명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrmtDnst",
+                      "paramtrDc": "측정농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "telgmRcptnYmd",
+                      "paramtrDc": "연계수신일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

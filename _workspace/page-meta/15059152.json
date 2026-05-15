@@ -1,0 +1,16 @@
+{
+  "id": "15059152",
+  "title": "한국수자원공사_가뭄 기상관측 운영정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtKmaOper/operInfoList",
+    "http://apis.data.go.kr/B500001/drghtKmaOper"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "가뭄 분석을 위한 기상관측 운영 정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

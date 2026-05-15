@@ -1,0 +1,29 @@
+{
+  "id": "15058808",
+  "title": "경기도 수산자원 보호구역 관리 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058808/openapi.do",
+  "description": "이 데이터는 경기도 내 수산자원 보호구역의 관리 현황을 제공합니다. 데이터에는 시군명, 보호지역명, 지정고시번호, 보호지역면적 등의 정보가 포함되어 있으며, 경기도가 관할하는 상수원 보호구역, 하천 현황, 수산자원 보호구역, 토산어종 방류 내용 등을 관리하는 데 활용됩니다. 수산자원 보호구역은 어류와 수생 생태계의 보호 및 회복을 목적으로 설정되며, 수자원의 지속 가능한 이용과 환경보전에 중요한 역할을 합니다. 본 데이터를 통해 지역별 수산자원 보호체계 현황을 파악하고, 생태계 보호, 어족자원 관리, 환경영향평가, 수질관리 및 정책",
+  "matched_keywords": [
+    "하천",
+    "수자원",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3174,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도 수산자원 보호구역 관리 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

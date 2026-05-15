@@ -1,0 +1,143 @@
+{
+  "id": "15044426",
+  "title": "한국서부발전(주)_발전용수 생산 및 사용량 조회서비스",
+  "org_nm": "한국서부발전",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15044426/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [],
+  "meta": {
+    "분류체계": "산업·통상·중소기업 - 에너지및자원개발",
+    "제공기관": "한국서부발전(주)",
+    "관리부서명": "디지털운영부",
+    "관리부서 전화번호": "var telNo = \"0414001939\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "XML",
+    "활용신청": "68",
+    "키워드": "용수사용량,생산량,사용량,발전용수,폐수발생량,폐수처리량,재이용량,방류량",
+    "등록일": "2014-12-24",
+    "수정일": "2025-09-15",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "6.한국서부발전_발전용수 생산 및 사용량 조회서비스 기술문서_202209.docx"
+  },
+  "operations": [
+    {
+      "name": "발전소 데이터를 입력하면 한국서부발전 발전용수 생산 및 사용량 조회서비스를 제공합니다.",
+      "parameters": [
+        {
+          "ko": "발전소코드",
+          "name": "strOrgCd",
+          "size": "2",
+          "required": "optional",
+          "sample": "TA",
+          "desc": "발전소코드번호"
+        },
+        {
+          "ko": "서비스인증키",
+          "name": "serviceKey",
+          "size": "200",
+          "required": "optional",
+          "sample": "",
+          "desc": "서비스인증키"
+        }
+      ],
+      "response": [
+        {
+          "ko": "발전소명",
+          "name": "orgnm",
+          "size": "20",
+          "required": "optional",
+          "sample": "태안",
+          "desc": "발전소명"
+        },
+        {
+          "ko": "방지시설",
+          "name": "garder",
+          "size": "50",
+          "required": "optional",
+          "sample": "#1~6 일반폐수",
+          "desc": "방지시설"
+        },
+        {
+          "ko": "배수시설용수사용량 (톤)",
+          "name": "wateruse",
+          "size": "10",
+          "required": "optional",
+          "sample": "2815255",
+          "desc": "배수시설용수사용량 (톤)"
+        },
+        {
+          "ko": "용수사용비용(kg/MWh)",
+          "name": "pay",
+          "size": "20",
+          "required": "optional",
+          "sample": "111.826711234444",
+          "desc": "용수사용비용(kg/MWh)"
+        },
+        {
+          "ko": "폐수발생량(톤)",
+          "name": "watergen",
+          "size": "10",
+          "required": "optional",
+          "sample": "389194",
+          "desc": "폐수발생량(톤)"
+        },
+        {
+          "ko": "폐수발생비용(kg/MWh)",
+          "name": "pay2",
+          "size": "20",
+          "required": "optional",
+          "sample": "15.4594468537231",
+          "desc": "폐수발생비용(kg/MWh)"
+        },
+        {
+          "ko": "폐수추리량(톤)",
+          "name": "waterpass",
+          "size": "10",
+          "required": "optional",
+          "sample": "468774",
+          "desc": "폐수추리량(톤)"
+        },
+        {
+          "ko": "재이용량(톤)",
+          "name": "reuse",
+          "size": "10",
+          "required": "optional",
+          "sample": "90297",
+          "desc": "재이용량(톤)"
+        },
+        {
+          "ko": "방류량(톤)",
+          "name": "discharge",
+          "size": "10",
+          "required": "optional",
+          "sample": "378477",
+          "desc": "방류량(톤)"
+        },
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "200",
+          "required": "optional",
+          "sample": "NORMAL SERVICE.",
+          "desc": "결과메시지"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

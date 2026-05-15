@@ -1,0 +1,242 @@
+{
+  "id": "15059966",
+  "title": "해양환경공단_해양환경측정망 정점조회 서비스",
+  "org_nm": "해양환경공단",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15059966/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansNemoInfoService1/getOceansNemoInfo1",
+    "http://apis.data.go.kr/B553931/service/OceansNemoInfoService1"
+  ],
+  "meta": {
+    "분류체계": "환경 - 해양환경",
+    "제공기관": "해양환경공단",
+    "관리부서명": "AI디지털융합처",
+    "관리부서 전화번호": "var telNo = \"0234988552\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "103",
+    "키워드": "정점정보,위치데이터,해역구분,관측망,공간정보,조사정점,해양환경,표준코드",
+    "등록일": "2020-05-25",
+    "수정일": "2025-11-13",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 5,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "9. 해양환경관리공단_해양환경측정망 정점조회 정점서비스_수정.docx"
+  },
+  "operations": [
+    {
+      "name": "operation_1",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키 (URL- Encode)",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "100",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "목록건수",
+          "name": "numOfRows",
+          "size": "100",
+          "required": "optional",
+          "sample": "10",
+          "desc": "목록건수"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식 ( XML/JSON ) 값이 없으면 xml로 자동설정됨."
+        },
+        {
+          "ko": "생태구명",
+          "name": "ECLGY_ZONE_AREA_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "서해",
+          "desc": "생태구명"
+        },
+        {
+          "ko": "정점명",
+          "name": "STNPNT_KOREAN_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "인천",
+          "desc": "정점명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지당 표출 데이터 수"
+        },
+        {
+          "ko": "페이지 수",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 수"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "24",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "00:성공"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "10",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "일련번호",
+          "name": "num",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "일련번호"
+        },
+        {
+          "ko": "정점코드",
+          "name": "stnpntCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "031513",
+          "desc": "정점코드"
+        },
+        {
+          "ko": "정점명",
+          "name": "stnpntKoreanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "인천 13",
+          "desc": "정점명"
+        },
+        {
+          "ko": "바다코드",
+          "name": "oceanCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "03",
+          "desc": "바다코드"
+        },
+        {
+          "ko": "바다명",
+          "name": "oceanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "서해",
+          "desc": "바다명"
+        },
+        {
+          "ko": "관측항목종류",
+          "name": "obsrIemKnd",
+          "size": "30",
+          "required": "optional",
+          "sample": "NE003",
+          "desc": "관측항목종류"
+        },
+        {
+          "ko": "관측항목명",
+          "name": "obsrIemNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "환경관리해역 환경측정망",
+          "desc": "관측항목명"
+        },
+        {
+          "ko": "신규해역코드",
+          "name": "newSareaCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "NE006",
+          "desc": "신규해역코드"
+        },
+        {
+          "ko": "신규관측항목종류",
+          "name": "newObsrIemKnd",
+          "size": "30",
+          "required": "optional",
+          "sample": "하천영향및반폐쇄성해역환경측정망",
+          "desc": "신규관측항목종류"
+        },
+        {
+          "ko": "생태구지역코드",
+          "name": "eclgyZoneAreaCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "3",
+          "desc": "생태구지역코드"
+        },
+        {
+          "ko": "생태구지역명",
+          "name": "eclgyZoneAreaNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "서해중부",
+          "desc": "생태구지역명"
+        },
+        {
+          "ko": "비고",
+          "name": "rm",
+          "size": "100",
+          "required": "optional",
+          "sample": "자월도 삼각동주 서방",
+          "desc": "비고"
+        },
+        {
+          "ko": "경도",
+          "name": "lon",
+          "size": "30",
+          "required": "optional",
+          "sample": "126.3533333",
+          "desc": "경도"
+        },
+        {
+          "ko": "위도",
+          "name": "lat",
+          "size": "30",
+          "required": "optional",
+          "sample": "37.32638889",
+          "desc": "위도"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

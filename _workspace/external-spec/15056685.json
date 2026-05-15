@@ -1,0 +1,29 @@
+{
+  "id": "15056685",
+  "title": "경기도 분뇨처리시설 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056685/openapi.do",
+  "description": "경기도 분뇨처리시설 현황 데이터는 도내 각 시군에 설치된 공공 분뇨처리시설의 운영 현황을 제공하며, 시군명, 시설명, 도로명주소 및 지번주소, 우편번호, 시설용량, 설치일자, 처리방식, 방류하천명, 위도·경도 좌표 등의 항목으로 구성되어 있습니다. 해당 데이터는 지역별 분뇨 처리 능력을 파악하고, 처리방식(예: 전처리 후 하수연계, 막분리 단독처리, B3 방식 등)을 분석하여 환경정책 수립 및 하천 수질 관리에 활용할 수 있습니다. 또한 시설별 방류하천 정보는 수질오염 방지 및 수생태계 보호를 위한 기초자료로 유용하며, 시설용량과 ",
+  "matched_keywords": [
+    "하천",
+    "분뇨",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 12155,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도 분뇨처리시설 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

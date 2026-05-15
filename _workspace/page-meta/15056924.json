@@ -1,0 +1,16 @@
+{
+  "id": "15056924",
+  "title": "기상청_레이더영상 조회서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1360000/RadarImgInfoService/getCmpImg",
+    "http://apis.data.go.kr/1360000/RadarImgInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "영상구분, 시간 조건을 이용하여 레이더합성영상 이미지파일 정보를 조회하는 기능"
+  ],
+  "attachment_files": []
+}

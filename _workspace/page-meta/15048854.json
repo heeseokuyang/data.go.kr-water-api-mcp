@@ -1,0 +1,16 @@
+{
+  "id": "15048854",
+  "title": "기후에너지환경부 국립환경과학원_먹는샘물 수질검사결과 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/Dwqualityservice/getDrinkWaterORGWATR",
+    "http://apis.data.go.kr/1480523/Dwqualityservice"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "먹는샘물 제조업체원수 수질검사결과(업체명, 관리기관, 채수일자, 검사담당자, 검사일자, 항목별 적합여부) 정보를 조회한다."
+  ],
+  "attachment_files": []
+}

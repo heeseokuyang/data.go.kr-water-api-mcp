@@ -1,0 +1,16 @@
+{
+  "id": "15058984",
+  "title": "기후에너지환경부 국립환경과학원_시군구 통계 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/SigunguStatService/getSigunguLvlhPpnSttusInfo",
+    "http://apis.data.go.kr/1480523/SigunguStatService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "시군구 생활계 인구현황 정보를 제공한다."
+  ],
+  "attachment_files": []
+}

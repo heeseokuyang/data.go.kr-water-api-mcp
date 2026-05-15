@@ -1,0 +1,16 @@
+{
+  "id": "15097642",
+  "title": "충청북도_지역하천_위치정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/rstrtAcctoKwrdSttusDataService/getChungBukRiverLocData",
+    "http://apis.data.go.kr/6430000/rstrtAcctoKwrdSttusDataService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "충청북도 하천들의 이름, 행정구역, 주소, GPS정보 등의 위치 데이터를 조회할 수 있는 충청북도 지역 하천 정보 데이터"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,40 @@
+# 인증키 (절대 GitHub 업로드 금지)
+.env
+.env.local
+
+# 로그인 세션·캐시 (개인 정보)
+.cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Playwright
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# 데이터 — 큰 raw 파일은 제외 (필요 시 _workspace/scripts/ 로 재수집)
+_workspace/datago-catalog-all.json
+_workspace/datago-catalog-standard.json
+_workspace/datago-catalog-linked.json
+_workspace/datago-catalog-linked-filtered.json
+_workspace/water-catalog-filtered.json
+_workspace/page-html/
+
+# Claude Code 프로젝트 로컬 설정 (개인 PC 한정)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 메모리/로그
+*.log

@@ -1,0 +1,11 @@
+{
+  "id": "15139433",
+  "title": "기상청_자동기상관측 조회서비스",
+  "type": "D_OPAQUE",
+  "endpoints": [],
+  "externals": [],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

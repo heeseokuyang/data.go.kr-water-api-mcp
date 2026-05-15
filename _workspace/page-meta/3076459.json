@@ -1,0 +1,16 @@
+{
+  "id": "3076459",
+  "title": "부산광역시_먹는물 공동시설(약수터) 수질검사 결과 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/DrinkableWaterQualityInfoService1/getDrinkableWaterQualityInfoAfter2015",
+    "http://apis.data.go.kr/6260000/DrinkableWaterQualityInfoService1"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "부산시 소재 공동시설(약수터)의 2015년 이후 정보(대장균, 일반 세균, 암모니아, 질소 등)를 제공"
+  ],
+  "attachment_files": []
+}

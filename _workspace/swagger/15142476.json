@@ -1,0 +1,905 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "지하수 측정망+E10에 대한 위치, 구조, 장비, 시공 이력 등의 종합 제원 정보를 제공합니다. \n해당 자료는 관측정 주소, 지하수 수위, 굴착 깊이, 관측정 고유번호, 위도, 경도, 상·하부 굴착 직경, 내부·외부 케이싱 및 스트레이너의 직경·설치 구간·재질 등의 정보를 포함합니다.\n\n 제공되는 지하수 정보는 지역 간 지하수 현황 비교, 지질 및 환경 여건 파악, 지하수 개발이용을 위한 참고자료로의 활용 등 다양한 분야에서 사용될 수 있습니다. 기타 관련된 지하수 정보는 국가지하수정보센터 홈페이지(https://www.gims.go.kr)에서 확인하실 수 있으며, 지하수측정망의 제원정보 및 수위측정 그래프, 수질검사 결과 등의 상세정보를 조회하실 수 있습니다.",
+    "version": "1.0.0",
+    "title": "한국수자원공사_지하수 제원정보"
+  },
+  "host": "apis.data.go.kr/B500001/ugrwtrSpecInfo",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/SpecInfoList": {
+      "get": {
+        "responses": {
+          "23": {
+            "description": "서비스 응답시간 초과 오류"
+          },
+          "24": {
+            "description": "서비스 응답개수 초과 오류"
+          },
+          "26": {
+            "description": "동시접속 요청자수 제한 초과 오류"
+          },
+          "99": {
+            "description": "기타오류"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "addr": {
+                              "type": "string",
+                              "description": "관측정 주소",
+                              "properties": {}
+                            },
+                            "alValue": {
+                              "type": "string",
+                              "description": "지하수 수위",
+                              "properties": {}
+                            },
+                            "atmcObsrDeviceInstlDph": {
+                              "type": "string",
+                              "description": "대기관측 장비 설치 깊이",
+                              "properties": {}
+                            },
+                            "atmcObsrDeviceNm": {
+                              "type": "string",
+                              "description": "대기관측 장비명",
+                              "properties": {}
+                            },
+                            "cnstrctInsttCtnt": {
+                              "type": "string",
+                              "description": "시공기관",
+                              "properties": {}
+                            },
+                            "dphValue": {
+                              "type": "string",
+                              "description": "굴착 깊이",
+                              "properties": {}
+                            },
+                            "extnCsngCalbr": {
+                              "type": "string",
+                              "description": "외부 케이싱 직경",
+                              "properties": {}
+                            },
+                            "extnCsngInstlSctnCtnt": {
+                              "type": "string",
+                              "description": "외부 케이싱 설치 구간",
+                              "properties": {}
+                            },
+                            "extnCsngMtrqltCtnt": {
+                              "type": "string",
+                              "description": "외부 케이싱 재질",
+                              "properties": {}
+                            },
+                            "gennum": {
+                              "type": "string",
+                              "description": "관측정 고유번호",
+                              "properties": {}
+                            },
+                            "instlDe": {
+                              "type": "string",
+                              "description": "설치일",
+                              "properties": {}
+                            },
+                            "intnCsngCalbr": {
+                              "type": "string",
+                              "description": "내부 케이싱 직경",
+                              "properties": {}
+                            },
+                            "intnCsngInstlSctnCtnt": {
+                              "type": "string",
+                              "description": "내부 케이싱 설치 구간",
+                              "properties": {}
+                            },
+                            "intnCsngMtrqltCtnt": {
+                              "type": "string",
+                              "description": "내부 케이싱 재질",
+                              "properties": {}
+                            },
+                            "laValue": {
+                              "type": "string",
+                              "description": "위도",
+                              "properties": {}
+                            },
+                            "loValue": {
+                              "type": "string",
+                              "description": "경도",
+                              "properties": {}
+                            },
+                            "lwprtDggCalbr": {
+                              "type": "string",
+                              "description": "하부 굴착 직경",
+                              "properties": {}
+                            },
+                            "obsrvtSpwrKndCode": {
+                              "type": "string",
+                              "description": "관측정 종류 코드",
+                              "properties": {}
+                            },
+                            "sdtaInsttNm": {
+                              "type": "string",
+                              "description": "데이터 제공 기관",
+                              "properties": {}
+                            },
+                            "spotNm": {
+                              "type": "string",
+                              "description": "관측소 명칭",
+                              "properties": {}
+                            },
+                            "strenaCalbr": {
+                              "type": "string",
+                              "description": "스트레이너 직경",
+                              "properties": {}
+                            },
+                            "strenaInstlSctnCtnt": {
+                              "type": "string",
+                              "description": "스트레이너 설치 구간",
+                              "properties": {}
+                            },
+                            "strenaMtrqltCtnt": {
+                              "type": "string",
+                              "description": "스트레이너 재질",
+                              "properties": {}
+                            },
+                            "suprrDggCalbr": {
+                              "type": "string",
+                              "description": "상부 굴착 직경",
+                              "properties": {}
+                            },
+                            "wellStleCode": {
+                              "type": "string",
+                              "description": "관정 형식 코드",
+                              "properties": {}
+                            },
+                            "amtrnflmAt": {
+                              "type": "string",
+                              "description": "침전 발생 여부",
+                              "properties": {}
+                            },
+                            "amtrnflmMesureAt": {
+                              "type": "string",
+                              "description": "침적 측정 여부",
+                              "properties": {}
+                            },
+                            "obsrIemNm": {
+                              "type": "string",
+                              "description": "관측 항목명",
+                              "properties": {}
+                            },
+                            "relateObsrvtCtnt": {
+                              "type": "string",
+                              "description": "관련 관측 내용",
+                              "properties": {}
+                            },
+                            "rokNm": {
+                              "type": "string",
+                              "description": "암석명",
+                              "properties": {}
+                            },
+                            "transcoeCtnt": {
+                              "type": "string",
+                              "description": "전환 계수 내용",
+                              "properties": {}
+                            },
+                            "transrateValue": {
+                              "type": "string",
+                              "description": "전환율 값",
+                              "properties": {}
+                            },
+                            "useAt": {
+                              "type": "string",
+                              "description": "사용 여부",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "integer",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "integer",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "integer",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "지하수 제원정보 조회 서비스",
+        "description": "지하수 관측정의 위치, 구조, 장비, 시공 이력 등 종합 제원 정보를 제공하는 서비스입니다.",
+        "operationId": "SpecInfoList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "SpecInfoList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "addr": {
+                      "type": "string",
+                      "description": "관측정 주소"
+                    },
+                    "alValue": {
+                      "type": "string",
+                      "description": "지하수 수위"
+                    },
+                    "atmcObsrDeviceInstlDph": {
+                      "type": "string",
+                      "description": "대기관측 장비 설치 깊이"
+                    },
+                    "atmcObsrDeviceNm": {
+                      "type": "string",
+                      "description": "대기관측 장비명"
+                    },
+                    "cnstrctInsttCtnt": {
+                      "type": "string",
+                      "description": "시공기관"
+                    },
+                    "dphValue": {
+                      "type": "string",
+                      "description": "굴착 깊이"
+                    },
+                    "extnCsngCalbr": {
+                      "type": "string",
+                      "description": "외부 케이싱 직경"
+                    },
+                    "extnCsngInstlSctnCtnt": {
+                      "type": "string",
+                      "description": "외부 케이싱 설치 구간"
+                    },
+                    "extnCsngMtrqltCtnt": {
+                      "type": "string",
+                      "description": "외부 케이싱 재질"
+                    },
+                    "gennum": {
+                      "type": "string",
+                      "description": "관측정 고유번호"
+                    },
+                    "instlDe": {
+                      "type": "string",
+                      "description": "설치일"
+                    },
+                    "intnCsngCalbr": {
+                      "type": "string",
+                      "description": "내부 케이싱 직경"
+                    },
+                    "intnCsngInstlSctnCtnt": {
+                      "type": "string",
+                      "description": "내부 케이싱 설치 구간"
+                    },
+                    "intnCsngMtrqltCtnt": {
+                      "type": "string",
+                      "description": "내부 케이싱 재질"
+                    },
+                    "laValue": {
+                      "type": "string",
+                      "description": "위도"
+                    },
+                    "loValue": {
+                      "type": "string",
+                      "description": "경도"
+                    },
+                    "lwprtDggCalbr": {
+                      "type": "string",
+                      "description": "하부 굴착 직경"
+                    },
+                    "obsrvtSpwrKndCode": {
+                      "type": "string",
+                      "description": "관측정 종류 코드"
+                    },
+                    "sdtaInsttNm": {
+                      "type": "string",
+                      "description": "데이터 제공 기관"
+                    },
+                    "spotNm": {
+                      "type": "string",
+                      "description": "관측소 명칭"
+                    },
+                    "strenaCalbr": {
+                      "type": "string",
+                      "description": "스트레이너 직경"
+                    },
+                    "strenaInstlSctnCtnt": {
+                      "type": "string",
+                      "description": "스트레이너 설치 구간"
+                    },
+                    "strenaMtrqltCtnt": {
+                      "type": "string",
+                      "description": "스트레이너 재질"
+                    },
+                    "suprrDggCalbr": {
+                      "type": "string",
+                      "description": "상부 굴착 직경"
+                    },
+                    "wellStleCode": {
+                      "type": "string",
+                      "description": "관정 형식 코드"
+                    },
+                    "amtrnflmAt": {
+                      "type": "string",
+                      "description": "침전 발생 여부"
+                    },
+                    "amtrnflmMesureAt": {
+                      "type": "string",
+                      "description": "침적 측정 여부"
+                    },
+                    "obsrIemNm": {
+                      "type": "string",
+                      "description": "관측 항목명"
+                    },
+                    "relateObsrvtCtnt": {
+                      "type": "string",
+                      "description": "관련 관측 내용"
+                    },
+                    "rokNm": {
+                      "type": "string",
+                      "description": "암석명"
+                    },
+                    "transcoeCtnt": {
+                      "type": "string",
+                      "description": "전환 계수 내용"
+                    },
+                    "transrateValue": {
+                      "type": "string",
+                      "description": "전환율 값"
+                    },
+                    "useAt": {
+                      "type": "string",
+                      "description": "사용 여부"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "integer",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "integer",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "integer",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://opendata.kwater.or.kr/openapi-data/service/pubd/ngw/ugrwtrSpecInfo/list",
+      "oprtinNm": "지하수 제원정보 조회 서비스",
+      "oprtinDc": "지하수 관측정의 위치, 구조, 장비, 시공 이력 등 종합 제원 정보를 제공하는 서비스입니다.",
+      "gwSvcNm": "SpecInfoList",
+      "operationId": "SpecInfoList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "addr",
+                      "paramtrDc": "관측정 주소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "alValue",
+                      "paramtrDc": "지하수 수위",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "atmcObsrDeviceInstlDph",
+                      "paramtrDc": "대기관측 장비 설치 깊이",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "atmcObsrDeviceNm",
+                      "paramtrDc": "대기관측 장비명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cnstrctInsttCtnt",
+                      "paramtrDc": "시공기관",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dphValue",
+                      "paramtrDc": "굴착 깊이",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "extnCsngCalbr",
+                      "paramtrDc": "외부 케이싱 직경",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "extnCsngInstlSctnCtnt",
+                      "paramtrDc": "외부 케이싱 설치 구간",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "extnCsngMtrqltCtnt",
+                      "paramtrDc": "외부 케이싱 재질",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "gennum",
+                      "paramtrDc": "관측정 고유번호",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "instlDe",
+                      "paramtrDc": "설치일",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "intnCsngCalbr",
+                      "paramtrDc": "내부 케이싱 직경",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "intnCsngInstlSctnCtnt",
+                      "paramtrDc": "내부 케이싱 설치 구간",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "intnCsngMtrqltCtnt",
+                      "paramtrDc": "내부 케이싱 재질",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "laValue",
+                      "paramtrDc": "위도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "loValue",
+                      "paramtrDc": "경도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lwprtDggCalbr",
+                      "paramtrDc": "하부 굴착 직경",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrvtSpwrKndCode",
+                      "paramtrDc": "관측정 종류 코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sdtaInsttNm",
+                      "paramtrDc": "데이터 제공 기관",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "spotNm",
+                      "paramtrDc": "관측소 명칭",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "strenaCalbr",
+                      "paramtrDc": "스트레이너 직경",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "strenaInstlSctnCtnt",
+                      "paramtrDc": "스트레이너 설치 구간",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "strenaMtrqltCtnt",
+                      "paramtrDc": "스트레이너 재질",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "suprrDggCalbr",
+                      "paramtrDc": "상부 굴착 직경",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wellStleCode",
+                      "paramtrDc": "관정 형식 코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "amtrnflmAt",
+                      "paramtrDc": "침전 발생 여부",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "amtrnflmMesureAt",
+                      "paramtrDc": "침적 측정 여부",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrIemNm",
+                      "paramtrDc": "관측 항목명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "relateObsrvtCtnt",
+                      "paramtrDc": "관련 관측 내용",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rokNm",
+                      "paramtrDc": "암석명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "transcoeCtnt",
+                      "paramtrDc": "전환 계수 내용",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "transrateValue",
+                      "paramtrDc": "전환율 값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "useAt",
+                      "paramtrDc": "사용 여부",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

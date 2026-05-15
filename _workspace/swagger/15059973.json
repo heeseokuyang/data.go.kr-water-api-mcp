@@ -1,0 +1,653 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "해역명, 생태구명, 정점명, 조사시작일, 조사종료일을 이용해 해역코드, 해역명, 생태구지역코드, 생태구지역명, 정점코드, 정점명, 관측년도, 관측월, 관측일자, 날씨, 수온표층, 수온저층, 염분표층, 염분저층, 수소이온농도표층, 수소이온농도저층, 용존산소량표층, 용존산소량저층, 화학적산소요구량표층, 화학적산소요구량저층, 암모니아성질소표층, 암모니아성질소저층, 아질산성질소표층, 아질산성질소저층, 질산성질소표층, 질산성질소저층, 용존무기질소표층, 용존무기질소저층, 총질소표층, 총질소저층, 용존무기인표층, 용존무기인저층, 총인표층, 총인저층, 규산규소표층, 규산규소저층, 부유물질표층, 부유물질저층, 클로로필A표층, 클로로필A저층, WQI등급, WQI점수를 조회하는 공공데이터 API서비스 입니다.",
+    "version": "1.0.0",
+    "title": "해양환경공단_해양환경측정망 관측서비스"
+  },
+  "host": "apis.data.go.kr/B553931/service/OceansNemoService2",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getOceansNemo2": {
+      "get": {
+        "responses": {
+          "100": {
+            "description": "일자 파라미터 형식이 맞지 않습니다. yyyymmdd형식으로 요청하세요"
+          },
+          "101": {
+            "description": "데이터 요청일이 초과 되었습니다. 시작일 종료일을 확인하세요"
+          },
+          "103": {
+            "description": "파라미터 형식이 맞지 않거나 크기가 맞지 않습니다"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드"
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지"
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "num": {
+                              "type": "integer",
+                              "description": "일련번호"
+                            },
+                            "oceanCode": {
+                              "type": "string",
+                              "description": "해역코드"
+                            },
+                            "oceanNm": {
+                              "type": "string",
+                              "description": "해역명"
+                            },
+                            "eclgyZoneAreaCode": {
+                              "type": "string",
+                              "description": "생태구지역코드"
+                            },
+                            "eclgyZoneAreaNm": {
+                              "type": "string",
+                              "description": "생태구지역명"
+                            },
+                            "stnpntCode": {
+                              "type": "string",
+                              "description": "정점코드"
+                            },
+                            "stnpntKoreanNm": {
+                              "type": "string",
+                              "description": "정점명"
+                            },
+                            "obsrYear": {
+                              "type": "string",
+                              "description": "관측년도"
+                            },
+                            "obsrMt": {
+                              "type": "string",
+                              "description": "관측월"
+                            },
+                            "obsrDe": {
+                              "type": "string",
+                              "description": "관측일자"
+                            },
+                            "wethr": {
+                              "type": "string",
+                              "description": "날씨"
+                            },
+                            "wtrtmpSfclyr": {
+                              "type": "string",
+                              "description": "수온표층"
+                            },
+                            "wtrtmpBtmlyr": {
+                              "type": "string",
+                              "description": "수온저층"
+                            },
+                            "salntSfclyr": {
+                              "type": "string",
+                              "description": "염분표층"
+                            },
+                            "salntBtmlyr": {
+                              "type": "string",
+                              "description": "염분저층"
+                            },
+                            "phDnstySfclyr": {
+                              "type": "string",
+                              "description": "수소이온농도표층"
+                            },
+                            "phDnstyBtmlyr": {
+                              "type": "string",
+                              "description": "수소이온농도저층"
+                            },
+                            "doxySfclyr": {
+                              "type": "string",
+                              "description": "용존산소량표층"
+                            },
+                            "doxyBtmlyr": {
+                              "type": "string",
+                              "description": "용존산소량저층"
+                            },
+                            "choxdmSfclyr": {
+                              "type": "string",
+                              "description": "화학적산소요구량표층"
+                            },
+                            "choxdmBtmlyr": {
+                              "type": "string",
+                              "description": "화학적산소요구량저층"
+                            },
+                            "nh4nSfclyr": {
+                              "type": "string",
+                              "description": "암모니아성질소표층"
+                            },
+                            "nh4nBtmlyr": {
+                              "type": "string",
+                              "description": "암모니아성질소저층"
+                            },
+                            "no2nSfclyr": {
+                              "type": "string",
+                              "description": "아질산성질소표층"
+                            },
+                            "no2nBtmlyr": {
+                              "type": "string",
+                              "description": "아질산성질소저층"
+                            },
+                            "no3nSfclyr": {
+                              "type": "string",
+                              "description": "질산성질소표층"
+                            },
+                            "no3nBtmlyr": {
+                              "type": "string",
+                              "description": "질산성질소저층"
+                            },
+                            "dinSfclyr": {
+                              "type": "string",
+                              "description": "용존무기질소표층"
+                            },
+                            "dinBtmlyr": {
+                              "type": "string",
+                              "description": "용존무기질소저층"
+                            },
+                            "totnSfclyr": {
+                              "type": "string",
+                              "description": "총질소표층"
+                            },
+                            "totnBtmlyr": {
+                              "type": "string",
+                              "description": "총질소저층"
+                            },
+                            "dipSfclyr": {
+                              "type": "string",
+                              "description": "용존무기인표층"
+                            },
+                            "dipBtmlyr": {
+                              "type": "string",
+                              "description": "용존무기인저층"
+                            },
+                            "totpSfclyr": {
+                              "type": "string",
+                              "description": "총인표층"
+                            },
+                            "totpBtmlyr": {
+                              "type": "string",
+                              "description": "총인저층"
+                            },
+                            "slcacdSiSfclyr": {
+                              "type": "string",
+                              "description": "규산규소표층"
+                            },
+                            "slcacdSiBtmlyr": {
+                              "type": "string",
+                              "description": "규산규소저층"
+                            },
+                            "fltngMttrSfclyr": {
+                              "type": "string",
+                              "description": "부유물질표층"
+                            },
+                            "fltngMttrBtmlyr": {
+                              "type": "string",
+                              "description": "부유물질저층"
+                            },
+                            "clrplaSfclyr": {
+                              "type": "string",
+                              "description": "클로로필A표층"
+                            },
+                            "clrplaBtmlyr": {
+                              "type": "string",
+                              "description": "클로로필A저층"
+                            },
+                            "eclgyZoneAreaScore": {
+                              "type": "integer",
+                              "description": "WQI점수"
+                            },
+                            "eclgyZoneAreaGrad": {
+                              "type": "string",
+                              "description": "WQI등급"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "integer",
+                      "description": "한 페이지 결과 수"
+                    },
+                    "pageNo": {
+                      "type": "integer",
+                      "description": "페이지번호"
+                    },
+                    "totalCount": {
+                      "type": "integer",
+                      "description": "전체 결과 수"
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "337": {
+            "description": "데이터요청은 30일 이내로 조회 가능합니다."
+          },
+          "338": {
+            "description": "데이터요청은 365일 이내로 조회 가능합니다."
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "해양환경측정망 관측서비스",
+        "description": "해역명, 생태구명, 정점명, 조사시작일, 조사종료일을 이용해 해역코드, 해역명, 생태구지역코드, 생태구지역명, 정점코드, 정점명, 관측년도, 관측월, 관측일자, 날씨, 수온표층, 수온저층, 염분표층, 염분저층, 수소이온농도표층, 수소이온농도저층, 용존산소량표층, 용존산소량저층, 화학적산소요구량표층, 화학적산소요구량저층, 암모니아성질소표층, 암모니아성질소저층, 아질산성질소표층, 아질산성질소저층, 질산성질소표층, 질산성질소저층, 용존무기질소표층, 용존무기질소저층, 총질소표층, 총질소저층, 용존무기인표층, 용존무기인저층, 총인표층, 총인저층, 규산규소표층, 규산규소저층, 부유물질표층, 부유물질저층, 클로로필A표층, 클로로필A저층, WQI등급, WQI점수를 조회하는 공공데이터 API서비스 입니다.",
+        "operationId": "getOceansNemo2",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 발급받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "목록건수",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "OCEAN_NM",
+          "description": "해역명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ECLGY_ZONE_AREA_NM",
+          "description": "생태구명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "STNPNT_KOREAN_NM",
+          "description": "정점명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sdate",
+          "description": "조사시작일",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "edate",
+          "description": "조사종료일",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getOceansNemo2_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "num": {
+                      "type": "integer",
+                      "description": "일련번호"
+                    },
+                    "oceanCode": {
+                      "type": "string",
+                      "description": "해역코드"
+                    },
+                    "oceanNm": {
+                      "type": "string",
+                      "description": "해역명"
+                    },
+                    "eclgyZoneAreaCode": {
+                      "type": "string",
+                      "description": "생태구지역코드"
+                    },
+                    "eclgyZoneAreaNm": {
+                      "type": "string",
+                      "description": "생태구지역명"
+                    },
+                    "stnpntCode": {
+                      "type": "string",
+                      "description": "정점코드"
+                    },
+                    "stnpntKoreanNm": {
+                      "type": "string",
+                      "description": "정점명"
+                    },
+                    "obsrYear": {
+                      "type": "string",
+                      "description": "관측년도"
+                    },
+                    "obsrMt": {
+                      "type": "string",
+                      "description": "관측월"
+                    },
+                    "obsrDe": {
+                      "type": "string",
+                      "description": "관측일자"
+                    },
+                    "wethr": {
+                      "type": "string",
+                      "description": "날씨"
+                    },
+                    "wtrtmpSfclyr": {
+                      "type": "string",
+                      "description": "수온표층"
+                    },
+                    "wtrtmpBtmlyr": {
+                      "type": "string",
+                      "description": "수온저층"
+                    },
+                    "salntSfclyr": {
+                      "type": "string",
+                      "description": "염분표층"
+                    },
+                    "salntBtmlyr": {
+                      "type": "string",
+                      "description": "염분저층"
+                    },
+                    "phDnstySfclyr": {
+                      "type": "string",
+                      "description": "수소이온농도표층"
+                    },
+                    "phDnstyBtmlyr": {
+                      "type": "string",
+                      "description": "수소이온농도저층"
+                    },
+                    "doxySfclyr": {
+                      "type": "string",
+                      "description": "용존산소량표층"
+                    },
+                    "doxyBtmlyr": {
+                      "type": "string",
+                      "description": "용존산소량저층"
+                    },
+                    "choxdmSfclyr": {
+                      "type": "string",
+                      "description": "화학적산소요구량표층"
+                    },
+                    "choxdmBtmlyr": {
+                      "type": "string",
+                      "description": "화학적산소요구량저층"
+                    },
+                    "nh4nSfclyr": {
+                      "type": "string",
+                      "description": "암모니아성질소표층"
+                    },
+                    "nh4nBtmlyr": {
+                      "type": "string",
+                      "description": "암모니아성질소저층"
+                    },
+                    "no2nSfclyr": {
+                      "type": "string",
+                      "description": "아질산성질소표층"
+                    },
+                    "no2nBtmlyr": {
+                      "type": "string",
+                      "description": "아질산성질소저층"
+                    },
+                    "no3nSfclyr": {
+                      "type": "string",
+                      "description": "질산성질소표층"
+                    },
+                    "no3nBtmlyr": {
+                      "type": "string",
+                      "description": "질산성질소저층"
+                    },
+                    "dinSfclyr": {
+                      "type": "string",
+                      "description": "용존무기질소표층"
+                    },
+                    "dinBtmlyr": {
+                      "type": "string",
+                      "description": "용존무기질소저층"
+                    },
+                    "totnSfclyr": {
+                      "type": "string",
+                      "description": "총질소표층"
+                    },
+                    "totnBtmlyr": {
+                      "type": "string",
+                      "description": "총질소저층"
+                    },
+                    "dipSfclyr": {
+                      "type": "string",
+                      "description": "용존무기인표층"
+                    },
+                    "dipBtmlyr": {
+                      "type": "string",
+                      "description": "용존무기인저층"
+                    },
+                    "totpSfclyr": {
+                      "type": "string",
+                      "description": "총인표층"
+                    },
+                    "totpBtmlyr": {
+                      "type": "string",
+                      "description": "총인저층"
+                    },
+                    "slcacdSiSfclyr": {
+                      "type": "string",
+                      "description": "규산규소표층"
+                    },
+                    "slcacdSiBtmlyr": {
+                      "type": "string",
+                      "description": "규산규소저층"
+                    },
+                    "fltngMttrSfclyr": {
+                      "type": "string",
+                      "description": "부유물질표층"
+                    },
+                    "fltngMttrBtmlyr": {
+                      "type": "string",
+                      "description": "부유물질저층"
+                    },
+                    "clrplaSfclyr": {
+                      "type": "string",
+                      "description": "클로로필A표층"
+                    },
+                    "clrplaBtmlyr": {
+                      "type": "string",
+                      "description": "클로로필A저층"
+                    },
+                    "eclgyZoneAreaScore": {
+                      "type": "integer",
+                      "description": "WQI점수"
+                    },
+                    "eclgyZoneAreaGrad": {
+                      "type": "string",
+                      "description": "WQI등급"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "integer",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "integer",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "integer",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.meis.go.kr/service/OceansNemoService/getOceansNemo",
+      "oprtinNm": "해양환경측정망 관측서비스",
+      "oprtinDc": "해역명, 생태구명, 정점명, 조사시작일, 조사종료일을 이용해 해역코드, 해역명, 생태구지역코드, 생태구지역명, 정점코드, 정점명, 관측년도, 관측월, 관측일자, 날씨, 수온표층, 수온저층, 염분표층, 염분저층, 수소이온농도표층, 수소이온농도저층, 용존산소량표층, 용존산소량저층, 화학적산소요구량표층, 화학적산소요구량저층, 암모니아성질소표층, 암모니아성질소저층, 아질산성질소표층, 아질산성질소저층, 질산성질소표층, 질산성질소저층, 용존무기질소표층, 용존무기질소저층, 총질소표층, 총질소저층, 용존무기인표층, 용존무기인저층, 총인표층, 총인저층, 규산규소표층, 규산규소저층, 부유물질표층, 부유물질저층, 클로로필A표층, 클로로필A저층, WQI등급, WQI점수를 조회하는 공공데이터 API서비스 입니다.",
+      "gwSvcNm": "getOceansNemo2",
+      "operationId": "getOceansNemo2",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "ServiceKey",
+          "paramtrDc": "공공데이터포털에서 발급받은 인증키",
+          "paramtrBassValue": "인증키 (URL- Encode)",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지 번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "목록건수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "OCEAN_NM",
+          "paramtrDc": "해역명",
+          "paramtrBassValue": "동해",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "ECLGY_ZONE_AREA_NM",
+          "paramtrDc": "생태구명",
+          "paramtrBassValue": "동해",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "STNPNT_KOREAN_NM",
+          "paramtrDc": "정점명",
+          "paramtrBassValue": "거진",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sdate",
+          "paramtrDc": "조사시작일",
+          "paramtrBassValue": "20190201",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "edate",
+          "paramtrDc": "조사종료일",
+          "paramtrBassValue": "20190531",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ]
+    }
+  ]
+}

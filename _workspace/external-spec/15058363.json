@@ -1,0 +1,30 @@
+{
+  "id": "15058363",
+  "title": "경기도_하수도 보급률 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058363/openapi.do",
+  "description": "이 데이터는 경기도 내 각 시군의 하수도 보급률 현황을 집계한 자료로, 총인구수, 시군의 총면적, 하수처리구역면적, 그리고 하수도 보급률(%) 등의 정보를 제공합니다. 하수도 보급률은 공공 하수처리시설이 서비스를 제공하는 인구 또는 면적의 비율을 의미하며, 이는 지역의 환경기초시설 구축 수준을 평가하는 중요한 지표로 활용됩니다. 데이터는 지역별 환경정책 수립, 도시계획, 공공 위생 및 수질개선 사업 등의 기반 자료로 사용될 수 있습니다. XML 및 JSON 형식의 API로 접근이 가능하며, 누구나 자유롭게 활용할 수 있습니다.\r\n-",
+  "matched_keywords": [
+    "하수도",
+    "하수처리",
+    "오수",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4446,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_하수도 보급률 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "15001015",
+  "title": "대구광역시_시설정보 조회 서비스",
+  "org_nm": "대구광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15001015/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://www.dgwater.go.kr/api/openData/CntrwkList"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "대구광역시",
+    "관리부서명": "상수도사업본부 정보통신과",
+    "관리부서 전화번호": "var telNo = \"0536702168\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON",
+    "활용신청": "139",
+    "키워드": "대구,상수도,시설정보,상수도공사,대구상수도",
+    "등록일": "2014-05-15",
+    "수정일": "2025-12-31",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "제3자 권리 포함 : 저작권 표시 공공저작물 : 출처표시 (제 1유형)",
+    "참고문서": "대구광역시상수도사업본부 OpenAPI 활용 가이드_시설정보 조회 서비스.docx"
+  },
+  "operations": [
+    {
+      "name": "일반공사 정보를 제공하는 서비스",
+      "parameters": [
+        {
+          "ko": "시작년월일",
+          "name": "startdate",
+          "size": "8",
+          "required": "optional",
+          "sample": "20240924",
+          "desc": "시작년월일"
+        },
+        {
+          "ko": "종료년월일",
+          "name": "enddate",
+          "size": "8",
+          "required": "optional",
+          "sample": "202401024",
+          "desc": "종료년월일"
+        },
+        {
+          "ko": "공사구분",
+          "name": "gubun",
+          "size": "10",
+          "required": "optional",
+          "sample": "A2",
+          "desc": "공사구분 정보"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageno",
+          "size": "15",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호 정보"
+        },
+        {
+          "ko": "페이지행개수",
+          "name": "pageunit",
+          "size": "15",
+          "required": "optional",
+          "sample": "10",
+          "desc": "페이지행개수 정보"
+        },
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "포털에서 받은 인증키"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과정보",
+          "name": "rsMsg",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "응답 상태 정보"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "message",
+          "size": "50",
+          "required": "optional",
+          "sample": "",
+          "desc": "응답 메시지"
+        },
+        {
+          "ko": "결과코드",
+          "name": "statusCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "S",
+          "desc": "처리 결과 코드(S:성공)"
+        },
+        {
+          "ko": "항목구분",
+          "name": "header",
+          "size": "50",
+          "required": "optional",
+          "sample": "공사번호, 공사구분, 공사종별, 공사명, 착공일자, 준공일자, 계약일자",
+          "desc": "컬럼명 배열(항목구분)"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "count",
+          "size": "10",
+          "required": "optional",
+          "sample": "2",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "목록",
+          "name": "list",
+          "size": "50",
+          "required": "optional",
+          "sample": "",
+          "desc": "조회 결과 목록"
+        },
+        {
+          "ko": "공사구분",
+          "name": "gubun",
+          "size": "20",
+          "required": "optional",
+          "sample": "일반공사",
+          "desc": "공사구분"
+        },
+        {
+          "ko": "공사종별",
+          "name": "type",
+          "size": "10",
+          "required": "optional",
+          "sample": "관로",
+          "desc": "공사종별"
+        },
+        {
+          "ko": "공사명",
+          "name": "connm",
+          "size": "100",
+          "required": "optional",
+          "sample": "서구 내당동 228-1번지 일원 배수관 부설공사",
+          "desc": "공사명"
+        },
+        {
+          "ko": "착공일자",
+          "name": "stworkdt",
+          "size": "8",
+          "required": "optional",
+          "sample": "20250507",
+          "desc": "착공일자"
+        },
+        {
+          "ko": "준공일자",
+          "name": "completedt",
+          "size": "8",
+          "required": "optional",
+          "sample": "20250717",
+          "desc": "준공일자"
+        },
+        {
+          "ko": "계약일자",
+          "name": "condt",
+          "size": "8",
+          "required": "optional",
+          "sample": "20250506",
+          "desc": "계약일자"
+        },
+        {
+          "ko": "공사번호",
+          "name": "consn",
+          "size": "11",
+          "required": "optional",
+          "sample": "20259007929",
+          "desc": "공사번호"
+        }
+      ],
+      "endpoint": "http://www.dgwater.go.kr/api/openData/CntrwkList"
+    }
+  ],
+  "attachments": []
+}

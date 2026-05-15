@@ -1,0 +1,13 @@
+{
+  "id": "15044426",
+  "title": "한국서부발전(주)_발전용수 생산 및 사용량 조회서비스",
+  "type": "A_RICH",
+  "endpoints": [],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "발전소 데이터를 입력하면 한국서부발전 발전용수 생산 및 사용량 조회서비스를 제공합니다."
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "15062696",
+  "title": "한국환경연구원_국토환경성평가_하천구역",
+  "org_nm": "한국환경연구원",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(환경공간정보서비스(ECVAM)) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://ecvam.neins.go.kr",
+  "external_portal_name": "환경공간정보서비스(ECVAM)",
+  "data_go_kr_page": "https://www.data.go.kr/data/15062696/openapi.do",
+  "description": "법령에 의하여 환경보전을 위해 지정한 입지의 타당성 검토가 필요한 지역·지구·구역 등을 평가하여 환경정보로 나타낸 법제적 평가항목",
+  "matched_keywords": [
+    "하천"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2064,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "한국환경연구원_국토환경성평가_하천구역",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

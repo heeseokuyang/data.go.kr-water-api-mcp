@@ -1,0 +1,370 @@
+{
+  "id": "15059975",
+  "title": "해양환경공단_해양환경측정망 근해 관측서비스",
+  "org_nm": "해양환경공단",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15059975/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansNseaService1/getOceansNsea1",
+    "http://apis.data.go.kr/B553931/service/OceansNseaService1"
+  ],
+  "meta": {
+    "분류체계": "환경 - 해양환경",
+    "제공기관": "해양환경공단",
+    "관리부서명": "AI디지털융합처",
+    "관리부서 전화번호": "var telNo = \"0234988552\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "82",
+    "키워드": "수질관측,근해조사,자동측정,해양환경정보,연속자료,환경지표,해역특성,오염도평가",
+    "등록일": "2020-05-19",
+    "수정일": "2025-11-13",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 5,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "15. 해양환경관리공단_해양환경측정망 근해 관측서비스.docx"
+  },
+  "operations": [
+    {
+      "name": "operation_1",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키 (URL- Encode)",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "100",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "목록건수",
+          "name": "numOfRows",
+          "size": "100",
+          "required": "optional",
+          "sample": "10",
+          "desc": "목록건수"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식 ( XML/JSON ) 값이 없으면 xml로 자동설정됨."
+        },
+        {
+          "ko": "해역명",
+          "name": "OCEAN_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "동해",
+          "desc": "해역명"
+        },
+        {
+          "ko": "정점명",
+          "name": "STNPNT_KOREAN_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "남부",
+          "desc": "정점명"
+        },
+        {
+          "ko": "조사시작일",
+          "name": "sdate",
+          "size": "30",
+          "required": "optional",
+          "sample": "20100101",
+          "desc": "조사시작일"
+        },
+        {
+          "ko": "조사종료일",
+          "name": "edate",
+          "size": "30",
+          "required": "optional",
+          "sample": "20101231",
+          "desc": "조사종료일"
+        }
+      ],
+      "response": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지당 표출 데이터 수"
+        },
+        {
+          "ko": "페이지 수",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 수"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "7",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "00:성공"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "10",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "결과코드",
+          "name": "num",
+          "size": "2",
+          "required": "optional",
+          "sample": "1",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "해역코드",
+          "name": "oceanCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "01",
+          "desc": "해역코드"
+        },
+        {
+          "ko": "해역명",
+          "name": "oceanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "동해",
+          "desc": "해역명"
+        },
+        {
+          "ko": "해역상세코드",
+          "name": "oceanDetailCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "02",
+          "desc": "해역상세코드"
+        },
+        {
+          "ko": "해역상세명",
+          "name": "oceanDetailNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "동해남부",
+          "desc": "해역상세명"
+        },
+        {
+          "ko": "정점코드",
+          "name": "stnpntCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "010201",
+          "desc": "정점코드"
+        },
+        {
+          "ko": "정점명",
+          "name": "stnpntKoreanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "동해남부01",
+          "desc": "정점명"
+        },
+        {
+          "ko": "관측년도",
+          "name": "obsrYear",
+          "size": "30",
+          "required": "optional",
+          "sample": "2010",
+          "desc": "관측년도"
+        },
+        {
+          "ko": "관측월",
+          "name": "obsrMt",
+          "size": "30",
+          "required": "optional",
+          "sample": "08",
+          "desc": "관측월"
+        },
+        {
+          "ko": "관측일자",
+          "name": "obsrDe",
+          "size": "30",
+          "required": "optional",
+          "sample": "",
+          "desc": "관측일자"
+        },
+        {
+          "ko": "날씨",
+          "name": "wethr",
+          "size": "50",
+          "required": "optional",
+          "sample": "",
+          "desc": "날씨"
+        },
+        {
+          "ko": "수온",
+          "name": "wtrtmp",
+          "size": "30",
+          "required": "optional",
+          "sample": "22.9631000000",
+          "desc": "수온"
+        },
+        {
+          "ko": "염분",
+          "name": "salnt",
+          "size": "30",
+          "required": "optional",
+          "sample": "35.7455000000",
+          "desc": "염분"
+        },
+        {
+          "ko": "수소이온농도",
+          "name": "phDnsty",
+          "size": "30",
+          "required": "optional",
+          "sample": "8.0500000000",
+          "desc": "수소이온농도"
+        },
+        {
+          "ko": "용존산소량",
+          "name": "doxy",
+          "size": "30",
+          "required": "optional",
+          "sample": "8.3555796610",
+          "desc": "용존산소량"
+        },
+        {
+          "ko": "화학적산소요구량",
+          "name": "choxdm",
+          "size": "30",
+          "required": "optional",
+          "sample": "1.1840000000",
+          "desc": "화학적산소요구량"
+        },
+        {
+          "ko": "암모니아성질소",
+          "name": "nh4n",
+          "size": "30",
+          "required": "optional",
+          "sample": "13.0000000000",
+          "desc": "암모니아성질소"
+        },
+        {
+          "ko": "아질산성질소",
+          "name": "no2n",
+          "size": "30",
+          "required": "optional",
+          "sample": "0E-10",
+          "desc": "아질산성질소"
+        },
+        {
+          "ko": "질산성질소",
+          "name": "no3n",
+          "size": "30",
+          "required": "optional",
+          "sample": "186.0000000000",
+          "desc": "질산성질소"
+        },
+        {
+          "ko": "용존무기질소",
+          "name": "din",
+          "size": "30",
+          "required": "optional",
+          "sample": "199.0000000000",
+          "desc": "용존무기질소"
+        },
+        {
+          "ko": "총질소",
+          "name": "totn",
+          "size": "30",
+          "required": "optional",
+          "sample": "236.1760000000",
+          "desc": "총질소"
+        },
+        {
+          "ko": "용존무기인",
+          "name": "dip",
+          "size": "30",
+          "required": "optional",
+          "sample": "0E-10",
+          "desc": "용존무기인"
+        },
+        {
+          "ko": "총인",
+          "name": "totp",
+          "size": "30",
+          "required": "optional",
+          "sample": "5.0000000000",
+          "desc": "총인"
+        },
+        {
+          "ko": "규산규소",
+          "name": "slcacdSi",
+          "size": "30",
+          "required": "optional",
+          "sample": "45.0000000000",
+          "desc": "규산규소"
+        },
+        {
+          "ko": "부유물질",
+          "name": "fltngMttr",
+          "size": "30",
+          "required": "optional",
+          "sample": "32.0000000000",
+          "desc": "부유물질"
+        },
+        {
+          "ko": "클로로필A",
+          "name": "clrpla",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.6560000000",
+          "desc": "클로로필A"
+        },
+        {
+          "ko": "유분",
+          "name": "oil",
+          "size": "30",
+          "required": "optional",
+          "sample": "",
+          "desc": "유분"
+        },
+        {
+          "ko": "투명도",
+          "name": "trnsprcDgree",
+          "size": "30",
+          "required": "optional",
+          "sample": "20.0000000000",
+          "desc": "투명도"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

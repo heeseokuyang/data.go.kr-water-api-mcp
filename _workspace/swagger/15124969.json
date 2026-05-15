@@ -1,0 +1,838 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "설치신고 접수번호, 수계 번호, 사업승인기관, 관할 기관, 저감시설 코드 정보를 통해 예상 처리 부유물질 효율 값, 예상 처리 생물학적 산소요구량 효율 값 규모 용량 값 정보를 유형별 기준으로 제공하는 비점오염 저감시설 수치 정보 서비스",
+    "version": "1.0.0",
+    "title": "한국환경공단_비점오염저감시설 수치정보"
+  },
+  "host": "apis.data.go.kr/B552584/kecoapi/NppService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getNiExpPrcEfc": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-1-item 항목태그",
+                            "properties": {
+                              "expctPrcsSpnsEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량효율값",
+                                "properties": {}
+                              },
+                              "ctpvNm": {
+                                "type": "string",
+                                "description": "시도명",
+                                "properties": {}
+                              },
+                              "instlDclrFcltRcptNo": {
+                                "type": "string",
+                                "description": "설치신고시설 접수번호",
+                                "properties": {}
+                              },
+                              "rvrNm": {
+                                "type": "string",
+                                "description": "하천명",
+                                "properties": {}
+                              },
+                              "wtstNm": {
+                                "type": "string",
+                                "description": "수계명",
+                                "properties": {}
+                              },
+                              "bizAprvInstNm": {
+                                "type": "string",
+                                "description": "사업 승인 기관명",
+                                "properties": {}
+                              },
+                              "cmptncInstNm": {
+                                "type": "string",
+                                "description": "관할기관명",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "수치정보 예상처리효율",
+        "description": "설치신고시설접수번호, 수계번호, 사업승인기관명, 관할기관명, 저감시설 종류코드 정보를 통해 설치신고시설 접수번호의 하천, 수계, 사업승인기관, 관할기관, 저감시설, 예상처리부유물질 효율값(%), 예상처리생물학적산소요구량 효율값(%) 등을 조회하는 수치정보 예상처리효율 조회 기능",
+        "operationId": "getNiExpPrcEfc",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "instlDclrFcltRcptNo",
+          "description": "설치신고시설 접수번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtstNo",
+          "description": "수계 번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizAprvInstNm",
+          "description": "사업 승인 기관명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "cmptncInstNm",
+          "description": "관할기관명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getNiCpc": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-2-item 항목태그",
+                            "properties": {
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "instlDclrFcltRcptNo": {
+                                "type": "string",
+                                "description": "설치신고시설 접수번호",
+                                "properties": {}
+                              },
+                              "rvrNm": {
+                                "type": "string",
+                                "description": "하천명",
+                                "properties": {}
+                              },
+                              "wtstNm": {
+                                "type": "string",
+                                "description": "수계명",
+                                "properties": {}
+                              },
+                              "bizAprvInstNm": {
+                                "type": "string",
+                                "description": "사업 승인 기관명",
+                                "properties": {}
+                              },
+                              "cmptncInstNm": {
+                                "type": "string",
+                                "description": "관할기관명",
+                                "properties": {}
+                              },
+                              "sclCpctVl": {
+                                "type": "number",
+                                "description": "규모 용량값(㎥/hr)",
+                                "properties": {}
+                              },
+                              "ctpvNm": {
+                                "type": "string",
+                                "description": "시도명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "수치정보 용량",
+        "description": "설치신고시설접수번호, 저감시설 종류코드, 수계정보를 정보를 통해 설치신고시설 접수번호의 하천, 수계, 사업승인기관, 관할기관, 저감시설, 규모 용량값(㎥/hr) 등을 조회하는 수치정보 용량 조회 기능",
+        "operationId": "getNiCpc",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "instlDclrFcltRcptNo",
+          "description": "설치신고시설 접수번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtstNo",
+          "description": "수계 번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizAprvInstNm",
+          "description": "사업 승인 기관명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "cmptncInstNm",
+          "description": "관할기관명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getNiExpPrcEfc_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-1-item 항목태그",
+                    "properties": {
+                      "expctPrcsSpnsEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질효율값"
+                      },
+                      "expctPrcsBodEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량효율값"
+                      },
+                      "ctpvNm": {
+                        "type": "string",
+                        "description": "시도명"
+                      },
+                      "instlDclrFcltRcptNo": {
+                        "type": "string",
+                        "description": "설치신고시설 접수번호"
+                      },
+                      "rvrNm": {
+                        "type": "string",
+                        "description": "하천명"
+                      },
+                      "wtstNm": {
+                        "type": "string",
+                        "description": "수계명"
+                      },
+                      "bizAprvInstNm": {
+                        "type": "string",
+                        "description": "사업 승인 기관명"
+                      },
+                      "cmptncInstNm": {
+                        "type": "string",
+                        "description": "관할기관명"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "getNiCpc_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-2-item 항목태그",
+                    "properties": {
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "instlDclrFcltRcptNo": {
+                        "type": "string",
+                        "description": "설치신고시설 접수번호"
+                      },
+                      "rvrNm": {
+                        "type": "string",
+                        "description": "하천명"
+                      },
+                      "wtstNm": {
+                        "type": "string",
+                        "description": "수계명"
+                      },
+                      "bizAprvInstNm": {
+                        "type": "string",
+                        "description": "사업 승인 기관명"
+                      },
+                      "cmptncInstNm": {
+                        "type": "string",
+                        "description": "관할기관명"
+                      },
+                      "sclCpctVl": {
+                        "type": "number",
+                        "description": "규모 용량값(㎥/hr)"
+                      },
+                      "ctpvNm": {
+                        "type": "string",
+                        "description": "시도명"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.kecoapi.or.kr/kecoapi/NppService/getNiCpc",
+      "oprtinNm": "수치정보 용량",
+      "oprtinDc": "설치신고시설접수번호, 저감시설 종류코드, 수계정보를 정보를 통해 설치신고시설 접수번호의 하천, 수계, 사업승인기관, 관할기관, 저감시설, 규모 용량값(㎥/hr) 등을 조회하는 수치정보 용량 조회 기능",
+      "gwSvcNm": "getNiCpc",
+      "operationId": "getNiCpc",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "API 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "returnType",
+          "paramtrDc": "데이터 타입",
+          "paramtrBassValue": "json",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "instlDclrFcltRcptNo",
+          "paramtrDc": "설치신고시설 접수번호",
+          "paramtrBassValue": "FC0119210003",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtstNo",
+          "paramtrDc": "수계 번호",
+          "paramtrBassValue": "32",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "bizAprvInstNm",
+          "paramtrDc": "사업 승인 기관명",
+          "paramtrBassValue": "만경강수계",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "cmptncInstNm",
+          "paramtrDc": "관할기관명",
+          "paramtrBassValue": "새만금지방환경청",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "decrFcltKndCd",
+          "paramtrDc": "저감시설 종류코드",
+          "paramtrBassValue": "RD0200",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-2-header",
+          "subDefNm": "oper-2-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "응답 메시지 코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "응답 메시지 내용",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-2-body",
+          "subDefNm": "oper-2-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "목록",
+              "arrayYn": "Y",
+              "paramtrDefNm": "#/definitions/oper-2-items",
+              "subDefNm": "oper-2-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "oper-2-item 항목태그",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-2-item",
+                  "subDefNm": "oper-2-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "decrFcltKndNm",
+                      "paramtrDc": "저감시설 종류명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "instlDclrFcltRcptNo",
+                      "paramtrDc": "설치신고시설 접수번호",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rvrNm",
+                      "paramtrDc": "하천명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtstNm",
+                      "paramtrDc": "수계명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "bizAprvInstNm",
+                      "paramtrDc": "사업 승인 기관명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cmptncInstNm",
+                      "paramtrDc": "관할기관명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sclCpctVl",
+                      "paramtrDc": "규모 용량값(㎥/hr)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ctpvNm",
+                      "paramtrDc": "시도명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "응답 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

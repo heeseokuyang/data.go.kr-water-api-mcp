@@ -1,0 +1,962 @@
+{
+  "id": "15048854",
+  "title": "기후에너지환경부 국립환경과학원_먹는샘물 수질검사결과 정보",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15048854/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/Dwqualityservice/getDrinkWaterORGWATR",
+    "http://apis.data.go.kr/1480523/Dwqualityservice"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물이용연구과",
+    "관리부서 전화번호": "var telNo = \"0325608398\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "358",
+    "키워드": "먹는샘물,생수,지하수,샘물,수질기준",
+    "등록일": "2019-01-17",
+    "수정일": "2025-05-20",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "OpenAPI활용가이드_국립환경과학원_먹는샘물수질검사결과DB(수정).docx"
+  },
+  "operations": [
+    {
+      "name": "먹는샘물 제조업체원수 수질검사결과(업체명, 관리기관, 채수일자, 검사담당자, 검사일자, 항목별 적합여부) 정보를 조회한다.",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "4",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "년도",
+          "name": "search_year",
+          "size": "4",
+          "required": "required",
+          "sample": "2018",
+          "desc": "검색 년도"
+        },
+        {
+          "ko": "반기",
+          "name": "search_ht",
+          "size": "2",
+          "required": "required",
+          "sample": "01",
+          "desc": "반기 항목 선택 01:상반기, 02:하반기"
+        },
+        {
+          "ko": "관리기관명",
+          "name": "search_mgc",
+          "size": "100",
+          "required": "required",
+          "sample": "서울특별시",
+          "desc": "관리기관 명 예:)경기도, 대전광역시 등"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "년도",
+          "name": "year",
+          "size": "4",
+          "required": "required",
+          "sample": "2018",
+          "desc": "검사결과 년도"
+        },
+        {
+          "ko": "반기",
+          "name": "ht",
+          "size": "2",
+          "required": "required",
+          "sample": "01",
+          "desc": "해당 반기"
+        },
+        {
+          "ko": "관리기관명",
+          "name": "mgc",
+          "size": "100",
+          "required": "required",
+          "sample": "서울특별시",
+          "desc": "관리기관 구분"
+        },
+        {
+          "ko": "업체명",
+          "name": "entrpsNm",
+          "size": "100",
+          "required": "required",
+          "sample": "샘물주식회사",
+          "desc": "검사대상 업체명"
+        },
+        {
+          "ko": "호정명",
+          "name": "wellNm",
+          "size": "100",
+          "required": "required",
+          "sample": "1호정",
+          "desc": "제조업체원수의 경우 채수 호정명"
+        },
+        {
+          "ko": "검사여부",
+          "name": "chckAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "검사/미검사 구분 (Y:검사, N:미검사)"
+        },
+        {
+          "ko": "미검사사유",
+          "name": "unchckPrvonsh",
+          "size": "2000",
+          "required": "optional",
+          "sample": "해당제품시료 용량부족",
+          "desc": "미검사시 사유"
+        },
+        {
+          "ko": "검사일자",
+          "name": "chckDe",
+          "size": "8",
+          "required": "optional",
+          "sample": "20180202",
+          "desc": "수질검사 검사일자"
+        },
+        {
+          "ko": "검사기관",
+          "name": "chckInstt",
+          "size": "100",
+          "required": "optional",
+          "sample": "보건환경연구원",
+          "desc": "수질검사 수행기관"
+        },
+        {
+          "ko": "채수일자",
+          "name": "wtrsmpleDe",
+          "size": "8",
+          "required": "required",
+          "sample": "20180201",
+          "desc": "호정 채수일자"
+        },
+        {
+          "ko": "일반세균(저온) 측정값",
+          "name": "pcbacValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "일반세균(저온) 측정값 (단위: CFU/mL)"
+        },
+        {
+          "ko": "일반세균(저온) 적합여부",
+          "name": "pcbacStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "일반세균(저온) 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "일반세균(중온) 측정값",
+          "name": "msbacValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "일반세균(중온) 측정값 (단위: CFU/mL)"
+        },
+        {
+          "ko": "일반세균(중온) 적합여부",
+          "name": "msbacStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "일반세균(중온) 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "총대장균군 측정값",
+          "name": "tcoliValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "총대장균군 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "총대장균군 적합여부",
+          "name": "tcoliStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "총대장균군 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "분원성연쇄상구균 측정값",
+          "name": "fcstrValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "분원성연쇄상구균 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "분원성연쇄상구균 적합여부",
+          "name": "fcstrStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "분원성연쇄상구균 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "녹농균 측정값",
+          "name": "psaerValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "녹농균 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "녹농균 적합여부",
+          "name": "psaerStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "녹농균 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "살모넬라 측정값",
+          "name": "smnlaValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "살모넬라 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "살모넬라 적합여부",
+          "name": "smnlaStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "살모넬라 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "쉬겔라 측정값",
+          "name": "shglaValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "쉬겔라 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "쉬겔라 적합여부",
+          "name": "shglaStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "쉬겔라 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "아황산환원혐기성포자형성균 측정값",
+          "name": "sfsraValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "아황산환원혐기성포자형성균 측정값 (단위: ND/250mL)"
+        },
+        {
+          "ko": "아황산환원혐기성포자형성균 적합여부",
+          "name": "sfsraStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "아황산환원혐기성포자형성균 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "납 측정값",
+          "name": "pbValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "납 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "납 적합여부",
+          "name": "pbStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "납 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "불소 측정값",
+          "name": "flrnValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "불소 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "불소 적합여부",
+          "name": "flrnStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "불소 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "비소 측정값",
+          "name": "asValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "비소 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "비소 적합여부",
+          "name": "asStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "비소 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "셀레늄 측정값",
+          "name": "slnumValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "셀레늄 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "셀레늄 적합여부",
+          "name": "slnumStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "셀레늄 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "수은 측정값",
+          "name": "mrcValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "수은 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "수은 적합여부",
+          "name": "mrcStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "수은 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "시안 측정값",
+          "name": "cynValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "시안 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "시안 적합여부",
+          "name": "cynStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "시안 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "크롬 측정값",
+          "name": "crValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "크롬 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "크롬 적합여부",
+          "name": "crStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "크롬 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "암모니아성 질소",
+          "name": "nh4nValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "암모니아성 질소 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "암모니아성 질소 적합여부",
+          "name": "nh4nStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "암모니아성 질소 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "질산성 질소 측정값",
+          "name": "no3nValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "질산성 질소 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "질산성 질소 적합여부",
+          "name": "no3nStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "질산성 질소 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "카드뮴 측정값",
+          "name": "cdmmValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "카드뮴 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "카드뮴 적합여부",
+          "name": "cdmmStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "카드뮴 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "보론 측정값",
+          "name": "boronValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "보론 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "보론 적합여부",
+          "name": "boronStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "보론 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "페놀 측정값",
+          "name": "phnlValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "페놀 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "페놀 적합여부",
+          "name": "phnlStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "페놀 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "다이아지논 측정값",
+          "name": "diaznValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "다이아지논 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "다이아지논 적합여부",
+          "name": "diaznStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "다이아지논 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "파라티온 측정값",
+          "name": "prtoValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "파라티온 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "파라티온 적합여부",
+          "name": "prtoStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "파라티온 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "페니트로티온 측정값",
+          "name": "fntrtoValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "페니트로티온 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "페니트로티온 적합여부",
+          "name": "fntrtoStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "페니트로티온 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "카바릴 측정값",
+          "name": "cbrylValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "카바릴 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "카바릴 적합여부",
+          "name": "cbrylStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "카바릴 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "1.1.1-트리클로로에탄 측정값",
+          "name": "trch111Value",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "1.1.1-트리클로로에탄 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "1.1.1-트리클로로에탄 적합여부",
+          "name": "trch111StbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "1.1.1-트리클로로에탄 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "테트라클로로에틸렌 측정값",
+          "name": "ttcelValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "테트라클로로에틸렌 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "테트라클로로에틸렌 적합여부",
+          "name": "ttcelStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "테트라클로로에틸렌 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "트리클로로에틸렌 측정값",
+          "name": "tceValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "트리클로로에틸렌 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "트리클로로에틸렌 적합여부",
+          "name": "tceStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "트리클로로에틸렌 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "디클로로메탄 측정값",
+          "name": "dcmValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "디클로로메탄 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "디클로로메탄 적합여부",
+          "name": "dcmStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "디클로로메탄 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "벤젠 측정값",
+          "name": "c6h6Value",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "벤젠 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "벤젠 적합여부",
+          "name": "c6h6StbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "벤젠 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "톨루엔 측정값",
+          "name": "tlnValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "톨루엔 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "톨루엔 적합여부",
+          "name": "tlnStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "톨루엔 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "에틸벤젠 측정값",
+          "name": "chchValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "에틸벤젠 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "에틸벤젠 적합여부",
+          "name": "chchStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "에틸벤젠 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "크실렌 측정값",
+          "name": "zylnValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "크실렌 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "크실렌 적합여부",
+          "name": "zylnStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "크실렌 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "1.1디클로로에틸렌 측정값",
+          "name": "dch11Value",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "1.1디클로로에틸렌 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "1.1디클로로에틸렌 적합여부",
+          "name": "dch11StbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "디클로로에틸렌 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "사염화탄소 측정값",
+          "name": "cbttcValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "사염화탄소 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "사염화탄소 적합여부",
+          "name": "cbttcStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "사염화탄소 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "1,2-디브로모-3-클로로프로판 측정값",
+          "name": "db12ch3Value",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "1,2-디브로모-3-클로로프로판 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "1,2-디브로모-3-클로로프로판 적합여부",
+          "name": "db12ch3StbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "1,2-디브로모-3-클로로프로판 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "1,4-다이옥산 측정값",
+          "name": "diox14Value",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "1,4-다이옥산 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "1,4-다이옥산 적합여부",
+          "name": "diox14StbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "1,4-다이옥산 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "과망간산칼륨소비량 측정값",
+          "name": "ppconValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "과망간산칼륨소비량 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "과망간산칼륨소비량 적합여부",
+          "name": "ppconStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "과망간산칼륨소비량 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "냄새 측정값",
+          "name": "smellValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "냄새 측정값 (단위:ND)"
+        },
+        {
+          "ko": "냄새 적합여부",
+          "name": "smellStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "냄새 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "동 측정값",
+          "name": "copprValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "동 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "동 적합여부",
+          "name": "copprStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "동 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "색도 측정값",
+          "name": "chmaValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "색도 측정값 (단위:도)"
+        },
+        {
+          "ko": "색도 적합여부",
+          "name": "chmaStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "색도 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "세제 측정값",
+          "name": "anosurValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "세제 측정값 (단위: ND)"
+        },
+        {
+          "ko": "세제 적합여부",
+          "name": "anosurStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "세제 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "수소이온농도 측정값",
+          "name": "phValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "수소이온농도 측정값 (단위:농도)"
+        },
+        {
+          "ko": "수소이온농도 적합여부",
+          "name": "phStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "수소이온농도 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "아연 측정값",
+          "name": "zincValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "아연 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "아연 적합여부",
+          "name": "zincStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "아연 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "염소이온 측정값",
+          "name": "chloionValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "염소이온 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "염소이온 적합여부",
+          "name": "chloionStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "염소이온 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "탁도 측정값",
+          "name": "turValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "탁도 측정값 (단위:NTU)"
+        },
+        {
+          "ko": "탁도 적합여부",
+          "name": "turStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "탁도 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "황산이온 측정값",
+          "name": "slftionValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "황산이온 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "황산이온 적합여부",
+          "name": "slftionStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "황산이온 적합여부(Y:적합,N:부적합)"
+        },
+        {
+          "ko": "알루미늄 측정값",
+          "name": "almnmValue",
+          "size": "100",
+          "required": "optional",
+          "sample": "0.1",
+          "desc": "알루미늄 측정값 (단위:㎎/L)"
+        },
+        {
+          "ko": "알루미늄 적합여부",
+          "name": "almnmStbltAt",
+          "size": "1",
+          "required": "required",
+          "sample": "Y",
+          "desc": "알루미늄 적합여부(Y:적합,N:부적합)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

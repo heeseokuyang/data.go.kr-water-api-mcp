@@ -1,0 +1,4820 @@
+{
+  "generated_at": "2026-05-14T00:40:56.754Z",
+  "stats": {
+    "total": 297,
+    "callable": 230,
+    "meta_only": 67,
+    "by_source": {
+      "meta-only": 67,
+      "swagger": 81,
+      "parsed-spec": 120,
+      "gims-external": 3,
+      "safetydata-external": 23,
+      "safemap-external": 3
+    },
+    "by_org": {
+      "경기도": 38,
+      "경상남도": 1,
+      "경북 영주시": 1,
+      "경북 영천시": 3,
+      "공공데이터활용지원센터(STD)": 11,
+      "국립생태원": 1,
+      "국토교통부": 7,
+      "기상청": 7,
+      "기후에너지환경부": 1,
+      "국립환경과학원": 17,
+      "한강홍수통제소": 6,
+      "농림수산식품교육문화정보원": 1,
+      "농촌진흥청": 3,
+      "대구공공시설관리공단": 1,
+      "대구광역시": 3,
+      "대구광역시 동구": 4,
+      "대구광역시 서구": 2,
+      "대한석탄공사": 3,
+      "부산광역시": 15,
+      "산림청": 1,
+      "세종특별자치시": 6,
+      "식품의약품안전처": 2,
+      "인천항만공사": 2,
+      "전라남도": 1,
+      "전북특별자치도": 1,
+      "제주특별자치도": 2,
+      "제주특별자치도 제주시": 1,
+      "제주특별자치도개발공사": 2,
+      "충청남도": 1,
+      "충청북도": 8,
+      "한국남동발전": 1,
+      "한국남부발전": 2,
+      "한국농어촌공사": 2,
+      "한국동서발전": 1,
+      "한국서부발전": 3,
+      "한국수력원자력": 6,
+      "한국수자원공사": 63,
+      "한국중부발전": 1,
+      "한국환경공단": 7,
+      "한국환경연구원": 6,
+      "해양수산부": 2,
+      "국립해양조사원": 3,
+      "해양환경공단": 11,
+      "행정안전부": 37
+    }
+  },
+  "entries": [
+    {
+      "id": "15056727",
+      "title": "경기도_하수관로 보급률 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "관로",
+        "하수처리",
+        "오수",
+        "지하수",
+        "빗물",
+        "우수관",
+        "수질"
+      ],
+      "view_cnt": 4035,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056727.json",
+      "callable": false
+    },
+    {
+      "id": "15058026",
+      "title": "경기도_정수장 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "상수도",
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 5213,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058026.json",
+      "callable": false
+    },
+    {
+      "id": "15059221",
+      "title": "경기도_상수원수 수질 검사결과 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수장",
+        "정수",
+        "취수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2747,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059221.json",
+      "callable": false
+    },
+    {
+      "id": "15056507",
+      "title": "경기도_취수장 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "상수도",
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 4344,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056507.json",
+      "callable": false
+    },
+    {
+      "id": "15057709",
+      "title": "경기도_상수도 보급 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 4481,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057709.json",
+      "callable": false
+    },
+    {
+      "id": "15058270",
+      "title": "경기도 하천 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수자원",
+        "수질",
+        "홍수",
+        "제방"
+      ],
+      "view_cnt": 7307,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058270.json",
+      "callable": false
+    },
+    {
+      "id": "15058415",
+      "title": "경기도_약수터 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수",
+        "용수",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 3291,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058415.json",
+      "callable": false
+    },
+    {
+      "id": "15056732",
+      "title": "경기도_상수원 보호구역 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "저수지",
+        "하천",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 6993,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056732.json",
+      "callable": false
+    },
+    {
+      "id": "15057598",
+      "title": "경기도_하수처리장 통계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 6432,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057598.json",
+      "callable": false
+    },
+    {
+      "id": "15058363",
+      "title": "경기도_하수도 보급률 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "오수",
+        "수질"
+      ],
+      "view_cnt": 4446,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058363.json",
+      "callable": false
+    },
+    {
+      "id": "15058536",
+      "title": "경기도_지하수 수질측정 결과 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "용수",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 3807,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058536.json",
+      "callable": false
+    },
+    {
+      "id": "15058543",
+      "title": "경기도_먹는물 수질검사기관 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수도사업",
+        "용수",
+        "수질"
+      ],
+      "view_cnt": 3805,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058543.json",
+      "callable": false
+    },
+    {
+      "id": "15058842",
+      "title": "경기도_하수 처리시설 수질검사 결과 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 3736,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058842.json",
+      "callable": false
+    },
+    {
+      "id": "15059103",
+      "title": "경기도_수질 정화 인공습지 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수처리",
+        "하천",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2910,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059103.json",
+      "callable": false
+    },
+    {
+      "id": "15059260",
+      "title": "경기도_가축분뇨처리시설 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수처리",
+        "하천",
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 5005,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059260.json",
+      "callable": false
+    },
+    {
+      "id": "15059322",
+      "title": "경기도_약수터 수질검사 결과집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "용수",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 2919,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059322.json",
+      "callable": false
+    },
+    {
+      "id": "15011147",
+      "title": "경기도 비점오염 저감시설 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 4882,
+      "source": "meta-only",
+      "spec_path": "external-spec/15011147.json",
+      "callable": false
+    },
+    {
+      "id": "15056685",
+      "title": "경기도 분뇨처리시설 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 12155,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056685.json",
+      "callable": false
+    },
+    {
+      "id": "15056753",
+      "title": "경기도_수질 자동측정소 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 3274,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056753.json",
+      "callable": false
+    },
+    {
+      "id": "15057496",
+      "title": "경기도_소하천 수질 오염도 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 4072,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057496.json",
+      "callable": false
+    },
+    {
+      "id": "15057602",
+      "title": "경기도_수질오염원설치시설(기타) 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 2627,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057602.json",
+      "callable": false
+    },
+    {
+      "id": "15058808",
+      "title": "경기도 수산자원 보호구역 관리 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 3174,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058808.json",
+      "callable": false
+    },
+    {
+      "id": "15059003",
+      "title": "경기도_개인하수 처리시설 관리업체 현황(사업장)",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수질"
+      ],
+      "view_cnt": 4308,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059003.json",
+      "callable": false
+    },
+    {
+      "id": "15112119",
+      "title": "경기도_한탄강수계 수질조사",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 1710,
+      "source": "meta-only",
+      "spec_path": "external-spec/15112119.json",
+      "callable": false
+    },
+    {
+      "id": "15056758",
+      "title": "경기도_물놀이형 수경시설 관리실태 점검결과",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 2966,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056758.json",
+      "callable": false
+    },
+    {
+      "id": "15056933",
+      "title": "경기도_부유쓰레기 수거처리 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "용수",
+        "수질"
+      ],
+      "view_cnt": 107071,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056933.json",
+      "callable": false
+    },
+    {
+      "id": "15057067",
+      "title": "경기도_민방위 급수시설 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "상수도",
+        "용수"
+      ],
+      "view_cnt": 3535,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057067.json",
+      "callable": false
+    },
+    {
+      "id": "15057151",
+      "title": "경기도_배수펌프장 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "펌프장"
+      ],
+      "view_cnt": 5105,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057151.json",
+      "callable": false
+    },
+    {
+      "id": "15057307",
+      "title": "경기도_상수도요금 업종별 부과 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "상수도",
+        "수자원"
+      ],
+      "view_cnt": 3029,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057307.json",
+      "callable": false
+    },
+    {
+      "id": "15056625",
+      "title": "경기도_수질 기본배출 부과금 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 2594,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056625.json",
+      "callable": false
+    },
+    {
+      "id": "15056892",
+      "title": "경기도_공공폐수 처리 시설 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수"
+      ],
+      "view_cnt": 5204,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056892.json",
+      "callable": false
+    },
+    {
+      "id": "15057494",
+      "title": "경기도_상수도요금 총괄 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "상수도"
+      ],
+      "view_cnt": 3478,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057494.json",
+      "callable": false
+    },
+    {
+      "id": "15057506",
+      "title": "경기도_하수슬러지 처리 집계 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수처리"
+      ],
+      "view_cnt": 12719,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057506.json",
+      "callable": false
+    },
+    {
+      "id": "15058140",
+      "title": "경기도_환경오염물질배출업소 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수"
+      ],
+      "view_cnt": 5057,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058140.json",
+      "callable": false
+    },
+    {
+      "id": "15058162",
+      "title": "경기도_자동기상관측장비(AWS) 설치 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 5363,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058162.json",
+      "callable": false
+    },
+    {
+      "id": "15058528",
+      "title": "경기도_물놀이 안전지역 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "문화관광",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 3033,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058528.json",
+      "callable": false
+    },
+    {
+      "id": "15058605",
+      "title": "경기도_하수도요금 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "하수도"
+      ],
+      "view_cnt": 3674,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058605.json",
+      "callable": false
+    },
+    {
+      "id": "15059478",
+      "title": "경기도_가축 분뇨 수집 운반업체 현황",
+      "org_nm": "경기도",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "분뇨"
+      ],
+      "view_cnt": 3798,
+      "source": "meta-only",
+      "spec_path": "external-spec/15059478.json",
+      "callable": false
+    },
+    {
+      "id": "15062554",
+      "title": "경상남도_빗물이용시설 설치현황",
+      "org_nm": "경상남도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "빗물"
+      ],
+      "view_cnt": 4732,
+      "source": "swagger",
+      "spec_path": "swagger/15062554.json",
+      "callable": true
+    },
+    {
+      "id": "15110907",
+      "title": "경상북도 영주시_연도별 하수슬러지 발생 및 처리량",
+      "org_nm": "경북 영주시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수질",
+        "재이용"
+      ],
+      "view_cnt": 1317,
+      "source": "swagger",
+      "spec_path": "swagger/15110907.json",
+      "callable": true
+    },
+    {
+      "id": "15157829",
+      "title": "경상북도 영천시_상수도원격검침 지역별 현황",
+      "org_nm": "경북 영천시",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "상수도",
+        "수도사업",
+        "수자원"
+      ],
+      "view_cnt": 51,
+      "source": "swagger",
+      "spec_path": "swagger/15157829.json",
+      "callable": true
+    },
+    {
+      "id": "15157833",
+      "title": "경상북도 영천시_저수지 보수보강 현황",
+      "org_nm": "경북 영천시",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지",
+        "수자원"
+      ],
+      "view_cnt": 53,
+      "source": "swagger",
+      "spec_path": "swagger/15157833.json",
+      "callable": true
+    },
+    {
+      "id": "15157816",
+      "title": "경상북도 영천시_강우량시설 현황",
+      "org_nm": "경북 영천시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 59,
+      "source": "swagger",
+      "spec_path": "swagger/15157816.json",
+      "callable": true
+    },
+    {
+      "id": "15013114",
+      "title": "전국상수도수질검사표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 16403,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15013114.json",
+      "callable": true
+    },
+    {
+      "id": "15100057",
+      "title": "전국지하수표준이용실태정보표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "취수",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 6152,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15100057.json",
+      "callable": true
+    },
+    {
+      "id": "15017324",
+      "title": "전국먹는물공동시설(약수터)표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 20778,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15017324.json",
+      "callable": true
+    },
+    {
+      "id": "15139206",
+      "title": "전국하천표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 15776,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139206.json",
+      "callable": true
+    },
+    {
+      "id": "15139217",
+      "title": "전국상하수도요금표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도"
+      ],
+      "view_cnt": 15961,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139217.json",
+      "callable": true
+    },
+    {
+      "id": "15139218",
+      "title": "전국저수지및댐표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "저수지",
+        "댐"
+      ],
+      "view_cnt": 9448,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139218.json",
+      "callable": true
+    },
+    {
+      "id": "15034538",
+      "title": "전국소방용수시설표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "용수"
+      ],
+      "view_cnt": 47144,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034538.json",
+      "callable": true
+    },
+    {
+      "id": "15129436",
+      "title": "전국배수펌프장표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "펌프장"
+      ],
+      "view_cnt": 24337,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15129436.json",
+      "callable": true
+    },
+    {
+      "id": "15139221",
+      "title": "전국빗물이용시설표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "빗물"
+      ],
+      "view_cnt": 15357,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139221.json",
+      "callable": true
+    },
+    {
+      "id": "15139223",
+      "title": "전국폐수배출사업장표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수"
+      ],
+      "view_cnt": 10498,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139223.json",
+      "callable": true
+    },
+    {
+      "id": "15139225",
+      "title": "전국폐수처리업체표준데이터",
+      "org_nm": "공공데이터활용지원센터(STD)",
+      "list_type": "STANDARD",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수"
+      ],
+      "view_cnt": 6619,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15139225.json",
+      "callable": true
+    },
+    {
+      "id": "15059022",
+      "title": "국립생태원_습지평가 서비스",
+      "org_nm": "국립생태원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수문"
+      ],
+      "view_cnt": 7175,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059022.json",
+      "callable": true
+    },
+    {
+      "id": "15056655",
+      "title": "국토교통부_수질측정망하천수지점",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "하천",
+        "용수",
+        "배수지",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 7678,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056655.json",
+      "callable": false
+    },
+    {
+      "id": "15057635",
+      "title": "국토교통부_수질측정망공단배수지점",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "하천",
+        "용수",
+        "배수지",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 4815,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057635.json",
+      "callable": false
+    },
+    {
+      "id": "15057734",
+      "title": "국토교통부_수질측정망호소수지점",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "하천",
+        "용수",
+        "배수지",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 5671,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057734.json",
+      "callable": false
+    },
+    {
+      "id": "15057773",
+      "title": "국토교통부_수질측정망도시관류지점",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "하천",
+        "용수",
+        "배수지",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 4774,
+      "source": "meta-only",
+      "spec_path": "external-spec/15057773.json",
+      "callable": false
+    },
+    {
+      "id": "15058706",
+      "title": "국토교통부_수질측정망농업용수지점",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "하천",
+        "용수",
+        "배수지",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 5145,
+      "source": "meta-only",
+      "spec_path": "external-spec/15058706.json",
+      "callable": false
+    },
+    {
+      "id": "15101075",
+      "title": "국토교통부_상수원보호",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 3725,
+      "source": "meta-only",
+      "spec_path": "external-spec/15101075.json",
+      "callable": false
+    },
+    {
+      "id": "15101088",
+      "title": "국토교통부_하수종말처리시설",
+      "org_nm": "국토교통부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 4503,
+      "source": "meta-only",
+      "spec_path": "external-spec/15101088.json",
+      "callable": false
+    },
+    {
+      "id": "15139436",
+      "title": "기상청_적설관측 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "관측소",
+        "수문"
+      ],
+      "view_cnt": 4946,
+      "source": "meta-only",
+      "spec_path": "external-spec/15139436.json",
+      "callable": false
+    },
+    {
+      "id": "15056924",
+      "title": "기상청_레이더영상 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "과학기술",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 19418,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056924.json",
+      "callable": true
+    },
+    {
+      "id": "15057084",
+      "title": "기상청_지상(방재, AWS)기상관측자료 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "과학기술",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 55364,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057084.json",
+      "callable": true
+    },
+    {
+      "id": "15057166",
+      "title": "기상청_레이더관측자료 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "과학기술",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 14617,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057166.json",
+      "callable": true
+    },
+    {
+      "id": "15057260",
+      "title": "기상청_지상기상월보 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "과학기술",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 11990,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057260.json",
+      "callable": true
+    },
+    {
+      "id": "15059060",
+      "title": "기상청_레이더자료(경량화) 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "과학기술",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 10669,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059060.json",
+      "callable": true
+    },
+    {
+      "id": "15139433",
+      "title": "기상청_자동기상관측 조회서비스",
+      "org_nm": "기상청",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 4141,
+      "source": "meta-only",
+      "spec_path": "external-spec/15139433.json",
+      "callable": false
+    },
+    {
+      "id": "15111641",
+      "title": "기후에너지환경부_맞춤형 물환경정보(축산계 오염원 분포현황)",
+      "org_nm": "기후에너지환경부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 1861,
+      "source": "meta-only",
+      "spec_path": "external-spec/15111641.json",
+      "callable": false
+    },
+    {
+      "id": "15058316",
+      "title": "기후에너지환경부 국립환경과학원_환경기초시설 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "관로",
+        "하수처리",
+        "폐수",
+        "용수",
+        "분뇨",
+        "수질",
+        "재이용"
+      ],
+      "view_cnt": 47418,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058316.json",
+      "callable": true
+    },
+    {
+      "id": "15142631",
+      "title": "기후에너지환경부 국립환경과학원_환경영향평가 수리수문정보",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "홍수",
+        "수문"
+      ],
+      "view_cnt": 804,
+      "source": "swagger",
+      "spec_path": "swagger/15142631.json",
+      "callable": true
+    },
+    {
+      "id": "15048854",
+      "title": "기후에너지환경부 국립환경과학원_먹는샘물 수질검사결과 정보",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "취수",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 53920,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15048854.json",
+      "callable": true
+    },
+    {
+      "id": "15057129",
+      "title": "기후에너지환경부 국립환경과학원_산업계 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "수질",
+        "재이용"
+      ],
+      "view_cnt": 44272,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057129.json",
+      "callable": true
+    },
+    {
+      "id": "15081073",
+      "title": "기후에너지환경부 국립환경과학원_수질 DB",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 62150,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15081073.json",
+      "callable": true
+    },
+    {
+      "id": "15142627",
+      "title": "기후에너지환경부 국립환경과학원_환경영향평가 수질정보 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "용수",
+        "수질",
+        "재이용"
+      ],
+      "view_cnt": 1416,
+      "source": "swagger",
+      "spec_path": "swagger/15142627.json",
+      "callable": true
+    },
+    {
+      "id": "15056633",
+      "title": "기후에너지환경부 국립환경과학원_생활계 물사용량 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 46845,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056633.json",
+      "callable": true
+    },
+    {
+      "id": "15057131",
+      "title": "기후에너지환경부 국립환경과학원_하천별 통계 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 45254,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057131.json",
+      "callable": true
+    },
+    {
+      "id": "15057699",
+      "title": "기후에너지환경부 국립환경과학원_축산계 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 45281,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057699.json",
+      "callable": true
+    },
+    {
+      "id": "15126738",
+      "title": "기후에너지환경부 국립환경과학원_조류경보제 조회서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 2706,
+      "source": "swagger",
+      "spec_path": "swagger/15126738.json",
+      "callable": true
+    },
+    {
+      "id": "15057469",
+      "title": "기후에너지환경부 국립환경과학원_기타수질오염원 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 43908,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057469.json",
+      "callable": true
+    },
+    {
+      "id": "15057780",
+      "title": "기후에너지환경부 국립환경과학원_시도 통계 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 45453,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057780.json",
+      "callable": true
+    },
+    {
+      "id": "15058048",
+      "title": "기후에너지환경부 국립환경과학원_권역별 통계 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 44964,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058048.json",
+      "callable": true
+    },
+    {
+      "id": "15058301",
+      "title": "기후에너지환경부 국립환경과학원_매립계 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 43408,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058301.json",
+      "callable": true
+    },
+    {
+      "id": "15058984",
+      "title": "기후에너지환경부 국립환경과학원_시군구 통계 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 46885,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058984.json",
+      "callable": true
+    },
+    {
+      "id": "15059088",
+      "title": "기후에너지환경부 국립환경과학원_유역별 통계 서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 44276,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059088.json",
+      "callable": true
+    },
+    {
+      "id": "15059460",
+      "title": "기후에너지환경부 국립환경과학원_토지계 정보제공서비스",
+      "org_nm": "국립환경과학원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 44612,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059460.json",
+      "callable": true
+    },
+    {
+      "id": "15021448",
+      "title": "기후에너지환경부 한강홍수통제소_용수관련정보",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "상수도",
+        "하천",
+        "용수",
+        "지하수",
+        "수자원",
+        "수질",
+        "홍수",
+        "농업용수"
+      ],
+      "view_cnt": 4259,
+      "source": "meta-only",
+      "spec_path": "external-spec/15021448.json",
+      "callable": false
+    },
+    {
+      "id": "15021450",
+      "title": "기후에너지환경부 한강홍수통제소_수도시설 관련정보",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수도관",
+        "저수지",
+        "댐",
+        "용수",
+        "수자원",
+        "수질",
+        "홍수"
+      ],
+      "view_cnt": 3901,
+      "source": "meta-only",
+      "spec_path": "external-spec/15021450.json",
+      "callable": false
+    },
+    {
+      "id": "3040409",
+      "title": "기후에너지환경부 한강홍수통제소_표준수문DB",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "댐",
+        "하천",
+        "관측소",
+        "홍수",
+        "수문"
+      ],
+      "view_cnt": 11284,
+      "source": "meta-only",
+      "spec_path": "external-spec/3040409.json",
+      "callable": false
+    },
+    {
+      "id": "15141705",
+      "title": "기후에너지환경부 한강홍수통제소_전국 빈도별 국가하천 하천범람 지도 침수심 통계 조회 서비스",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 1271,
+      "source": "swagger",
+      "spec_path": "swagger/15141705.json",
+      "callable": true
+    },
+    {
+      "id": "15141706",
+      "title": "기후에너지환경부 한강홍수통제소_전국 빈도별 지방하천 하천범람 지도 침수심 통계 조회 서비스",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 1484,
+      "source": "swagger",
+      "spec_path": "swagger/15141706.json",
+      "callable": true
+    },
+    {
+      "id": "15141715",
+      "title": "기후에너지환경부 한강홍수통제소_전국 빈도별 도시침수 지도 침수심 통계 조회 서비스",
+      "org_nm": "한강홍수통제소",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 2688,
+      "source": "swagger",
+      "spec_path": "swagger/15141715.json",
+      "callable": true
+    },
+    {
+      "id": "15142143",
+      "title": "농림수산식품교육문화정보원_지역강수량저수율",
+      "org_nm": "농림수산식품교육문화정보원",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지",
+        "용수",
+        "수자원",
+        "농업용수"
+      ],
+      "view_cnt": 451,
+      "source": "meta-only",
+      "spec_path": "external-spec/15142143.json",
+      "callable": false
+    },
+    {
+      "id": "15064109",
+      "title": "농촌진흥청_가축분뇨 통합자료 게시판",
+      "org_nm": "농촌진흥청",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 2826,
+      "source": "meta-only",
+      "spec_path": "external-spec/15064109.json",
+      "callable": false
+    },
+    {
+      "id": "15041703",
+      "title": "농촌진흥청_축산분뇨 처리시설업체",
+      "org_nm": "농촌진흥청",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "분뇨"
+      ],
+      "view_cnt": 4177,
+      "source": "meta-only",
+      "spec_path": "external-spec/15041703.json",
+      "callable": false
+    },
+    {
+      "id": "15041772",
+      "title": "농촌진흥청_축산분뇨 자원화 업체",
+      "org_nm": "농촌진흥청",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "분뇨"
+      ],
+      "view_cnt": 2589,
+      "source": "meta-only",
+      "spec_path": "external-spec/15041772.json",
+      "callable": false
+    },
+    {
+      "id": "15157553",
+      "title": "대구공공시설관리공단_하수 처리 현황_GW",
+      "org_nm": "대구공공시설관리공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "오수",
+        "수질"
+      ],
+      "view_cnt": 93,
+      "source": "swagger",
+      "spec_path": "swagger/15157553.json",
+      "callable": true
+    },
+    {
+      "id": "15001037",
+      "title": "대구광역시_유량정보 조회 서비스",
+      "org_nm": "대구광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 4865,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15001037.json",
+      "callable": true
+    },
+    {
+      "id": "15001024",
+      "title": "대구광역시_수질정보 조회 서비스",
+      "org_nm": "대구광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "수질"
+      ],
+      "view_cnt": 7304,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15001024.json",
+      "callable": true
+    },
+    {
+      "id": "15001015",
+      "title": "대구광역시_시설정보 조회 서비스",
+      "org_nm": "대구광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "수질"
+      ],
+      "view_cnt": 6281,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15001015.json",
+      "callable": true
+    },
+    {
+      "id": "15110538",
+      "title": "대구광역시 동구_지하수 수질검사 결과",
+      "org_nm": "대구광역시 동구",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "용수",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2432,
+      "source": "swagger",
+      "spec_path": "swagger/15110538.json",
+      "callable": true
+    },
+    {
+      "id": "15110557",
+      "title": "대구광역시 동구_지하수 준공 현황",
+      "org_nm": "대구광역시 동구",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "취수",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2074,
+      "source": "swagger",
+      "spec_path": "swagger/15110557.json",
+      "callable": true
+    },
+    {
+      "id": "15110560",
+      "title": "대구광역시 동구_지하수 폐공 현황",
+      "org_nm": "대구광역시 동구",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 1897,
+      "source": "swagger",
+      "spec_path": "swagger/15110560.json",
+      "callable": true
+    },
+    {
+      "id": "15110565",
+      "title": "대구광역시 동구_저수지 현황",
+      "org_nm": "대구광역시 동구",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지",
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 2660,
+      "source": "swagger",
+      "spec_path": "swagger/15110565.json",
+      "callable": true
+    },
+    {
+      "id": "15110468",
+      "title": "대구광역시 서구_지하수시설현황",
+      "org_nm": "대구광역시 서구",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "용수",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2132,
+      "source": "swagger",
+      "spec_path": "swagger/15110468.json",
+      "callable": true
+    },
+    {
+      "id": "15110453",
+      "title": "대구광역시 서구_대기 수질 환경오염배출사업장 현황",
+      "org_nm": "대구광역시 서구",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 5160,
+      "source": "swagger",
+      "spec_path": "swagger/15110453.json",
+      "callable": true
+    },
+    {
+      "id": "15060837",
+      "title": "대한석탄공사_석탄광산 주변 수질데이터",
+      "org_nm": "대한석탄공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 2581,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15060837.json",
+      "callable": true
+    },
+    {
+      "id": "15128015",
+      "title": "대한석탄공사_(구)화순광업소 수질정화장치 설치 현황 조회 서비스",
+      "org_nm": "대한석탄공사",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 859,
+      "source": "swagger",
+      "spec_path": "swagger/15128015.json",
+      "callable": true
+    },
+    {
+      "id": "15128016",
+      "title": "대한석탄공사_(구)화순광업소 수질정화시설 설치 현황 조회 서비스",
+      "org_nm": "대한석탄공사",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 736,
+      "source": "swagger",
+      "spec_path": "swagger/15128016.json",
+      "callable": true
+    },
+    {
+      "id": "15064526",
+      "title": "부산광역시_상수도_단수현황",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도관",
+        "정수장",
+        "정수",
+        "배수지",
+        "수질",
+        "홍수"
+      ],
+      "view_cnt": 7075,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15064526.json",
+      "callable": true
+    },
+    {
+      "id": "15057385",
+      "title": "부산광역시_오늘의 수질 정보 조회",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수장",
+        "정수",
+        "용수",
+        "수질"
+      ],
+      "view_cnt": 4938,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057385.json",
+      "callable": true
+    },
+    {
+      "id": "15058570",
+      "title": "부산광역시_우리동네 수질 정보 조회",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "용수",
+        "배수지",
+        "수질"
+      ],
+      "view_cnt": 5090,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058570.json",
+      "callable": true
+    },
+    {
+      "id": "15004513",
+      "title": "부산광역시_상수도 공사 현황",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도관",
+        "수질"
+      ],
+      "view_cnt": 5971,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15004513.json",
+      "callable": true
+    },
+    {
+      "id": "15040628",
+      "title": "부산광역시_하천 수질(자동측정망) 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 4746,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15040628.json",
+      "callable": true
+    },
+    {
+      "id": "15034078",
+      "title": "부산광역시_실시간 낙동강 염분 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "취수",
+        "수질",
+        "수문"
+      ],
+      "view_cnt": 4771,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034078.json",
+      "callable": true
+    },
+    {
+      "id": "15034079",
+      "title": "부산광역시_하천 수질(수질측정망) 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 6326,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034079.json",
+      "callable": true
+    },
+    {
+      "id": "15034083",
+      "title": "부산광역시_민방위 비상 급수시설 수질 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "용수",
+        "수질"
+      ],
+      "view_cnt": 3652,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034083.json",
+      "callable": true
+    },
+    {
+      "id": "15058756",
+      "title": "부산광역시_하수처리시설 일일수질 현황 서비스",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수질"
+      ],
+      "view_cnt": 4628,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058756.json",
+      "callable": true
+    },
+    {
+      "id": "15059252",
+      "title": "부산광역시_하수처리시설 월별 평균 수질현황 서비스",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수질"
+      ],
+      "view_cnt": 4002,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059252.json",
+      "callable": true
+    },
+    {
+      "id": "3076459",
+      "title": "부산광역시_먹는물 공동시설(약수터) 수질검사 결과 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 5158,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/3076459.json",
+      "callable": true
+    },
+    {
+      "id": "15034074",
+      "title": "부산광역시_주요 하천 수위 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 7037,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034074.json",
+      "callable": true
+    },
+    {
+      "id": "15034080",
+      "title": "부산광역시_해수욕장 수질 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 5876,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034080.json",
+      "callable": true
+    },
+    {
+      "id": "15034081",
+      "title": "부산광역시_해양환경 측정(망) 정보",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 4295,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15034081.json",
+      "callable": true
+    },
+    {
+      "id": "15088941",
+      "title": "부산광역시_환경오염 배출시설",
+      "org_nm": "부산광역시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질"
+      ],
+      "view_cnt": 4445,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15088941.json",
+      "callable": true
+    },
+    {
+      "id": "15074803",
+      "title": "산림청_사방댐 정보",
+      "org_nm": "산림청",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "댐"
+      ],
+      "view_cnt": 10680,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15074803.json",
+      "callable": true
+    },
+    {
+      "id": "15098373",
+      "title": "세종특별자치시_세종특별자치시 마을상수도및소규모급수시설현황 조회 서비스",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "상수도",
+        "관로",
+        "취수",
+        "배수지"
+      ],
+      "view_cnt": 1954,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098373.json",
+      "callable": true
+    },
+    {
+      "id": "15098403",
+      "title": "세종특별자치시_세종특별자치시 상수도 기반시설 현황 조회 서비스",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 1548,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098403.json",
+      "callable": true
+    },
+    {
+      "id": "15098499",
+      "title": "세종특별자치시_세종특별자치시 지방하천 현황",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "하천",
+        "수자원"
+      ],
+      "view_cnt": 2557,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098499.json",
+      "callable": true
+    },
+    {
+      "id": "15098292",
+      "title": "세종특별자치시_세종특별자치시 가압장현황 조회 서비스",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "가압장"
+      ],
+      "view_cnt": 1476,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098292.json",
+      "callable": true
+    },
+    {
+      "id": "15098323",
+      "title": "세종특별자치시_세종특별자치시 공공하수처리 시설현황 조회 서비스",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "하수처리"
+      ],
+      "view_cnt": 2371,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098323.json",
+      "callable": true
+    },
+    {
+      "id": "15098385",
+      "title": "세종특별자치시_세종특별자치시 배수펌프장 시설 현황 조회 서비스",
+      "org_nm": "세종특별자치시",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "펌프장"
+      ],
+      "view_cnt": 2066,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098385.json",
+      "callable": true
+    },
+    {
+      "id": "15111830",
+      "title": "식품의약품안전처_지하수 수질측정망 측정결과",
+      "org_nm": "식품의약품안전처",
+      "list_type": "OPEN API",
+      "category_nm": "식품건강",
+      "matched_keywords": [
+        "용수",
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망",
+        "농업용수"
+      ],
+      "view_cnt": 1228,
+      "source": "meta-only",
+      "spec_path": "external-spec/15111830.json",
+      "callable": false
+    },
+    {
+      "id": "15111822",
+      "title": "식품의약품안전처_물환경 수질정보",
+      "org_nm": "식품의약품안전처",
+      "list_type": "OPEN API",
+      "category_nm": "식품건강",
+      "matched_keywords": [
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 1342,
+      "source": "meta-only",
+      "spec_path": "external-spec/15111822.json",
+      "callable": false
+    },
+    {
+      "id": "15157668",
+      "title": "인천항만공사_갑문 수위관련 정보 조회 서비스",
+      "org_nm": "인천항만공사",
+      "list_type": "OPEN API",
+      "category_nm": "교통물류",
+      "matched_keywords": [
+        "수문"
+      ],
+      "view_cnt": 74,
+      "source": "swagger",
+      "spec_path": "swagger/15157668.json",
+      "callable": true
+    },
+    {
+      "id": "15157675",
+      "title": "인천항만공사_갑문운영 보수정보 조회 서비스",
+      "org_nm": "인천항만공사",
+      "list_type": "OPEN API",
+      "category_nm": "교통물류",
+      "matched_keywords": [
+        "수문"
+      ],
+      "view_cnt": 27,
+      "source": "swagger",
+      "spec_path": "swagger/15157675.json",
+      "callable": true
+    },
+    {
+      "id": "15074701",
+      "title": "전라남도_지역별 강우통계 데이터",
+      "org_nm": "전라남도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 3413,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15074701.json",
+      "callable": true
+    },
+    {
+      "id": "15118111",
+      "title": "전북특별자치도_월별 하천 수질측정 현황 조회 서비스",
+      "org_nm": "전북특별자치도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 1831,
+      "source": "swagger",
+      "spec_path": "swagger/15118111.json",
+      "callable": true
+    },
+    {
+      "id": "15145193",
+      "title": "제주특별자치도_상수도 원격 통합검침 데이터",
+      "org_nm": "제주특별자치도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 685,
+      "source": "swagger",
+      "spec_path": "swagger/15145193.json",
+      "callable": true
+    },
+    {
+      "id": "15056017",
+      "title": "제주특별자치도_하수처리장 방류수 실시간 수질정보 조회서",
+      "org_nm": "제주특별자치도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수처리",
+        "수질"
+      ],
+      "view_cnt": 4525,
+      "source": "meta-only",
+      "spec_path": "external-spec/15056017.json",
+      "callable": false
+    },
+    {
+      "id": "15108781",
+      "title": "제주특별자치도 제주시_하천 감시 CCTV 조회 서비스",
+      "org_nm": "제주특별자치도 제주시",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 3033,
+      "source": "swagger",
+      "spec_path": "swagger/15108781.json",
+      "callable": true
+    },
+    {
+      "id": "15092332",
+      "title": "제주특별자치도개발공사_제주삼다수 감시정 지하수위",
+      "org_nm": "제주특별자치도개발공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "지하수"
+      ],
+      "view_cnt": 4673,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15092332.json",
+      "callable": true
+    },
+    {
+      "id": "15092336",
+      "title": "제주특별자치도개발공사_제주표선유역 강수량",
+      "org_nm": "제주특별자치도개발공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "취수"
+      ],
+      "view_cnt": 5348,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15092336.json",
+      "callable": true
+    },
+    {
+      "id": "15107977",
+      "title": "충청남도_지방하천 정보",
+      "org_nm": "충청남도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 2864,
+      "source": "meta-only",
+      "spec_path": "external-spec/15107977.json",
+      "callable": false
+    },
+    {
+      "id": "15078567",
+      "title": "충청북도_수질측정망 운영결과 조사지점현황",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "지하수",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 2715,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15078567.json",
+      "callable": true
+    },
+    {
+      "id": "15078750",
+      "title": "충청북도_수질측정망 운영결과 조사항목",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "지하수",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 2528,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15078750.json",
+      "callable": true
+    },
+    {
+      "id": "15078761",
+      "title": "충청북도_수질측정망 운영결과",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 2940,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15078761.json",
+      "callable": true
+    },
+    {
+      "id": "15078776",
+      "title": "충청북도_수질측정망 운영_월평균측정결과",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 2363,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15078776.json",
+      "callable": true
+    },
+    {
+      "id": "15078968",
+      "title": "충청북도_환경분야정보 물환경 하천수질측정지점",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 3202,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15078968.json",
+      "callable": true
+    },
+    {
+      "id": "15097642",
+      "title": "충청북도_지역하천_위치정보",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 2868,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15097642.json",
+      "callable": true
+    },
+    {
+      "id": "15097643",
+      "title": "충청북도_지역하천 측정정보",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 2795,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15097643.json",
+      "callable": true
+    },
+    {
+      "id": "15097649",
+      "title": "충청북도_지역하천 통계정보",
+      "org_nm": "충청북도",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질"
+      ],
+      "view_cnt": 2254,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15097649.json",
+      "callable": true
+    },
+    {
+      "id": "15119612",
+      "title": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황",
+      "org_nm": "한국남동발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "폐수",
+        "수질"
+      ],
+      "view_cnt": 2454,
+      "source": "swagger",
+      "spec_path": "swagger/15119612.json",
+      "callable": true
+    },
+    {
+      "id": "15125260",
+      "title": "한국남부발전(주)_발전소주변수질정보_GW",
+      "org_nm": "한국남부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "폐수",
+        "수질"
+      ],
+      "view_cnt": 2525,
+      "source": "swagger",
+      "spec_path": "swagger/15125260.json",
+      "callable": true
+    },
+    {
+      "id": "15125339",
+      "title": "한국남부발전(주)_폐수배출 및 수질오염 물질 배출량 현황_GW",
+      "org_nm": "한국남부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "폐수",
+        "수질"
+      ],
+      "view_cnt": 2449,
+      "source": "swagger",
+      "spec_path": "swagger/15125339.json",
+      "callable": true
+    },
+    {
+      "id": "15099919",
+      "title": "한국농어촌공사_농촌용수 저수지 수위정보 조회",
+      "org_nm": "한국농어촌공사",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지",
+        "용수"
+      ],
+      "view_cnt": 19806,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099919.json",
+      "callable": true
+    },
+    {
+      "id": "15104291",
+      "title": "한국농어촌공사_농산어촌지역개발 농촌마을현황",
+      "org_nm": "한국농어촌공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 5075,
+      "source": "swagger",
+      "spec_path": "swagger/15104291.json",
+      "callable": true
+    },
+    {
+      "id": "15119690",
+      "title": "한국동서발전(주)_온배수 배출 현황 정보",
+      "org_nm": "한국동서발전",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질"
+      ],
+      "view_cnt": 2355,
+      "source": "swagger",
+      "spec_path": "swagger/15119690.json",
+      "callable": true
+    },
+    {
+      "id": "15044426",
+      "title": "한국서부발전(주)_발전용수 생산 및 사용량 조회서비스",
+      "org_nm": "한국서부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "폐수",
+        "용수",
+        "수자원",
+        "수질",
+        "재이용"
+      ],
+      "view_cnt": 4880,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15044426.json",
+      "callable": true
+    },
+    {
+      "id": "15118326",
+      "title": "한국서부발전(주)_발전소 배출 수질",
+      "org_nm": "한국서부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "정수",
+        "수질"
+      ],
+      "view_cnt": 2385,
+      "source": "swagger",
+      "spec_path": "swagger/15118326.json",
+      "callable": true
+    },
+    {
+      "id": "15118398",
+      "title": "한국서부발전(주)_발전소 기상정보",
+      "org_nm": "한국서부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "빗물",
+        "수질"
+      ],
+      "view_cnt": 2757,
+      "source": "swagger",
+      "spec_path": "swagger/15118398.json",
+      "callable": true
+    },
+    {
+      "id": "15157692",
+      "title": "한국수력원자력(주)_양양양수발전소 수문 자료",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "댐",
+        "수문"
+      ],
+      "view_cnt": 163,
+      "source": "swagger",
+      "spec_path": "swagger/15157692.json",
+      "callable": true
+    },
+    {
+      "id": "15157700",
+      "title": "한국수력원자력(주)_원자력발전소 실시간 폐수 수질현황",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "폐수",
+        "수질"
+      ],
+      "view_cnt": 135,
+      "source": "swagger",
+      "spec_path": "swagger/15157700.json",
+      "callable": true
+    },
+    {
+      "id": "15157737",
+      "title": "한국수력원자력(주)_양수발전소 수문 자료 현황",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "댐",
+        "수문"
+      ],
+      "view_cnt": 187,
+      "source": "swagger",
+      "spec_path": "swagger/15157737.json",
+      "callable": true
+    },
+    {
+      "id": "15157779",
+      "title": "한국수력원자력(주)_수력 발전소 수문자료 현황",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "용수",
+        "수문"
+      ],
+      "view_cnt": 106,
+      "source": "swagger",
+      "spec_path": "swagger/15157779.json",
+      "callable": true
+    },
+    {
+      "id": "15157696",
+      "title": "한국수력원자력(주)_원자력발전소 실시간 온배수 현황",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "취수"
+      ],
+      "view_cnt": 149,
+      "source": "swagger",
+      "spec_path": "swagger/15157696.json",
+      "callable": true
+    },
+    {
+      "id": "15157777",
+      "title": "한국수력원자력(주)_수력발전소 발전현황",
+      "org_nm": "한국수력원자력",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "수문"
+      ],
+      "view_cnt": 271,
+      "source": "swagger",
+      "spec_path": "swagger/15157777.json",
+      "callable": true
+    },
+    {
+      "id": "15134425",
+      "title": "한국수자원공사_상수도 원수(광역) 수질검사 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2378,
+      "source": "swagger",
+      "spec_path": "swagger/15134425.json",
+      "callable": true
+    },
+    {
+      "id": "15134822",
+      "title": "한국수자원공사_상수도 원수(소규모) 수질검사 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2682,
+      "source": "swagger",
+      "spec_path": "swagger/15134822.json",
+      "callable": true
+    },
+    {
+      "id": "15058500",
+      "title": "한국수자원공사_가뭄 시설물 코드 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "정수장",
+        "정수",
+        "취수",
+        "댐",
+        "용수",
+        "지하수",
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 4480,
+      "source": "swagger",
+      "spec_path": "swagger/15058500.json",
+      "callable": true
+    },
+    {
+      "id": "15090339",
+      "title": "한국수자원공사_상수도법정수질정보 조회 서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "취수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 12655,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15090339.json",
+      "callable": true
+    },
+    {
+      "id": "15056653",
+      "title": "한국수자원공사_실시간 수도정보 유량(시간) 조회 서비스(GW)",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "취수",
+        "수자원",
+        "수질",
+        "가압장"
+      ],
+      "view_cnt": 11194,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056653.json",
+      "callable": true
+    },
+    {
+      "id": "15058037",
+      "title": "한국수자원공사_실시간 수도정보 압력(시간) 조회 서비스(GW)",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "취수",
+        "수자원",
+        "수질",
+        "가압장"
+      ],
+      "view_cnt": 7721,
+      "source": "swagger",
+      "spec_path": "swagger/15058037.json",
+      "callable": true
+    },
+    {
+      "id": "15089952",
+      "title": "한국수자원공사_상수도시설정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수",
+        "취수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 7526,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15089952.json",
+      "callable": true
+    },
+    {
+      "id": "15134145",
+      "title": "한국수자원공사_상수도 정수 수질검사 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "수도사업",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2789,
+      "source": "swagger",
+      "spec_path": "swagger/15134145.json",
+      "callable": true
+    },
+    {
+      "id": "15057290",
+      "title": "한국수자원공사_실시간 수도정보 수질(시간) 조회 서비스(GW)",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 12586,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057290.json",
+      "callable": true
+    },
+    {
+      "id": "15057371",
+      "title": "한국수자원공사_실시간 수도정보 수위(시간) 조회 서비스(GW)",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "수자원",
+        "배수지",
+        "수질"
+      ],
+      "view_cnt": 8087,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057371.json",
+      "callable": true
+    },
+    {
+      "id": "15058262",
+      "title": "한국수자원공사_가뭄 용수공급 체계 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원",
+        "배수지"
+      ],
+      "view_cnt": 4548,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058262.json",
+      "callable": true
+    },
+    {
+      "id": "15099093",
+      "title": "한국수자원공사_지방상수도 수질 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "상수도",
+        "하수도",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 4582,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099093.json",
+      "callable": true
+    },
+    {
+      "id": "15099100",
+      "title": "한국수자원공사_공업생활용수 수질 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "용수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 4859,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099100.json",
+      "callable": true
+    },
+    {
+      "id": "15099110",
+      "title": "한국수자원공사_수문 운영 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "저수지",
+        "댐",
+        "용수",
+        "수자원",
+        "홍수",
+        "수문"
+      ],
+      "view_cnt": 15858,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099110.json",
+      "callable": true
+    },
+    {
+      "id": "15073409",
+      "title": "한국수자원공사_가뭄대응정보_수도시설 제원정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "정수장",
+        "정수",
+        "취수",
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 3123,
+      "source": "swagger",
+      "spec_path": "swagger/15073409.json",
+      "callable": true
+    },
+    {
+      "id": "15073716",
+      "title": "한국수자원공사_가뭄대응정보_지하수 시설 제원정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "취수",
+        "용수",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 3471,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15073716.json",
+      "callable": true
+    },
+    {
+      "id": "15099032",
+      "title": "한국수자원공사_다목적댐 수질 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수",
+        "댐",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 3593,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099032.json",
+      "callable": true
+    },
+    {
+      "id": "15099044",
+      "title": "한국수자원공사_광역정수장 슬러지 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "정수장",
+        "정수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 2827,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099044.json",
+      "callable": true
+    },
+    {
+      "id": "15099094",
+      "title": "한국수자원공사_다목적댐 가뭄정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "하천",
+        "용수",
+        "수자원",
+        "농업용수"
+      ],
+      "view_cnt": 3249,
+      "source": "swagger",
+      "spec_path": "swagger/15099094.json",
+      "callable": true
+    },
+    {
+      "id": "15099104",
+      "title": "한국수자원공사_다목적댐 발전소 운영현황",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원",
+        "홍수",
+        "수문"
+      ],
+      "view_cnt": 2380,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099104.json",
+      "callable": true
+    },
+    {
+      "id": "15099107",
+      "title": "한국수자원공사_수문 제원 현황",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원",
+        "홍수",
+        "수문"
+      ],
+      "view_cnt": 8467,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099107.json",
+      "callable": true
+    },
+    {
+      "id": "15114516",
+      "title": "한국수자원공사_측정망제원조회서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망",
+        "관측소"
+      ],
+      "view_cnt": 2417,
+      "source": "gims-external",
+      "spec_path": "external-spec/15114516.json",
+      "callable": true
+    },
+    {
+      "id": "15134406",
+      "title": "한국수자원공사_지하수 수위 현황",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수자원",
+        "수질",
+        "관측소"
+      ],
+      "view_cnt": 2526,
+      "source": "swagger",
+      "spec_path": "swagger/15134406.json",
+      "callable": true
+    },
+    {
+      "id": "15134417",
+      "title": "한국수자원공사_지하수 오염측정망 수질정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 1342,
+      "source": "swagger",
+      "spec_path": "swagger/15134417.json",
+      "callable": true
+    },
+    {
+      "id": "15134418",
+      "title": "한국수자원공사_지하수 관리측정망 수질정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 1086,
+      "source": "swagger",
+      "spec_path": "swagger/15134418.json",
+      "callable": true
+    },
+    {
+      "id": "15098662",
+      "title": "한국수자원공사_국민체감형 가뭄메시지 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원",
+        "농업용수"
+      ],
+      "view_cnt": 1939,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15098662.json",
+      "callable": true
+    },
+    {
+      "id": "15099026",
+      "title": "한국수자원공사_다목적댐 발전량",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 2293,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099026.json",
+      "callable": true
+    },
+    {
+      "id": "15099040",
+      "title": "한국수자원공사_하수 처리장 폐기물",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 3550,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099040.json",
+      "callable": true
+    },
+    {
+      "id": "15099046",
+      "title": "한국수자원공사_하수처리장 일일 수질",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 5018,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099046.json",
+      "callable": true
+    },
+    {
+      "id": "15099047",
+      "title": "한국수자원공사_용수댐 운영 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "저수지",
+        "댐",
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 5066,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099047.json",
+      "callable": true
+    },
+    {
+      "id": "15099049",
+      "title": "한국수자원공사_다목적댐 운영 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "저수지",
+        "댐",
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 6481,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099049.json",
+      "callable": true
+    },
+    {
+      "id": "15099052",
+      "title": "한국수자원공사_팔당취수장 수질 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "취수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 6985,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099052.json",
+      "callable": true
+    },
+    {
+      "id": "15099103",
+      "title": "한국수자원공사_낙동강 하굿둑 염분2",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수자원",
+        "수질",
+        "수문"
+      ],
+      "view_cnt": 4383,
+      "source": "swagger",
+      "spec_path": "swagger/15099103.json",
+      "callable": true
+    },
+    {
+      "id": "15099105",
+      "title": "한국수자원공사_댐코드 조회",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원",
+        "수문"
+      ],
+      "view_cnt": 5091,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099105.json",
+      "callable": true
+    },
+    {
+      "id": "15099115",
+      "title": "한국수자원공사_우량수위 관측소 운영 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "하천",
+        "지하수",
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 6918,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099115.json",
+      "callable": true
+    },
+    {
+      "id": "15114508",
+      "title": "한국수자원공사_조사시설조회서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 1558,
+      "source": "meta-only",
+      "spec_path": "external-spec/15114508.json",
+      "callable": false
+    },
+    {
+      "id": "15114511",
+      "title": "한국수자원공사_국가지하수측정자료조회서비스(시간자료)",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 5124,
+      "source": "gims-external",
+      "spec_path": "external-spec/15114511.json",
+      "callable": true
+    },
+    {
+      "id": "15133574",
+      "title": "한국수자원공사_지하수 세부용도별 이용 현황",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 992,
+      "source": "swagger",
+      "spec_path": "swagger/15133574.json",
+      "callable": true
+    },
+    {
+      "id": "15133625",
+      "title": "한국수자원공사_지하수 유형별 이용 현황",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 1409,
+      "source": "swagger",
+      "spec_path": "swagger/15133625.json",
+      "callable": true
+    },
+    {
+      "id": "15142476",
+      "title": "한국수자원공사_지하수 제원정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 706,
+      "source": "swagger",
+      "spec_path": "swagger/15142476.json",
+      "callable": true
+    },
+    {
+      "id": "15056826",
+      "title": "한국수자원공사_가뭄 댐 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 4268,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056826.json",
+      "callable": true
+    },
+    {
+      "id": "15057887",
+      "title": "한국수자원공사_가뭄 지하수관측망 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 3160,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057887.json",
+      "callable": true
+    },
+    {
+      "id": "15058887",
+      "title": "한국수자원공사_가뭄 광역정수장 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "정수장",
+        "정수",
+        "수자원"
+      ],
+      "view_cnt": 2967,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058887.json",
+      "callable": true
+    },
+    {
+      "id": "15099021",
+      "title": "한국수자원공사_광역상수도 공급량",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "공공행정",
+      "matched_keywords": [
+        "상수도",
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 3756,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099021.json",
+      "callable": true
+    },
+    {
+      "id": "15099051",
+      "title": "한국수자원공사_다기능보 운영 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "하천",
+        "수자원",
+        "다기능보"
+      ],
+      "view_cnt": 6418,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099051.json",
+      "callable": true
+    },
+    {
+      "id": "15099111",
+      "title": "한국수자원공사_시화조력 수위 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "수문",
+        "방조제"
+      ],
+      "view_cnt": 2378,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15099111.json",
+      "callable": true
+    },
+    {
+      "id": "15114448",
+      "title": "한국수자원공사_개발이용관정조회서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "취수",
+        "지하수",
+        "수자원"
+      ],
+      "view_cnt": 2704,
+      "source": "meta-only",
+      "spec_path": "external-spec/15114448.json",
+      "callable": false
+    },
+    {
+      "id": "15114509",
+      "title": "한국수자원공사_국가지하수측정자료조회서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원",
+        "측정망"
+      ],
+      "view_cnt": 3177,
+      "source": "gims-external",
+      "spec_path": "external-spec/15114509.json",
+      "callable": true
+    },
+    {
+      "id": "15130647",
+      "title": "한국수자원공사_낙동강 하굿둑 강우량",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수자원",
+        "수질"
+      ],
+      "view_cnt": 1016,
+      "source": "swagger",
+      "spec_path": "swagger/15130647.json",
+      "callable": true
+    },
+    {
+      "id": "15140222",
+      "title": "한국수자원공사_수문 방류정보 조회 서비스",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "댐",
+        "수자원",
+        "수문"
+      ],
+      "view_cnt": 5251,
+      "source": "swagger",
+      "spec_path": "swagger/15140222.json",
+      "callable": true
+    },
+    {
+      "id": "15056576",
+      "title": "한국수자원공사_가뭄 수위관측소 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 4993,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056576.json",
+      "callable": true
+    },
+    {
+      "id": "15057106",
+      "title": "한국수자원공사_생공용수 가뭄 예경보 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 4108,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057106.json",
+      "callable": true
+    },
+    {
+      "id": "15057655",
+      "title": "한국수자원공사_가뭄 광역취수장 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "취수",
+        "수자원"
+      ],
+      "view_cnt": 2852,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057655.json",
+      "callable": true
+    },
+    {
+      "id": "15058748",
+      "title": "한국수자원공사_SGI 가뭄지수정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "지하수",
+        "수자원"
+      ],
+      "view_cnt": 6048,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15058748.json",
+      "callable": true
+    },
+    {
+      "id": "15059152",
+      "title": "한국수자원공사_가뭄 기상관측 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 3296,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059152.json",
+      "callable": true
+    },
+    {
+      "id": "15059159",
+      "title": "한국수자원공사_가뭄 강우관측소 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "관측소"
+      ],
+      "view_cnt": 3516,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059159.json",
+      "callable": true
+    },
+    {
+      "id": "15073767",
+      "title": "한국수자원공사_가뭄대응정보_수원시설 운영정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "용수",
+        "수자원"
+      ],
+      "view_cnt": 2935,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15073767.json",
+      "callable": true
+    },
+    {
+      "id": "15056637",
+      "title": "한국수자원공사_SPI 가뭄지수정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 8098,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15056637.json",
+      "callable": true
+    },
+    {
+      "id": "15057865",
+      "title": "한국수자원공사_행정구역 월별 가뭄분석정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 3316,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057865.json",
+      "callable": true
+    },
+    {
+      "id": "15057963",
+      "title": "한국수자원공사_기상 가뭄 예경보 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 4191,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15057963.json",
+      "callable": true
+    },
+    {
+      "id": "15096961",
+      "title": "한국수자원공사_통합 예·경보지수 분석정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 2529,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15096961.json",
+      "callable": true
+    },
+    {
+      "id": "15096968",
+      "title": "한국수자원공사_종합 가뭄체감지수 분석정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 2512,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15096968.json",
+      "callable": true
+    },
+    {
+      "id": "15133195",
+      "title": "한국수자원공사_조선시대 측우기 정보",
+      "org_nm": "한국수자원공사",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 1120,
+      "source": "swagger",
+      "spec_path": "swagger/15133195.json",
+      "callable": true
+    },
+    {
+      "id": "15157011",
+      "title": "한국중부발전(주)_발전용수 생산 및 사용량 조회 서비스",
+      "org_nm": "한국중부발전",
+      "list_type": "OPEN API",
+      "category_nm": "산업고용",
+      "matched_keywords": [
+        "취수",
+        "용수"
+      ],
+      "view_cnt": 234,
+      "source": "swagger",
+      "spec_path": "swagger/15157011.json",
+      "callable": true
+    },
+    {
+      "id": "15156635",
+      "title": "한국환경공단_비점오염원_측정소 정보 조회 서비스",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하천",
+        "수질",
+        "비점오염",
+        "측정망"
+      ],
+      "view_cnt": 391,
+      "source": "swagger",
+      "spec_path": "swagger/15156635.json",
+      "callable": true
+    },
+    {
+      "id": "15124967",
+      "title": "한국환경공단_비점오염저감시설 현황",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 5581,
+      "source": "swagger",
+      "spec_path": "swagger/15124967.json",
+      "callable": true
+    },
+    {
+      "id": "15124968",
+      "title": "한국환경공단_비점오염저감시설 확인 서비스",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 1456,
+      "source": "swagger",
+      "spec_path": "swagger/15124968.json",
+      "callable": true
+    },
+    {
+      "id": "15124969",
+      "title": "한국환경공단_비점오염저감시설 수치정보",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 1555,
+      "source": "swagger",
+      "spec_path": "swagger/15124969.json",
+      "callable": true
+    },
+    {
+      "id": "15153604",
+      "title": "한국환경공단_사업장 생태독성 기술지원 측정 합성데이터 조회 서비스",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "수질"
+      ],
+      "view_cnt": 273,
+      "source": "swagger",
+      "spec_path": "swagger/15153604.json",
+      "callable": true
+    },
+    {
+      "id": "15124970",
+      "title": "한국환경공단_돼지분뇨 배출량 정보",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "분뇨"
+      ],
+      "view_cnt": 2204,
+      "source": "swagger",
+      "spec_path": "swagger/15124970.json",
+      "callable": true
+    },
+    {
+      "id": "15124978",
+      "title": "한국환경공단_돼지액비 배출량 정보",
+      "org_nm": "한국환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "분뇨"
+      ],
+      "view_cnt": 1379,
+      "source": "swagger",
+      "spec_path": "swagger/15124978.json",
+      "callable": true
+    },
+    {
+      "id": "15063076",
+      "title": "한국환경연구원_국토환경성평가_관리보전지역(지하수자원보전)",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "지하수",
+        "수자원"
+      ],
+      "view_cnt": 1853,
+      "source": "meta-only",
+      "spec_path": "external-spec/15063076.json",
+      "callable": false
+    },
+    {
+      "id": "15062696",
+      "title": "한국환경연구원_국토환경성평가_하천구역",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 2064,
+      "source": "meta-only",
+      "spec_path": "external-spec/15062696.json",
+      "callable": false
+    },
+    {
+      "id": "15062697",
+      "title": "한국환경연구원_국토환경성평가_홍수관리구역",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 2341,
+      "source": "meta-only",
+      "spec_path": "external-spec/15062697.json",
+      "callable": false
+    },
+    {
+      "id": "15062699",
+      "title": "한국환경연구원_국토환경성평가_소하천구역",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 1936,
+      "source": "meta-only",
+      "spec_path": "external-spec/15062699.json",
+      "callable": false
+    },
+    {
+      "id": "15062701",
+      "title": "한국환경연구원_국토환경성평가_지하수보전구역",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "지하수"
+      ],
+      "view_cnt": 1600,
+      "source": "meta-only",
+      "spec_path": "external-spec/15062701.json",
+      "callable": false
+    },
+    {
+      "id": "15062704",
+      "title": "한국환경연구원_국토환경성평가_폐수배출시설설치제한지역",
+      "org_nm": "한국환경연구원",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "폐수"
+      ],
+      "view_cnt": 2030,
+      "source": "meta-only",
+      "spec_path": "external-spec/15062704.json",
+      "callable": false
+    },
+    {
+      "id": "15127779",
+      "title": "해양수산부_실시간 해양수질자동측정망 관측소 측정자료정보",
+      "org_nm": "해양수산부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망",
+        "관측소"
+      ],
+      "view_cnt": 2370,
+      "source": "swagger",
+      "spec_path": "swagger/15127779.json",
+      "callable": true
+    },
+    {
+      "id": "15127780",
+      "title": "해양수산부_실시간 해양수질자동측정망 관측정보 센서자료 정보",
+      "org_nm": "해양수산부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 1511,
+      "source": "swagger",
+      "spec_path": "swagger/15127780.json",
+      "callable": true
+    },
+    {
+      "id": "15142507",
+      "title": "해양수산부 국립해양조사원_조위관측소 실측·예측 조위 조회",
+      "org_nm": "국립해양조사원",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 7748,
+      "source": "swagger",
+      "spec_path": "swagger/15142507.json",
+      "callable": true
+    },
+    {
+      "id": "15155508",
+      "title": "해양수산부 국립해양조사원_조위관측소 최신 관측데이터",
+      "org_nm": "국립해양조사원",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 2142,
+      "source": "swagger",
+      "spec_path": "swagger/15155508.json",
+      "callable": true
+    },
+    {
+      "id": "15155531",
+      "title": "해양수산부 국립해양조사원_해수유동 관측소 실측 유향·유속",
+      "org_nm": "국립해양조사원",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "관측소"
+      ],
+      "view_cnt": 588,
+      "source": "swagger",
+      "spec_path": "swagger/15155531.json",
+      "callable": true
+    },
+    {
+      "id": "15059969",
+      "title": "해양환경공단_해양환경측정망 근해 정점조회 서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 4038,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059969.json",
+      "callable": true
+    },
+    {
+      "id": "15059970",
+      "title": "해양환경공단_해양수질자동측정망 특별관리해역 정점조회 서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 3022,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059970.json",
+      "callable": true
+    },
+    {
+      "id": "15059971",
+      "title": "해양환경공단_해양수질자동측정망 하구 및 만 정점조회 서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 3345,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059971.json",
+      "callable": true
+    },
+    {
+      "id": "15059972",
+      "title": "해양환경공단_해양수질자동측정망 정기운항선박 정점조회 서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 2932,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059972.json",
+      "callable": true
+    },
+    {
+      "id": "15059973",
+      "title": "해양환경공단_해양환경측정망 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 8245,
+      "source": "swagger",
+      "spec_path": "swagger/15059973.json",
+      "callable": true
+    },
+    {
+      "id": "15059974",
+      "title": "해양환경공단_해양환경측정망CTD 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 5376,
+      "source": "swagger",
+      "spec_path": "swagger/15059974.json",
+      "callable": true
+    },
+    {
+      "id": "15059975",
+      "title": "해양환경공단_해양환경측정망 근해 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 4874,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059975.json",
+      "callable": true
+    },
+    {
+      "id": "15059977",
+      "title": "해양환경공단_해양수질자동측정망 특별관리해역 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 3798,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059977.json",
+      "callable": true
+    },
+    {
+      "id": "15059978",
+      "title": "해양환경공단_해양수질자동측정망 하구 및 만 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 4036,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059978.json",
+      "callable": true
+    },
+    {
+      "id": "15059981",
+      "title": "해양환경공단_해양수질자동측정망 정기운항선박 관측서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 3423,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059981.json",
+      "callable": true
+    },
+    {
+      "id": "15059966",
+      "title": "해양환경공단_해양환경측정망 정점조회 서비스",
+      "org_nm": "해양환경공단",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "측정망"
+      ],
+      "view_cnt": 4827,
+      "source": "parsed-spec",
+      "spec_path": "parsed-spec/15059966.json",
+      "callable": true
+    },
+    {
+      "id": "15154968",
+      "title": "행정안전부_자원환경_단독정화조 및 오수처리시설설계시공업 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "오수",
+        "정화조",
+        "수질"
+      ],
+      "view_cnt": 189,
+      "source": "swagger",
+      "spec_path": "swagger/15154968.json",
+      "callable": true
+    },
+    {
+      "id": "15153199",
+      "title": "행정안전부_수질통계정보",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "댐",
+        "용수",
+        "수질"
+      ],
+      "view_cnt": 72,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153199.json",
+      "callable": true
+    },
+    {
+      "id": "15154905",
+      "title": "행정안전부_자원환경_지하수정화업체 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수질",
+        "홍수"
+      ],
+      "view_cnt": 167,
+      "source": "swagger",
+      "spec_path": "swagger/15154905.json",
+      "callable": true
+    },
+    {
+      "id": "15154964",
+      "title": "행정안전부_자원환경_급수공사대행업 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "수도사업",
+        "정수",
+        "수질"
+      ],
+      "view_cnt": 262,
+      "source": "swagger",
+      "spec_path": "swagger/15154964.json",
+      "callable": true
+    },
+    {
+      "id": "15154979",
+      "title": "행정안전부_자원환경_분뇨수집운반업 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "관로",
+        "하수처리",
+        "오수",
+        "분뇨"
+      ],
+      "view_cnt": 187,
+      "source": "swagger",
+      "spec_path": "swagger/15154979.json",
+      "callable": true
+    },
+    {
+      "id": "15154989",
+      "title": "행정안전부_자원환경_수질오염원설치시설(기타) 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "폐수",
+        "수질",
+        "비점오염"
+      ],
+      "view_cnt": 224,
+      "source": "swagger",
+      "spec_path": "swagger/15154989.json",
+      "callable": true
+    },
+    {
+      "id": "15101789",
+      "title": "행정안전부_생활안전지도 해안침수예상도",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "홍수",
+        "제방"
+      ],
+      "view_cnt": 11852,
+      "source": "safemap-external",
+      "spec_path": "external-spec/15101789.json",
+      "callable": true
+    },
+    {
+      "id": "15151913",
+      "title": "행정안전부_농촌용수수질측정망",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "용수",
+        "수질",
+        "측정망"
+      ],
+      "view_cnt": 124,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15151913.json",
+      "callable": true
+    },
+    {
+      "id": "15153082",
+      "title": "행정안전부_배수펌프장현황",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "펌프장",
+        "수질"
+      ],
+      "view_cnt": 72,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153082.json",
+      "callable": true
+    },
+    {
+      "id": "15154891",
+      "title": "행정안전부_자원환경_지하수시공업체 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 163,
+      "source": "swagger",
+      "spec_path": "swagger/15154891.json",
+      "callable": true
+    },
+    {
+      "id": "15154900",
+      "title": "행정안전부_자원환경_지하수영향조사기관 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "지하수",
+        "수질"
+      ],
+      "view_cnt": 171,
+      "source": "swagger",
+      "spec_path": "swagger/15154900.json",
+      "callable": true
+    },
+    {
+      "id": "15154940",
+      "title": "행정안전부_자원환경_개인하수처리시설관리업(사업장) 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "하수도",
+        "하수처리",
+        "수질"
+      ],
+      "view_cnt": 234,
+      "source": "swagger",
+      "spec_path": "swagger/15154940.json",
+      "callable": true
+    },
+    {
+      "id": "15139653",
+      "title": "행정안전부_공유플랫폼_비상급수",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "상수도",
+        "용수"
+      ],
+      "view_cnt": 639,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139653.json",
+      "callable": true
+    },
+    {
+      "id": "15139672",
+      "title": "행정안전부_공유플랫폼_하천정보",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 1597,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139672.json",
+      "callable": true
+    },
+    {
+      "id": "15139714",
+      "title": "행정안전부_공유플랫폼_다목적댐_관리",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "댐",
+        "홍수"
+      ],
+      "view_cnt": 501,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139714.json",
+      "callable": true
+    },
+    {
+      "id": "15139723",
+      "title": "행정안전부_공유플랫폼_시군저수지_저수",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "저수지",
+        "홍수"
+      ],
+      "view_cnt": 1122,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139723.json",
+      "callable": true
+    },
+    {
+      "id": "15139740",
+      "title": "행정안전부_공유플랫폼_취정수장",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "정수장",
+        "정수"
+      ],
+      "view_cnt": 425,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139740.json",
+      "callable": true
+    },
+    {
+      "id": "15139754",
+      "title": "행정안전부_공유플랫폼_수위측정관측소제원정보",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "관측소"
+      ],
+      "view_cnt": 797,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139754.json",
+      "callable": true
+    },
+    {
+      "id": "15149612",
+      "title": "행정안전부_생활안전지도 하천범람지도",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천",
+        "홍수"
+      ],
+      "view_cnt": 1034,
+      "source": "safemap-external",
+      "spec_path": "external-spec/15149612.json",
+      "callable": true
+    },
+    {
+      "id": "15149623",
+      "title": "행정안전부_생활안전지도 해안제방시설",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "제방",
+        "방조제"
+      ],
+      "view_cnt": 490,
+      "source": "safemap-external",
+      "spec_path": "external-spec/15149623.json",
+      "callable": true
+    },
+    {
+      "id": "15150614",
+      "title": "행정안전부_홍수통제소유량분",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 83,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15150614.json",
+      "callable": true
+    },
+    {
+      "id": "15150667",
+      "title": "행정안전부_홍수통제소 우량 10분",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 101,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15150667.json",
+      "callable": true
+    },
+    {
+      "id": "15153328",
+      "title": "행정안전부_댐제원정보",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "댐",
+        "수자원"
+      ],
+      "view_cnt": 128,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153328.json",
+      "callable": true
+    },
+    {
+      "id": "15153508",
+      "title": "행정안전부_홍수통제소수위10분",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원",
+        "홍수"
+      ],
+      "view_cnt": 158,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153508.json",
+      "callable": true
+    },
+    {
+      "id": "15154914",
+      "title": "행정안전부_자원환경_가축분뇨수집운반업 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 201,
+      "source": "swagger",
+      "spec_path": "swagger/15154914.json",
+      "callable": true
+    },
+    {
+      "id": "15154930",
+      "title": "행정안전부_자원환경_가축분뇨배출시설관리업(사업장) 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "분뇨",
+        "수질"
+      ],
+      "view_cnt": 189,
+      "source": "swagger",
+      "spec_path": "swagger/15154930.json",
+      "callable": true
+    },
+    {
+      "id": "15139772",
+      "title": "행정안전부_공유플랫폼_하수처리시설",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하수처리"
+      ],
+      "view_cnt": 536,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15139772.json",
+      "callable": true
+    },
+    {
+      "id": "15142103",
+      "title": "행정안전부_공유플랫폼_10분저수지수위",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "저수지"
+      ],
+      "view_cnt": 1104,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15142103.json",
+      "callable": true
+    },
+    {
+      "id": "15153112",
+      "title": "행정안전부_불투수면비율",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "홍수"
+      ],
+      "view_cnt": 85,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153112.json",
+      "callable": true
+    },
+    {
+      "id": "15153136",
+      "title": "행정안전부_비상급수시설현황",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "국토관리",
+      "matched_keywords": [
+        "수자원"
+      ],
+      "view_cnt": 67,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153136.json",
+      "callable": true
+    },
+    {
+      "id": "15153208",
+      "title": "행정안전부_시간저수지수위",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지"
+      ],
+      "view_cnt": 74,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153208.json",
+      "callable": true
+    },
+    {
+      "id": "15153263",
+      "title": "행정안전부_일저수지수위",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지"
+      ],
+      "view_cnt": 81,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153263.json",
+      "callable": true
+    },
+    {
+      "id": "15153266",
+      "title": "행정안전부_저수지제원",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "농축수산",
+      "matched_keywords": [
+        "저수지"
+      ],
+      "view_cnt": 119,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153266.json",
+      "callable": true
+    },
+    {
+      "id": "15153386",
+      "title": "행정안전부_시설물안전관리현황_댐",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "댐"
+      ],
+      "view_cnt": 79,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153386.json",
+      "callable": true
+    },
+    {
+      "id": "15153390",
+      "title": "행정안전부_시설물안전관리현황_상하수도",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하수도"
+      ],
+      "view_cnt": 84,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153390.json",
+      "callable": true
+    },
+    {
+      "id": "15153404",
+      "title": "행정안전부_시설물안전관리현황_하천",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "재난안전",
+      "matched_keywords": [
+        "하천"
+      ],
+      "view_cnt": 69,
+      "source": "safetydata-external",
+      "spec_path": "external-spec/15153404.json",
+      "callable": true
+    },
+    {
+      "id": "15155019",
+      "title": "행정안전부_자원환경_저수조청소업 조회서비스",
+      "org_nm": "행정안전부",
+      "list_type": "OPEN API",
+      "category_nm": "환경기상",
+      "matched_keywords": [
+        "수도관"
+      ],
+      "view_cnt": 261,
+      "source": "swagger",
+      "spec_path": "swagger/15155019.json",
+      "callable": true
+    }
+  ]
+}

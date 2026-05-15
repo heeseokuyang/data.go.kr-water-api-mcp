@@ -1,0 +1,29 @@
+{
+  "id": "15112119",
+  "title": "경기도_한탄강수계 수질조사",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15112119/openapi.do",
+  "description": "경기도 보건환경연구원 북부지원에서 실시하는 경기북부지역 한탄강수계 수질조사로 건강한 물환경 조성 및 기초자료를 제공합니다.\r\n\r\nBOD(생물화학적산소요구량, mg/L), TOC(총유기탄소, mg/L), SS(부유물질, mg/L), T-N(총질소, mg/L), T-P(총인, mg/L), 색도(도)\r\n\r\n이 데이터는 한탄강 수계에 속한 포천시 지역 하천의 수질 상태를 조사한 결과를 담고 있으며, 환경 모니터링 및 수계 오염 관리를 목적으로 활용됩니다. 주요 항목은 기준년도, 기준월, 시료번호, 조사지점명, 전유기탄소(TOC), 생물학적",
+  "matched_keywords": [
+    "하수도",
+    "하천",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 1710,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_한탄강수계 수질조사",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

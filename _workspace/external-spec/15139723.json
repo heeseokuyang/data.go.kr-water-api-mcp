@@ -1,0 +1,157 @@
+{
+  "id": "15139723",
+  "title": "행정안전부_공유플랫폼_시군저수지_저수",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "1125",
+  "dataset_name": "시군저수지저수",
+  "interface_id": "DSSP-IF-10311",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "department": "재난정보통신과",
+  "telephone": "044-205-8461",
+  "update_interval": "1일",
+  "domain_tags": "가뭄,조류대발생(녹조),폭염,풍수해(태풍,호우,대설),댐사고,산불",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139723/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=1125",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10311",
+  "operations": [
+    {
+      "name": "시군저수지저수",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "대상일자",
+          "name": "TRGT_YMD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "대상일자"
+        },
+        {
+          "ko": "시군구코드",
+          "name": "SGG_CD",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "시군구코드"
+        },
+        {
+          "ko": "시군구명",
+          "name": "SGG_NM",
+          "type": "",
+          "size": "80",
+          "required": "required",
+          "desc": "시군구명"
+        },
+        {
+          "ko": "저수지수",
+          "name": "RSRVR_CNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "저수지수"
+        },
+        {
+          "ko": "NDMS수혜면적",
+          "name": "NDMS_REFA_AREA",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "NDMS수혜면적"
+        },
+        {
+          "ko": "유효저수량",
+          "name": "VLD_PONDAGE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유효저수량"
+        },
+        {
+          "ko": "현재저수량",
+          "name": "NOW_PONDAGE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "현재저수량"
+        },
+        {
+          "ko": "현재저수율",
+          "name": "NOW_WRERATES",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "현재저수율"
+        },
+        {
+          "ko": "최초등록일시",
+          "name": "FRST_REG_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최초등록일시"
+        },
+        {
+          "ko": "최초등록자아이디",
+          "name": "FRST_RGTR_ID",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "최초등록자아이디"
+        },
+        {
+          "ko": "최종수정일시",
+          "name": "LAST_MDFCN_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최종수정일시"
+        },
+        {
+          "ko": "최종수정자아이디",
+          "name": "LAST_MDFR_ID",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최종수정자아이디"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "15139436",
+  "title": "기상청_적설관측 조회서비스",
+  "org_nm": "기상청",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(기상청 API허브) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://apihub.kma.go.kr",
+  "external_portal_name": "기상청 API허브",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139436/openapi.do",
+  "description": "적설이란 고체상의 강수(눈, 싸락눈 등)가 지면에 내려 쌓여 있는 수직 깊이를 말합니다. 눈이 관측장소 또는 관측장소 주위의 지면에 반 이상을 덮었을 때를 적설이 있는 것으로 판단합니다. 목측관측을 비롯하여 레이저식, 초음파식, 영상식 등 적설계로 적설을 측정합니다.\r\n\r\n생산주기: 시간, 일(관측방법에 따라 상이함)\r\n보유기간: 1904년 4월(지점별 상이함) ~\r\n\r\n(참고) 적설관측은 지표면 위에 쌓인 눈의 깊이·면적·양 등을 측정하는 것으로, 기상·수문·재난 대응 및 농업·교통 분야에서 매우 중요합니다.\r\n 관측 방법\r\n적설",
+  "matched_keywords": [
+    "관측소",
+    "수문"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4946,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "기상청_적설관측 조회서비스",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

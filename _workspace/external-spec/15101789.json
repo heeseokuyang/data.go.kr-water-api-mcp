@@ -1,0 +1,243 @@
+{
+  "id": "15101789",
+  "title": "행정안전부_생활안전지도 해안침수예상도",
+  "org_nm": "행정안전부",
+  "source": "safemap-external",
+  "external_portal": "https://www.safemap.go.kr",
+  "safemap_objt_id": "211",
+  "data_go_kr_page": "https://www.data.go.kr/data/15101789/openapi.do",
+  "external_page": "https://www.safemap.go.kr/opna/data/dataViewRenew.do?objtId=211",
+  "endpoints": [
+    "http://safemap.go.kr/openapi2/IF_0091",
+    "http://safemap.go.kr/openapi2/IF_0091_WMS",
+    "http://www.safemap.go.kr/openapi2/lgdInfo?serviceKey=인증키&intId=IF_0091"
+  ],
+  "operations": [
+    {
+      "name": "해안침수예상도",
+      "request_tables": [
+        {
+          "caption": "해안침수예상도(2024년~)요청변수표",
+          "items": [
+            {
+              "ko": "인증키",
+              "name": "serviceKey",
+              "type": null,
+              "required": "필",
+              "sample": "인증키 (URL Encode)",
+              "desc": "생활안전지도에서 발급받은 인증키"
+            },
+            {
+              "ko": "한 페이지 결과 수",
+              "name": "numOfRows",
+              "type": null,
+              "required": "필",
+              "sample": "10",
+              "desc": "한 페이지 결과 수"
+            },
+            {
+              "ko": "페이지 번호",
+              "name": "pageNo",
+              "type": null,
+              "required": "필",
+              "sample": "1",
+              "desc": "페이지 번호"
+            },
+            {
+              "ko": "데이터 타입",
+              "name": "returnType",
+              "type": null,
+              "required": "옵",
+              "sample": "XML",
+              "desc": "요청자료형식(XML/JSON) Default : JSON"
+            }
+          ]
+        },
+        {
+          "caption": "해안침수예상도(2024년~)요청변수표",
+          "items": [
+            {
+              "ko": "serviceKey",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "인증키 (URL Encode)",
+              "desc": "발급받은 인증키"
+            },
+            {
+              "ko": "srs",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "좌표계",
+              "desc": "예시 ) EPSG:4326"
+            },
+            {
+              "ko": "bbox",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "표시할 영역 범위",
+              "desc": "허용 범위 초과시 오류"
+            },
+            {
+              "ko": "format",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "이미지 포맷",
+              "desc": "image/png ,image/jpeg"
+            },
+            {
+              "ko": "width",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "가로크기",
+              "desc": "요청할 이미지 가로 크기(px)"
+            },
+            {
+              "ko": "height",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "세로크기",
+              "desc": "요청할 이미지 세로 크기(px)"
+            },
+            {
+              "ko": "transparent",
+              "name": null,
+              "type": null,
+              "required": null,
+              "sample": "배경 투명 여부",
+              "desc": "TRUE/FALSE"
+            }
+          ]
+        },
+        {
+          "caption": "해안침수예상도(2024년~)요청변수표",
+          "items": [
+            {
+              "ko": "인증키",
+              "name": "serviceKey",
+              "type": null,
+              "required": "필",
+              "sample": "인증키 (URL Encode)",
+              "desc": "생활안전지도에서 발급받은 인증키"
+            },
+            {
+              "ko": "타입",
+              "name": "type",
+              "type": null,
+              "required": "필",
+              "sample": "DSD",
+              "desc": "DSD: 자료구조정의 Generic: 일반수치자료 StructureSpecific: 구조화된수치자료"
+            },
+            {
+              "ko": "통계기준시작년도",
+              "name": "startPrdDe",
+              "type": null,
+              "required": "필",
+              "sample": "2021",
+              "desc": "통계기준시작년도"
+            },
+            {
+              "ko": "통계기준종료년도",
+              "name": "endPrdDe",
+              "type": null,
+              "required": "필",
+              "sample": "2024",
+              "desc": "통계기준종료년도"
+            }
+          ]
+        }
+      ],
+      "response_tables": [
+        {
+          "caption": "해안침수예상도(2024년~)출력결과표",
+          "items": [
+            {
+              "ko": "일련번호",
+              "name": "gid",
+              "type": "INT",
+              "required": null,
+              "sample": null,
+              "desc": ""
+            },
+            {
+              "ko": "침수깊이",
+              "name": "flud_dp",
+              "type": "STRING",
+              "required": null,
+              "sample": null,
+              "desc": ""
+            },
+            {
+              "ko": "시도코드",
+              "name": "ctprvn_cd",
+              "type": "STRING",
+              "required": null,
+              "sample": null,
+              "desc": ""
+            },
+            {
+              "ko": "시군구코드",
+              "name": "sgg_cd",
+              "type": "STRING",
+              "required": null,
+              "sample": null,
+              "desc": ""
+            }
+          ]
+        }
+      ],
+      "common_tables": [
+        {
+          "caption": "해안침수예상도(2024년~)공통결과표",
+          "items": [
+            {
+              "ko": "결과코드",
+              "name": "resultCode",
+              "type": "NUMBER",
+              "required": null,
+              "sample": null,
+              "desc": null
+            },
+            {
+              "ko": "결과메시지",
+              "name": "resultMsg",
+              "type": "VARCHAR2",
+              "required": null,
+              "sample": null,
+              "desc": null
+            },
+            {
+              "ko": "한 페이지 결과 수",
+              "name": "numOfRows",
+              "type": "NUMBER",
+              "required": null,
+              "sample": null,
+              "desc": null
+            },
+            {
+              "ko": "페이지 번호",
+              "name": "pageNo",
+              "type": "NUMBER",
+              "required": null,
+              "sample": null,
+              "desc": null
+            },
+            {
+              "ko": "데이터 총 개수",
+              "name": "totalCount",
+              "type": "NUMBER",
+              "required": null,
+              "sample": null,
+              "desc": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "15101075",
+  "title": "국토교통부_상수원보호",
+  "org_nm": "국토교통부",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15101075/openapi.do",
+  "description": "국토교통부에서 제공하는 상수원보호 데이터입니다.\r\n수도법에 근거하여 상수원의 확보와 수질의 보전을 위하여 필요하다고 인정되는 지역의 용도지역명, 시도명, 시군구명 등의 정보를 제공받아 활용할 수 있습니다.",
+  "matched_keywords": [
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3725,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "국토교통부_상수원보호",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

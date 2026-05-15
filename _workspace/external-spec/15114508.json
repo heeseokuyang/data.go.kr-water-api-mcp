@@ -1,0 +1,27 @@
+{
+  "id": "15114508",
+  "title": "한국수자원공사_조사시설조회서비스",
+  "org_nm": "한국수자원공사",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "GIMS — WMS/WFS 지리정보 API 전용 (REST 없음). 지도 레이어용.",
+  "external_portal": "https://www.gims.go.kr",
+  "data_go_kr_page": "https://www.data.go.kr/data/15114508/openapi.do",
+  "description": "지하수 영향조사, 지하수 기초조사, 기초시추, 시추조사 등의 조사시설을 조회할 수 있는 오픈 API(open API) 입니다.\r\n\r\n-영향조사(보고서번호,보고서명,조사기관,1 : 신규 2 : 연장 3 : 변경 4: 보완, 연장회차)\r\n-기초조사(104 : 국가측정망 105 : 보조측정망 211 : 수질측정망 214 : 해수침투망 217 : 농촌지하수  107 : 기타, 측정망명, 주소, 원시자료명, 원시자료관련기관)\r\n\r\n제공되는 지하수 정보는 지역 간 지하수 현황 비교, 지질 및 환경 여건 파악, 지하수 개발이용을 위한 참고자료로",
+  "matched_keywords": [
+    "지하수",
+    "수자원",
+    "수질",
+    "측정망"
+  ],
+  "view_cnt": 1558,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "한국수자원공사_조사시설조회서비스",
+      "parameters": [],
+      "response": [],
+      "pending": "활용가이드 PDF에서 추출 필요 — v2 보강 대상"
+    }
+  ]
+}

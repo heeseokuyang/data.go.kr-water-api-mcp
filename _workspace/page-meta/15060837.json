@@ -1,0 +1,16 @@
+{
+  "id": "15060837",
+  "title": "대한석탄공사_석탄광산 주변 수질데이터",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B410004/CoalWater/getCoalWaterList",
+    "http://apis.data.go.kr/B410004/CoalWater"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "석탄광산 주변의 수질데이터 목록을 조회합니다."
+  ],
+  "attachment_files": []
+}

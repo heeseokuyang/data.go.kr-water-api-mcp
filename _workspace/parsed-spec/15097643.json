@@ -1,0 +1,186 @@
+{
+  "id": "15097643",
+  "title": "충청북도_지역하천 측정정보",
+  "org_nm": "충청북도",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15097643/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/getChungBukRiverMeasureDataService/getChungBukRiverMeasureData",
+    "http://apis.data.go.kr/6430000/getChungBukRiverMeasureDataService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "충청북도",
+    "관리부서명": "AI전략과",
+    "관리부서 전화번호": "var telNo = \"0432208493\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON",
+    "활용신청": "31",
+    "키워드": "수질,상하수도,물환경,수질측정지점,물환경모니터링",
+    "등록일": "2021-12-29",
+    "수정일": "2025-12-10",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "OpenAPI활용가이드_충청북도_지역하천측정정보 데이터(국가지정)_공공데이터_v1.0.docx"
+  },
+  "operations": [
+    {
+      "name": "충청북도 지역하천들의 지역명, 채수 지점번호, GPS등의 데이터를 조회할 수 있는 지역하천 측정 조회 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "번호",
+          "name": "NO",
+          "size": "3",
+          "required": "optional",
+          "sample": "1",
+          "desc": "번호"
+        },
+        {
+          "ko": "시군지역",
+          "name": "SGNR",
+          "size": "6",
+          "required": "optional",
+          "sample": "괴산군",
+          "desc": "시군지역"
+        },
+        {
+          "ko": "채수 지점",
+          "name": "WSPNT",
+          "size": "11",
+          "required": "optional",
+          "sample": "5",
+          "desc": "채수 지점"
+        },
+        {
+          "ko": "하천",
+          "name": "RIVER",
+          "size": "10",
+          "required": "optional",
+          "sample": "달천 6",
+          "desc": "하천"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalRows",
+          "size": "5",
+          "required": "optional",
+          "sample": "1",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "번호",
+          "name": "NO",
+          "size": "3",
+          "required": "optional",
+          "sample": "1",
+          "desc": "번호"
+        },
+        {
+          "ko": "시군지역",
+          "name": "SGNR",
+          "size": "6",
+          "required": "optional",
+          "sample": "괴산군",
+          "desc": "시군지역"
+        },
+        {
+          "ko": "채수 지점",
+          "name": "WSPNT",
+          "size": "11",
+          "required": "optional",
+          "sample": "5",
+          "desc": "채수 지점"
+        },
+        {
+          "ko": "하천",
+          "name": "RIVER",
+          "size": "10",
+          "required": "optional",
+          "sample": "달천 6",
+          "desc": "하천"
+        },
+        {
+          "ko": "위도",
+          "name": "LA",
+          "size": "12",
+          "required": "optional",
+          "sample": "36°52‘08“ 북",
+          "desc": "위도"
+        },
+        {
+          "ko": "경도",
+          "name": "LO",
+          "size": "13",
+          "required": "optional",
+          "sample": "127°51‘17“ 동",
+          "desc": "경도"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

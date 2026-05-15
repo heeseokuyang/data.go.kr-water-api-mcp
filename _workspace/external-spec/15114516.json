@@ -1,0 +1,103 @@
+{
+  "id": "15114516",
+  "title": "한국수자원공사_측정망제원조회서비스",
+  "org_nm": "한국수자원공사",
+  "source": "gims-external",
+  "external_portal": "https://www.gims.go.kr",
+  "gims_api_code": "APIR01",
+  "data_go_kr_page": "https://www.data.go.kr/data/15114516/openapi.do",
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "측정망제원조회서비스",
+      "parameters": [
+        {
+          "name": "perm_nt_no",
+          "required": "필수",
+          "desc": "허가신고번호",
+          "valid": "숫자",
+          "sample": ""
+        },
+        {
+          "name": "rel_trans_cgg_code",
+          "required": "필수",
+          "desc": "지역코드",
+          "valid": "숫자",
+          "sample": ""
+        }
+      ],
+      "response": [
+        {
+          "name": "perm_nt_form_code",
+          "desc": "종류",
+          "sample": "허가공"
+        },
+        {
+          "name": "addr",
+          "desc": "주소",
+          "sample": "서울특별시 영등포구 신길동"
+        },
+        {
+          "name": "perm_nt_form_code",
+          "desc": "허가신고형태",
+          "sample": "허가공"
+        },
+        {
+          "name": "uwater_srv_code",
+          "desc": "지하수용도",
+          "sample": "생활용"
+        },
+        {
+          "name": "uwater_dtl_srv_code",
+          "desc": "지하수세부용도",
+          "sample": "일반용"
+        },
+        {
+          "name": "uwater_pota_yn",
+          "desc": "지하수음용여부 1 : 음용 2 : 비음용",
+          "sample": "2"
+        },
+        {
+          "name": "dig_dph",
+          "desc": "굴착심도(m)",
+          "sample": "150"
+        },
+        {
+          "name": "dig_diam",
+          "desc": "굴착직경(mm)",
+          "sample": "200"
+        },
+        {
+          "name": "esb_dph",
+          "desc": "설치심도(m)",
+          "sample": "80"
+        },
+        {
+          "name": "nd_qt",
+          "desc": "소요수량(㎥/일)",
+          "sample": ""
+        },
+        {
+          "name": "frw_pln_qua",
+          "desc": "취수계획량(㎥/일)",
+          "sample": "70"
+        },
+        {
+          "name": "rwt_cap",
+          "desc": "양수능력(㎥/일)",
+          "sample": "101"
+        },
+        {
+          "name": "dyn_eqn_hrp",
+          "desc": "동력장치마력",
+          "sample": "2"
+        },
+        {
+          "name": "pipe_diam",
+          "desc": "토출관 직경(mm)",
+          "sample": "25"
+        }
+      ]
+    }
+  ]
+}

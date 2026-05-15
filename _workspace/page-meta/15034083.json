@@ -1,0 +1,16 @@
+{
+  "id": "15034083",
+  "title": "부산광역시_민방위 비상 급수시설 수질 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanEmrgnWtrngInfoService/getEmrgnWtrngInfo",
+    "http://apis.data.go.kr/6260000/BusanEmrgnWtrngInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "민방위비상급수시설 수질정보의 측정년, 측정구군, 측정지점, 암모니아성질소, 질산성질소, 과망간산칼륨소비량, 일반세균 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

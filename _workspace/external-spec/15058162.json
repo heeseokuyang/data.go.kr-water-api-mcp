@@ -1,0 +1,27 @@
+{
+  "id": "15058162",
+  "title": "경기도_자동기상관측장비(AWS) 설치 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058162/openapi.do",
+  "description": "경기도 자동기상관측장비(AWS, Automatic Weather Station) 설치 현황 데이터는 경기도 및 시군에서 운영 중인 기상관측 장비의 설치 및 관리 정보를 담고 있다. AWS는 기상청과 지방자치단체가 기온, 습도, 강수량, 풍속, 풍향, 기압 등 주요 기상 요소를 자동으로 관측하여 실시간으로 수집·전송하는 장비로, 재난재해 대응과 생활기상 서비스 제공에 핵심적인 역할을 한다. 이 데이터에는 설치 지점명, 도로명주소 및 지번주소, 우편번호, 위도·경도 좌표 등의 위치 정보와 함께 경기도 및 시군 관리 여부가 포함된다.\r\n",
+  "matched_keywords": [
+    "수자원"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 5363,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_자동기상관측장비(AWS) 설치 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

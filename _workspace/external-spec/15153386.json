@@ -1,0 +1,173 @@
+{
+  "id": "15153386",
+  "title": "행정안전부_시설물안전관리현황_댐",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "718",
+  "dataset_name": "국토교통부_시설물_안전관리_현황_댐",
+  "interface_id": "DSSP-IF-00757",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "국토교통부",
+  "department": "디지털혁신추진단",
+  "telephone": "055-771-4941",
+  "update_interval": "1일",
+  "domain_tags": "산사태,지진,풍수해(태풍,호우,대설),다중밀집건축물붕괴대형사고",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153386/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=718",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-00757",
+  "operations": [
+    {
+      "name": "국토교통부_시설물_안전관리_현황_댐",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "시설물종별",
+          "name": "FCLTY_ASRT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시설물종별"
+        },
+        {
+          "ko": "상태등급명",
+          "name": "STTS_GRD_NM",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "상태등급명"
+        },
+        {
+          "ko": "최근점검진단일",
+          "name": "RCNT_CHCK_DGNS_DAY",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "최근점검진단일"
+        },
+        {
+          "ko": "차기점검진단일",
+          "name": "NETE_CHCK_DGNS_DAY",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "차기점검진단일"
+        },
+        {
+          "ko": "위치",
+          "name": "PSTN",
+          "type": "",
+          "size": "1000",
+          "required": "required",
+          "desc": "위치"
+        },
+        {
+          "ko": "전경사진",
+          "name": "FRVI_PHOTO",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "전경사진"
+        },
+        {
+          "ko": "정면측면기타사진",
+          "name": "FRNT_SIDE_ETC_PHOTO",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "정면측면기타사진"
+        },
+        {
+          "ko": "취합기관",
+          "name": "GAAD_INST",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "취합기관"
+        },
+        {
+          "ko": "시설물주요제원",
+          "name": "FCLTY_MAIN_SPCFC",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "시설물주요제원"
+        },
+        {
+          "ko": "준공일",
+          "name": "CMCN_DAY",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "준공일"
+        },
+        {
+          "ko": "시설물구분명",
+          "name": "FCLTY_SE_NM",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "시설물구분명"
+        },
+        {
+          "ko": "시설물종류",
+          "name": "FCLTY_KND",
+          "type": "",
+          "size": "80",
+          "required": "required",
+          "desc": "시설물종류"
+        },
+        {
+          "ko": "시설물번호",
+          "name": "FCLTY_NO",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시설물번호"
+        },
+        {
+          "ko": "시설물명",
+          "name": "FCLTY_NM",
+          "type": "",
+          "size": "300",
+          "required": "required",
+          "desc": "시설물명"
+        }
+      ]
+    }
+  ]
+}

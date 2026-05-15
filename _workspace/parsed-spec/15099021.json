@@ -1,0 +1,170 @@
+{
+  "id": "15099021",
+  "title": "한국수자원공사_광역상수도 공급량",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099021/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/supply_2022/watersupplylist",
+    "http://apis.data.go.kr/B500001/supply_2022"
+  ],
+  "meta": {
+    "분류체계": "일반공공행정 - 일반행정",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "39",
+    "키워드": "K-water 광역상수도,용수공급실적,월별실적,수도정보,광역상수도,공급량",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-22",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_광역상수도 공급량_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "광역상수도 유역본부별 월 용수공급량(㎥) 정보를 조회하는 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "5",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "5",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "유역본부코드",
+          "name": "hqcd",
+          "size": "4",
+          "required": "optional",
+          "sample": "001",
+          "desc": "001 : 한강유역본부, 002 : 금강유역본부, 003 : 낙동강유역본부, 004 : 영섬유역본부"
+        },
+        {
+          "ko": "검색시작일자",
+          "name": "stdt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019",
+          "desc": "검색시작 년(YYYY)"
+        },
+        {
+          "ko": "검색종료일자",
+          "name": "eddt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019",
+          "desc": "검색종료 년(YYYY)"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "12",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "유역본부코드",
+          "name": "hqCd",
+          "size": "3",
+          "required": "optional",
+          "sample": "001",
+          "desc": "001 : 한강권역부문, 002 : 금영섬권역부문, 003 : 낙동강권역부문"
+        },
+        {
+          "ko": "유역본부 명",
+          "name": "hqNm",
+          "size": "20",
+          "required": "optional",
+          "sample": "한강유역본부",
+          "desc": "유역본부 명"
+        },
+        {
+          "ko": "사용년월",
+          "name": "useYm",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019-01",
+          "desc": "사용년월"
+        },
+        {
+          "ko": "공급량(㎥)",
+          "name": "mtUsgqty",
+          "size": "100",
+          "required": "optional",
+          "sample": "156,143,229",
+          "desc": "용수공급량"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15034079",
+  "title": "부산광역시_하천 수질(수질측정망) 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanRvrwtQltyInfoService/getRvrwtQltyInfo",
+    "http://apis.data.go.kr/6260000/BusanRvrwtQltyInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "하천수질(수질측정망)의 측정소명, 측정시간, 수온 측정값, 수온 상태값, 전기전도도 측정값, 전기전도도 상태값, DO 측정값 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

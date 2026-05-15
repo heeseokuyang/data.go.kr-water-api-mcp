@@ -1,0 +1,30 @@
+{
+  "id": "15058026",
+  "title": "경기도_정수장 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "경기도 정수장. WAMIS 연계.",
+  "external_portal": "http://www.wamis.go.kr",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058026/openapi.do",
+  "description": "이 데이터는 경기도 내 지방상수도 정수장의 운영 현황을 정리한 자료로, 정수장명, 설계 시설용량, 정수방법, 용도, 가동 여부 등의 정보를 포함하고 있습니다. 정수장은 취수된 원수를 생활용수로 공급하기 위해 반드시 거치는 핵심 시설로, 본 자료를 통해 각 정수장의 처리 규모와 운영 상태, 정수 방식의 차이를 파악할 수 있습니다. 또한 고도처리방식, 급속여과방식 등 정수기술별 운영 현황이 반영되어 있어 수질 관리와 기술 적용 현황 분석에도 활용됩니다. 이 데이터는 수돗물 공급 안정성 평가, 수자원 관리 정책 수립, 지역별 물 인프라 ",
+  "matched_keywords": [
+    "상수도",
+    "정수장",
+    "정수",
+    "취수",
+    "용수",
+    "수자원",
+    "수질"
+  ],
+  "view_cnt": 5213,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_정수장 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "활용가이드 PDF에서 추출 필요 — v2 보강 대상"
+    }
+  ]
+}

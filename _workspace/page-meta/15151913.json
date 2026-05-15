@@ -1,0 +1,13 @@
+{
+  "id": "15151913",
+  "title": "행정안전부_농촌용수수질측정망",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "재난안전데이터(safetydata)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

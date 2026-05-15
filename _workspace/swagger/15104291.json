@@ -1,0 +1,566 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "요약 : 농산어촌 지역개발사업중 전국 또는 시도, 시군구 법정동코드를 기준으로 지역별 농촌마을 기본정보와 마을아이디를 기준으로 각 농촌마을의 자원정보를 제공하는 서비스 1. 전국 농촌마을 유례, 인구, 주택수 등의 기본정보 조회 - 연령별 인구수, 성별 인구수 - 빈집, 슬레이트 주택 수 - 마을 유례 및 마을 명 2. 마을아이디를 기준으로 전국 농촌마을 자원정보 조회 2.1. 마을의 자연자원 - 기후 토양 자원, 광물자원, 수자원, 동물식물자원, 자영경관 자원 2.2. 마을의 경제자원 - 농림축수산물, 음식 및 식품, 특산물자원, 농업관련시설, 관광 및 휴양시설, 산업시설",
+    "version": "1.0.0",
+    "title": "한국농어촌공사_농산어촌지역개발 농촌마을현황"
+  },
+  "host": "apis.data.go.kr/B552149/raiseRuralVill",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/resourceVill": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "$ref": "#/definitions/resourceVill_header"
+                },
+                "body": {
+                  "$ref": "#/definitions/resourceVill_body"
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상."
+          },
+          "01": {
+            "description": "접근거부된 서비스입니다."
+          },
+          "02": {
+            "description": "등록되지 않은 서비스키입니다."
+          },
+          "03": {
+            "description": "잘못된 요청 파라메터 오류입니다."
+          },
+          "04": {
+            "description": "서비스 요청제한횟수 초과 오류입니다."
+          },
+          "05": {
+            "description": "내부 서버 오류입니다."
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "농촌마을 자원정보",
+        "description": "마을아이디를 기준으로 전국 농촌마을 자원정보 조회",
+        "operationId": "resourceVill",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query",
+          "example": "-"
+        },
+        {
+          "name": "dataType",
+          "description": "결과 형식 (json, xml)",
+          "type": "string",
+          "required": false,
+          "in": "query",
+          "example": "xml"
+        },
+        {
+          "name": "villId",
+          "description": "마을아이디",
+          "type": "string",
+          "required": true,
+          "in": "query",
+          "example": "468303802701"
+        }
+      ]
+    },
+    "/infoVill": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "$ref": "#/definitions/infoVill_header"
+                },
+                "body": {
+                  "$ref": "#/definitions/infoVill_body"
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상."
+          },
+          "01": {
+            "description": "접근거부된 서비스입니다."
+          },
+          "02": {
+            "description": "등록되지 않은 서비스키입니다."
+          },
+          "03": {
+            "description": "잘못된 요청 파라메터 오류입니다."
+          },
+          "04": {
+            "description": "서비스 요청제한횟수 초과 오류입니다."
+          },
+          "05": {
+            "description": "내부 서버 오류입니다."
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "농촌마을 기본정보현황",
+        "description": "전국 농촌마을 유례, 인구, 주택수 등의 기본정보 조회",
+        "operationId": "infoVill",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query",
+          "example": "-"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query",
+          "example": "1"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query",
+          "example": "10"
+        },
+        {
+          "name": "dataType",
+          "description": "결과 형식 (json, xml)",
+          "type": "string",
+          "required": false,
+          "in": "query",
+          "example": "xml"
+        },
+        {
+          "name": "sidoCode",
+          "description": "시도코드(법정동)",
+          "type": "string",
+          "required": false,
+          "in": "query",
+          "example": "36"
+        },
+        {
+          "name": "sggCode",
+          "description": "시군구코드(법정동)",
+          "type": "string",
+          "required": false,
+          "in": "query",
+          "example": "36110"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "resourceVill_header": {
+      "type": "object",
+      "properties": {
+        "resultCode": {
+          "type": "string",
+          "description": "결과코드"
+        },
+        "resultMsg": {
+          "type": "string",
+          "description": "결과메시지"
+        }
+      }
+    },
+    "resourceVill_body": {
+      "type": "object",
+      "properties": {
+        "totalCount": {
+          "type": "number",
+          "description": "전체 결과 수"
+        },
+        "items": {
+          "$ref": "#/definitions/resourceVill_items"
+        }
+      }
+    },
+    "resourceVill_items": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "$ref": "#/definitions/resourceVill_item"
+        }
+      }
+    },
+    "resourceVill_item": {
+      "type": "object",
+      "properties": {
+        "villNm": {
+          "type": "string",
+          "description": "마을명"
+        },
+        "villType": {
+          "type": "string",
+          "description": "마을유형"
+        },
+        "villNatureResource": {
+          "type": "string",
+          "description": "마을의자연자원 - 총평"
+        },
+        "villNatureResource1": {
+          "type": "string",
+          "description": "마을의자연자원 - 비고"
+        },
+        "villNatureResource2": {
+          "type": "string",
+          "description": "마을의자연자원 - 기후 토양자원"
+        },
+        "villNatureResource3": {
+          "type": "string",
+          "description": "마을의자연자원 - 광물자원"
+        },
+        "villNatureResource4": {
+          "type": "string",
+          "description": "마을의자연자원 - 수자원"
+        },
+        "villNatureResource5": {
+          "type": "string",
+          "description": "마을의자연자원 - 동물 식물자원"
+        },
+        "villNatureResource6": {
+          "type": "string",
+          "description": "마을의자연자원 - 자연경관자원"
+        },
+        "villEconomyResource": {
+          "type": "string",
+          "description": "마을의경제자원1 - 총평"
+        },
+        "villEconomyResource1": {
+          "type": "string",
+          "description": "마을의경제자원1 - 구분"
+        },
+        "villEconomyResource2": {
+          "type": "string",
+          "description": "마을의경제자원1 - 농림축수산물"
+        },
+        "villEconomyResource3": {
+          "type": "string",
+          "description": "마을의경제자원1 - 음식및식품"
+        },
+        "villEconomy2Resource": {
+          "type": "string",
+          "description": "마을의경제자원2 - 총평"
+        },
+        "villEconomy2Resource1": {
+          "type": "string",
+          "description": "마을의경제자원2 - 특산물자원"
+        },
+        "villEconomy2Resource2": {
+          "type": "string",
+          "description": "마을의경제자원2 - 농업 관련시설"
+        },
+        "villEconomy2Resource3": {
+          "type": "string",
+          "description": "마을의경제자원2 - 관광,휴양시설"
+        },
+        "villEconomy2Resource4": {
+          "type": "string",
+          "description": "마을의경제자원2 - 산업시설, 기타"
+        }
+      }
+    },
+    "infoVill_body": {
+      "type": "object",
+      "properties": {
+        "numOfRows": {
+          "type": "number",
+          "description": "한 페이지 결과 수"
+        },
+        "pageNo": {
+          "type": "number",
+          "description": "페이지 번호"
+        },
+        "totalCount": {
+          "type": "number",
+          "description": "전체 결과 수"
+        },
+        "items": {
+          "$ref": "#/definitions/infoVill_items"
+        }
+      }
+    },
+    "infoVill_item": {
+      "type": "object",
+      "properties": {
+        "villId": {
+          "type": "string",
+          "description": "마을아이디"
+        },
+        "villNm": {
+          "type": "string",
+          "description": "마을명"
+        },
+        "legalCode": {
+          "type": "string",
+          "description": "법정동코드"
+        },
+        "sidoNm": {
+          "type": "string",
+          "description": "시도명"
+        },
+        "sggNm": {
+          "type": "string",
+          "description": "시군구명"
+        },
+        "emdNm": {
+          "type": "string",
+          "description": "읍면동명"
+        },
+        "villDescription": {
+          "type": "string",
+          "description": "마을유례"
+        },
+        "villMaleAge_0Cnt": {
+          "type": "number",
+          "description": "마을 0~14세 남자수"
+        },
+        "villMaleAge_10Cnt": {
+          "type": "number",
+          "description": "마을 15~19세 남자수"
+        },
+        "villMaleAge_20Cnt": {
+          "type": "number",
+          "description": "마을 20~29세 남자수"
+        },
+        "villMaleAge_30Cnt": {
+          "type": "number",
+          "description": "마을 30~39세 남자수"
+        },
+        "villMaleAge_40Cnt": {
+          "type": "number",
+          "description": "마을 40~49세 남자수"
+        },
+        "villMaleAge_50Cnt": {
+          "type": "number",
+          "description": "마을 50~59세 남자수"
+        },
+        "villMaleAge_60Cnt": {
+          "type": "number",
+          "description": "마을 60~64세 남자수"
+        },
+        "villMaleAge_65Cnt": {
+          "type": "number",
+          "description": "마을 65세 이상 남자수"
+        },
+        "villFemaleAge_0Cnt": {
+          "type": "number",
+          "description": "마을 0~14세 여자수"
+        },
+        "villFemaleAge_10Cnt": {
+          "type": "number",
+          "description": "마을 15~19세 여자수"
+        },
+        "villFemaleAge_20Cnt": {
+          "type": "number",
+          "description": "마을 20~29세 여자수"
+        },
+        "villFemaleAge_30Cnt": {
+          "type": "number",
+          "description": "마을 30~39세 여자수"
+        },
+        "villFemaleAge_40Cnt": {
+          "type": "number",
+          "description": "마을 40~49세 여자수"
+        },
+        "villFemaleAge_50Cnt": {
+          "type": "number",
+          "description": "마을 50~59세 여자수"
+        },
+        "villFemaleAge_60Cnt": {
+          "type": "number",
+          "description": "마을 60~64세 여자수"
+        },
+        "villFemaleAge_65Cnt": {
+          "type": "number",
+          "description": "마을 65세 이상 여자수"
+        },
+        "villHouseTotCnt": {
+          "type": "number",
+          "description": "총가구수"
+        },
+        "villHouseOneCnt": {
+          "type": "number",
+          "description": "1인 가구"
+        },
+        "villHouseYear_5Cnt": {
+          "type": "number",
+          "description": "준공년도 5년 미만 주택수"
+        },
+        "villHouseYear_9Cnt": {
+          "type": "number",
+          "description": "준공년도 5~9년 미만 주택수"
+        },
+        "villHouseYear_10Cnt": {
+          "type": "number",
+          "description": "준공년도 10~19년 미만 주택수"
+        },
+        "villHouseYear_20Cnt": {
+          "type": "number",
+          "description": "준공년도 20~29년 미만 주택수"
+        },
+        "villHouseYear_30Cnt": {
+          "type": "number",
+          "description": "준공년도 30년 이상 주택수"
+        },
+        "villHouseEmpty": {
+          "type": "number",
+          "description": "빈집 주택수"
+        },
+        "villHouseSlate": {
+          "type": "number",
+          "description": "슬레이트 주택수"
+        }
+      }
+    },
+    "infoVill_header": {
+      "type": "object",
+      "properties": {
+        "resultCode": {
+          "type": "string",
+          "description": "결과코드"
+        },
+        "resultMsg": {
+          "type": "string",
+          "description": "결과메시지"
+        }
+      }
+    },
+    "infoVill_items": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "$ref": "#/definitions/infoVill_item"
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.raise.go.kr/openapi/service/datagokr/infoVill",
+      "oprtinNm": "농촌마을 기본정보현황",
+      "oprtinDc": "전국 농촌마을 유례, 인구, 주택수 등의 기본정보 조회",
+      "gwSvcNm": "infoVill",
+      "operationId": "infoVill",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "dataType",
+          "paramtrDc": "결과 형식 (json, xml)",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sidoCode",
+          "paramtrDc": "시도코드(법정동)",
+          "paramtrBassValue": "36",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sggCode",
+          "paramtrDc": "시군구코드(법정동)",
+          "paramtrBassValue": "36110",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "응답결과 ",
+          "paramtrDefNm": "#/definitions/infoVill_header",
+          "subDefNm": "infoVill_header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "응답내용",
+          "paramtrDefNm": "#/definitions/infoVill_body",
+          "subDefNm": "infoVill_body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ]
+    }
+  ]
+}

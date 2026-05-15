@@ -1,0 +1,16 @@
+{
+  "id": "15058756",
+  "title": "부산광역시_하수처리시설 일일수질 현황 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanWtrtrFcltsInfoService/getWtrtrFcltsInfo",
+    "http://apis.data.go.kr/6260000/BusanWtrtrFcltsInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "하수처리시설 일일수질의 사업소명, 하수처리량(㎥/일), BOD, cod, ss 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "15153112",
+  "title": "행정안전부_불투수면비율",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "3715",
+  "dataset_name": "불투수면비율",
+  "interface_id": "DSSP-IF-20551",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "기후에너지환경부",
+  "department": "정보화담당관실",
+  "telephone": "044-201-6472",
+  "update_interval": "1년(10월초)",
+  "domain_tags": "일상생활안전",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153112/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3715",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-20551",
+  "operations": [
+    {
+      "name": "불투수면비율",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "조사년도",
+          "name": "EXMN_YR",
+          "type": "",
+          "size": "4",
+          "required": "required",
+          "desc": "조사년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "ADMDST_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "행정구역명",
+          "name": "ADMDST_NM",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "행정구역명"
+        },
+        {
+          "ko": "불투수비율",
+          "name": "IPML_RT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "불투수비율"
+        },
+        {
+          "ko": "불투수면적",
+          "name": "IPML_AREA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "불투수면적"
+        },
+        {
+          "ko": "행정구역면적",
+          "name": "ADMDST_AREA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "행정구역면적"
+        }
+      ]
+    }
+  ]
+}

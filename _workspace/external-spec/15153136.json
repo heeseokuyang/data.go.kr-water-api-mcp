@@ -1,0 +1,157 @@
+{
+  "id": "15153136",
+  "title": "행정안전부_비상급수시설현황",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "3767",
+  "dataset_name": "비상급수시설현황",
+  "interface_id": "DSSP-IF-20610",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "경기도",
+  "department": "비상기획담당관",
+  "telephone": "031-8030-2536",
+  "update_interval": "1주",
+  "domain_tags": "가뭄,폭염,일상생활안전",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153136/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3767",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-20610",
+  "operations": [
+    {
+      "name": "비상급수시설현황",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "기준연도",
+          "name": "CRTR_YR",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "기준연도"
+        },
+        {
+          "ko": "시군명",
+          "name": "CTPV_NM",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "시군명"
+        },
+        {
+          "ko": "총인구수",
+          "name": "TPPL",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "총인구수"
+        },
+        {
+          "ko": "소요량",
+          "name": "REQU",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "소요량"
+        },
+        {
+          "ko": "정부지원시설개소",
+          "name": "GOV_SPRT_FCLT_PLCS",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "정부지원시설개소"
+        },
+        {
+          "ko": "정부지원시설톤수",
+          "name": "GOV_SPRT_FCLT_TON",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "정부지원시설톤수"
+        },
+        {
+          "ko": "자치단체시설개소수",
+          "name": "SGBO_FCLT_PLCS_CNT",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "자치단체시설개소수"
+        },
+        {
+          "ko": "자치단체시설톤수",
+          "name": "SGBO_FCLT_TON",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "자치단체시설톤수"
+        },
+        {
+          "ko": "공공지정시설개소수",
+          "name": "PBLC_DSGN_FCLT_PLCS_CNT",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "공공지정시설개소수"
+        },
+        {
+          "ko": "공공지정시설톤수",
+          "name": "PBLC_DSGN_FCLT_TON",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "공공지정시설톤수"
+        },
+        {
+          "ko": "응급조치명령시설개소수",
+          "name": "EXCY_CMD_FCLT_PLCS_CNT",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "응급조치명령시설개소수"
+        },
+        {
+          "ko": "응급조치명령시설톤수",
+          "name": "EXCY_CMD_FCLT_TON",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "응급조치명령시설톤수"
+        }
+      ]
+    }
+  ]
+}

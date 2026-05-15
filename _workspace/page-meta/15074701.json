@@ -1,0 +1,16 @@
+{
+  "id": "15074701",
+  "title": "전라남도_지역별 강우통계 데이터",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6460000/rainStatistic/getRainStatisticList",
+    "http://apis.data.go.kr/6460000/rainStatistic"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "전라남도 지역별 강우통계 데이터를 제공하는 서비스"
+  ],
+  "attachment_files": []
+}

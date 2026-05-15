@@ -1,0 +1,15 @@
+{
+  "id": "15100057",
+  "title": "전국지하수표준이용실태정보표준데이터",
+  "type": "A_RICH",
+  "endpoints": [
+    "https://api.data.go.kr/openapi/tn_pubr_public_un_wa_info_api"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "미리보기"
+  ],
+  "attachment_files": []
+}

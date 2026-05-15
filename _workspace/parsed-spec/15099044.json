@@ -1,0 +1,194 @@
+{
+  "id": "15099044",
+  "title": "한국수자원공사_광역정수장 슬러지 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099044/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/waterways/sludge/waterwayssludgelist",
+    "http://apis.data.go.kr/B500001/waterways/sludge"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "27",
+    "키워드": "정수처리과정,슬러지정보,발생현황,정수장운영,연도별변화",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_광역정수장 슬러지 정보_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "월별 광역정수장의 처리 슬러지량, 처리비용, 처리방법을 제공하는 슬러지 처리실적 조회 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "정수장코드",
+          "name": "fcode",
+          "size": "4",
+          "required": "optional",
+          "sample": "A067",
+          "desc": "&#039;한국수자원공사_광역정수장 수질&#039; 목록의 &#039;정수장 코드조회 서비스&#039; 참고"
+        },
+        {
+          "ko": "검색시작일자",
+          "name": "stdt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2018-10",
+          "desc": "검색시작년월(YYYY-MM)"
+        },
+        {
+          "ko": "검색종료일자",
+          "name": "eddt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2018-10",
+          "desc": "검색종료년월(YYYY-MM)"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "정수장 코드",
+          "name": "fnctLcNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "A067",
+          "desc": "광역정수장 수질정보의 정수장 코드조회 서비스 참조"
+        },
+        {
+          "ko": "정수장명",
+          "name": "fnctLcNm",
+          "size": "20",
+          "required": "optional",
+          "sample": "학야정수장",
+          "desc": "정수장명"
+        },
+        {
+          "ko": "입력년월일",
+          "name": "sludgePrcsDe",
+          "size": "10",
+          "required": "optional",
+          "sample": "20181031",
+          "desc": "입력년월일"
+        },
+        {
+          "ko": "처리케이크량(톤)",
+          "name": "procqty",
+          "size": "20",
+          "required": "optional",
+          "sample": "154.96",
+          "desc": "처리 케이크량(톤)"
+        },
+        {
+          "ko": "처리방법코드",
+          "name": "dspsMthCd",
+          "size": "2",
+          "required": "optional",
+          "sample": "01",
+          "desc": "처리방법코드 (01:시멘트원료, 02:녹생토, 03:성토재, 04:복토재, 05:화분석, 06:탈취제, 07:건축자재, 08:해양매립, 99:기타)"
+        },
+        {
+          "ko": "처리방법명",
+          "name": "dspsMthNm",
+          "size": "10",
+          "required": "optional",
+          "sample": "시멘트원료",
+          "desc": "처리방법명"
+        },
+        {
+          "ko": "데이터기준일자",
+          "name": "dataStDe",
+          "size": "10",
+          "required": "optional",
+          "sample": "20190113",
+          "desc": "데이터 등록 및 수정되어 제공된 일자"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15034080",
+  "title": "부산광역시_해수욕장 수질 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanBeachInfoService/getBeachInfo",
+    "http://apis.data.go.kr/6260000/BusanBeachInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "해수욕장 수질의 측정년월, 측정지점, 장구균 측정값, 대장균 측정값, 수질평가 자료 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

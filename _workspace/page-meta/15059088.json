@@ -1,0 +1,16 @@
+{
+  "id": "15059088",
+  "title": "기후에너지환경부 국립환경과학원_유역별 통계 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/BasnStatService/getBasnLvlhPpnSttusInfo",
+    "http://apis.data.go.kr/1480523/BasnStatService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "유역별 생활계 인구현황 통계정보를 제공한다."
+  ],
+  "attachment_files": []
+}

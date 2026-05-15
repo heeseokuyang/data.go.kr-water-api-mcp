@@ -1,0 +1,28 @@
+{
+  "id": "15111822",
+  "title": "식품의약품안전처_물환경 수질정보",
+  "org_nm": "식품의약품안전처",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(식품안전나라) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.foodsafetykorea.go.kr",
+  "external_portal_name": "식품안전나라",
+  "data_go_kr_page": "https://www.data.go.kr/data/15111822/openapi.do",
+  "description": "해당 데이터는 전국 주요 하천 및 호소의 수질현황 및 물환경 데이터를 제공하고 있습니다. 이 정보는 조사지역명, 검사일자, 채수일자, 수온, 유량, PH, BOD, COD, SS, 대장균군수량, TN, TP, DOC, EC, TOC 등의 측정 항목을 포함하며, 이를 통해 물환경의 상태를 파악하고 변화를 모니터링할 수 있도록 합니다.\r\n해당 데이터를 통해 시민들이 거주 지역 주변의 하천 및 호소 수질 정보를 실시간으로 확인하여 생활 환경의 안전성을 판단하는 등, 환경 관련 연구 기관이 수질 변화 추이를 분석하여 오염 원인을 규명하고 ",
+  "matched_keywords": [
+    "하천",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "식품건강",
+  "view_cnt": 1342,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "식품의약품안전처_물환경 수질정보",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

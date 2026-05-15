@@ -1,0 +1,2986 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "본 데이터는 한국수자원공사에서 관리하는 정수장에서 실시한 상수도 정수 수질검사 정보입니다. 대상은 정수처리를 거친 상수도이며 국민이 안심하고 음용할 수 있도록 정기적으로 검사한 결과를 제공합니다. 이를 통해 공급 안전성과 위생 상태를 확인할 수 있으며, 본 자료는 정수장 관리의 투명성을 높이고 안전한 수돗물 공급 체계 마련과 신뢰 확보에 기여합니다.\n\n(대상) 전국 160개 지자체\n(제공정보) 검사월, 수도사업자, 시설명, 소재지, 수원 시설용량, 채수일자, 미생물, 무기물질, 유기물질, 소독제 등",
+    "version": "1.0.0",
+    "title": "한국수자원공사_상수도 정수 수질검사 정보"
+  },
+  "host": "apis.data.go.kr/B500001/waternow/twdClwr",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/wdr/clwrList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "number",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "inspctMonth": {
+                              "type": "string",
+                              "description": "검사월",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "nm": {
+                              "type": "string",
+                              "description": "시설명",
+                              "properties": {}
+                            },
+                            "lc": {
+                              "type": "string",
+                              "description": "소재지",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "cpcty": {
+                              "type": "string",
+                              "description": "시설용량",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "tcc": {
+                              "type": "number",
+                              "description": "일반세균",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "fl": {
+                              "type": "number",
+                              "description": "불소",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "number",
+                              "description": "셀레늄",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "has": {
+                              "type": "number",
+                              "description": "할로아세틱에시드",
+                              "properties": {}
+                            },
+                            "bdcm": {
+                              "type": "number",
+                              "description": "브로모디클로로메탄",
+                              "properties": {}
+                            },
+                            "dbcm": {
+                              "type": "number",
+                              "description": "디브로모클로로메탄",
+                              "properties": {}
+                            },
+                            "foah": {
+                              "type": "number",
+                              "description": "포름알데히드",
+                              "properties": {}
+                            },
+                            "ttce": {
+                              "type": "number",
+                              "description": "테트라클로로에틸렌",
+                              "properties": {}
+                            },
+                            "tcf": {
+                              "type": "number",
+                              "description": "트리클로로에틸렌",
+                              "properties": {}
+                            },
+                            "dcm": {
+                              "type": "number",
+                              "description": "디클로로메탄",
+                              "properties": {}
+                            },
+                            "bz": {
+                              "type": "number",
+                              "description": "벤젠",
+                              "properties": {}
+                            },
+                            "tol": {
+                              "type": "number",
+                              "description": "톨루엔",
+                              "properties": {}
+                            },
+                            "eb": {
+                              "type": "number",
+                              "description": "에틸벤젠",
+                              "properties": {}
+                            },
+                            "xyl": {
+                              "type": "number",
+                              "description": "크실렌",
+                              "properties": {}
+                            },
+                            "dde": {
+                              "type": "number",
+                              "description": "1_1-디클로로에틸렌",
+                              "properties": {}
+                            },
+                            "cc": {
+                              "type": "number",
+                              "description": "사염화탄소",
+                              "properties": {}
+                            },
+                            "diox": {
+                              "type": "number",
+                              "description": "1_4-다이옥산",
+                              "properties": {}
+                            },
+                            "hr": {
+                              "type": "number",
+                              "description": "경도",
+                              "properties": {}
+                            },
+                            "kmn": {
+                              "type": "number",
+                              "description": "과망간산칼륨소비량",
+                              "properties": {}
+                            },
+                            "odor": {
+                              "type": "string",
+                              "description": "냄새",
+                              "properties": {}
+                            },
+                            "tw": {
+                              "type": "string",
+                              "description": "맛",
+                              "properties": {}
+                            },
+                            "cu": {
+                              "type": "number",
+                              "description": "동",
+                              "properties": {}
+                            },
+                            "cw": {
+                              "type": "number",
+                              "description": "색도",
+                              "properties": {}
+                            },
+                            "dtg": {
+                              "type": "number",
+                              "description": "세제",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "zn": {
+                              "type": "number",
+                              "description": "아연",
+                              "properties": {}
+                            },
+                            "cl": {
+                              "type": "number",
+                              "description": "염소이온",
+                              "properties": {}
+                            },
+                            "re": {
+                              "type": "number",
+                              "description": "증발잔류물",
+                              "properties": {}
+                            },
+                            "fe": {
+                              "type": "number",
+                              "description": "철",
+                              "properties": {}
+                            },
+                            "mn": {
+                              "type": "number",
+                              "description": "망간",
+                              "properties": {}
+                            },
+                            "tu": {
+                              "type": "number",
+                              "description": "탁도",
+                              "properties": {}
+                            },
+                            "so": {
+                              "type": "number",
+                              "description": "황산이온",
+                              "properties": {}
+                            },
+                            "al": {
+                              "type": "number",
+                              "description": "알루미늄",
+                              "properties": {}
+                            },
+                            "thms": {
+                              "type": "number",
+                              "description": "총트리할로메탄",
+                              "properties": {}
+                            },
+                            "rc": {
+                              "type": "number",
+                              "description": "잔류염소",
+                              "properties": {}
+                            },
+                            "cf": {
+                              "type": "number",
+                              "description": "클로로포름",
+                              "properties": {}
+                            },
+                            "ch": {
+                              "type": "number",
+                              "description": "클로랄하이드레이트",
+                              "properties": {}
+                            },
+                            "dit": {
+                              "type": "number",
+                              "description": "디브로모아세토니트릴",
+                              "properties": {}
+                            },
+                            "trt": {
+                              "type": "number",
+                              "description": "디클로로아세토니트릴",
+                              "properties": {}
+                            },
+                            "trl": {
+                              "type": "number",
+                              "description": "트리클로로아세토니트릴",
+                              "properties": {}
+                            },
+                            "non": {
+                              "type": "number",
+                              "description": "질산성질소",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "bor": {
+                              "type": "number",
+                              "description": "붕소",
+                              "properties": {}
+                            },
+                            "bro": {
+                              "type": "number",
+                              "description": "브롬산염",
+                              "properties": {}
+                            },
+                            "durnm": {
+                              "type": "number",
+                              "description": "우라늄",
+                              "properties": {}
+                            },
+                            "phen": {
+                              "type": "number",
+                              "description": "페놀",
+                              "properties": {}
+                            },
+                            "dia": {
+                              "type": "number",
+                              "description": "다이아지논",
+                              "properties": {}
+                            },
+                            "para": {
+                              "type": "number",
+                              "description": "파라티온",
+                              "properties": {}
+                            },
+                            "dbcp": {
+                              "type": "number",
+                              "description": "1_2-디브로모-3-클로로프로판",
+                              "properties": {}
+                            },
+                            "peni": {
+                              "type": "number",
+                              "description": "페니트로티온",
+                              "properties": {}
+                            },
+                            "cbr": {
+                              "type": "number",
+                              "description": "카바릴",
+                              "properties": {}
+                            },
+                            "tce": {
+                              "type": "number",
+                              "description": "1_1_1트리클로로에탄",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "nhn": {
+                              "type": "number",
+                              "description": "암모니아성질소",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "정수 광역 및 지방상수도 정수장(월) 수질검사 조회서비스",
+        "description": "정수 광역 및 지방상수도 정수장(월) 수질검사 조회서비스",
+        "operationId": "wdr/clwrList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "stMt",
+          "description": "조회 시작월",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "edMt",
+          "description": "조회 종료월",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "지역(시도)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "nm",
+          "description": "시설명",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/wdr/wspList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "rc": {
+                              "type": "number",
+                              "description": "잔류염소",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "inspctQu": {
+                              "type": "string",
+                              "description": "검사분기",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "fcltyNo": {
+                              "type": "string",
+                              "description": "시설물번호",
+                              "properties": {}
+                            },
+                            "nm": {
+                              "type": "string",
+                              "description": "시설명",
+                              "properties": {}
+                            },
+                            "bhfNm": {
+                              "type": "string",
+                              "description": "지점명",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "tcc": {
+                              "type": "number",
+                              "description": "일반세균",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "nhn": {
+                              "type": "number",
+                              "description": "암모니아성질소",
+                              "properties": {}
+                            },
+                            "cu": {
+                              "type": "number",
+                              "description": "동",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "zn": {
+                              "type": "number",
+                              "description": "아연",
+                              "properties": {}
+                            },
+                            "fe": {
+                              "type": "number",
+                              "description": "철",
+                              "properties": {}
+                            },
+                            "tu": {
+                              "type": "number",
+                              "description": "탁도",
+                              "properties": {}
+                            },
+                            "thms": {
+                              "type": "number",
+                              "description": "총트리할로메탄",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "정수 광역 및 지방상수도 급수과정(분기) 수질검사 조회서비스",
+        "description": "정수 광역 및 지방상수도 급수과정(분기) 수질검사 조회서비스",
+        "operationId": "wdr/wspList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "stQu",
+          "description": "조회 시작분기",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "edQu",
+          "description": "조회 종료분기",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "지역(시도)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "nm",
+          "description": "시설명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/smscl/yearList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "cbr": {
+                              "type": "number",
+                              "description": "카바릴",
+                              "properties": {}
+                            },
+                            "ttce": {
+                              "type": "number",
+                              "description": "테트라클로로에틸렌",
+                              "properties": {}
+                            },
+                            "lc": {
+                              "type": "string",
+                              "description": "소재지",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "div": {
+                              "type": "string",
+                              "description": "시설구분",
+                              "properties": {}
+                            },
+                            "para": {
+                              "type": "number",
+                              "description": "파라티온",
+                              "properties": {}
+                            },
+                            "dbcp": {
+                              "type": "number",
+                              "description": "1_2-디브로모-3-클로로프로판",
+                              "properties": {}
+                            },
+                            "peni": {
+                              "type": "number",
+                              "description": "페니트로티온",
+                              "properties": {}
+                            },
+                            "odor": {
+                              "type": "string",
+                              "description": "냄새",
+                              "properties": {}
+                            },
+                            "tw": {
+                              "type": "string",
+                              "description": "맛",
+                              "properties": {}
+                            },
+                            "cu": {
+                              "type": "number",
+                              "description": "동",
+                              "properties": {}
+                            },
+                            "cw": {
+                              "type": "number",
+                              "description": "색도",
+                              "properties": {}
+                            },
+                            "dtg": {
+                              "type": "number",
+                              "description": "세제",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "zn": {
+                              "type": "number",
+                              "description": "아연",
+                              "properties": {}
+                            },
+                            "cl": {
+                              "type": "number",
+                              "description": "염소이온",
+                              "properties": {}
+                            },
+                            "re": {
+                              "type": "number",
+                              "description": "증발잔류물",
+                              "properties": {}
+                            },
+                            "fe": {
+                              "type": "number",
+                              "description": "철",
+                              "properties": {}
+                            },
+                            "mn": {
+                              "type": "number",
+                              "description": "망간",
+                              "properties": {}
+                            },
+                            "tu": {
+                              "type": "number",
+                              "description": "탁도",
+                              "properties": {}
+                            },
+                            "so": {
+                              "type": "number",
+                              "description": "황산이온",
+                              "properties": {}
+                            },
+                            "ch": {
+                              "type": "number",
+                              "description": "클로랄하이드레이트",
+                              "properties": {}
+                            },
+                            "dit": {
+                              "type": "number",
+                              "description": "디브로모아세토니트릴",
+                              "properties": {}
+                            },
+                            "trt": {
+                              "type": "number",
+                              "description": "디클로로아세토니트릴",
+                              "properties": {}
+                            },
+                            "trl": {
+                              "type": "number",
+                              "description": "트리클로로아세토니트릴",
+                              "properties": {}
+                            },
+                            "has": {
+                              "type": "number",
+                              "description": "할로아세틱에시드",
+                              "properties": {}
+                            },
+                            "bdcm": {
+                              "type": "number",
+                              "description": "브로모디클로로메탄",
+                              "properties": {}
+                            },
+                            "dbcm": {
+                              "type": "number",
+                              "description": "디브로모클로로메탄",
+                              "properties": {}
+                            },
+                            "foah": {
+                              "type": "number",
+                              "description": "포름알데히드",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "cpcty": {
+                              "type": "string",
+                              "description": "시설용량",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "tcc": {
+                              "type": "number",
+                              "description": "일반세균",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "fl": {
+                              "type": "number",
+                              "description": "불소",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "number",
+                              "description": "셀레늄",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "number",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "nhn": {
+                              "type": "number",
+                              "description": "암모니아성질소",
+                              "properties": {}
+                            },
+                            "non": {
+                              "type": "number",
+                              "description": "질산성질소",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "bor": {
+                              "type": "number",
+                              "description": "붕소",
+                              "properties": {}
+                            },
+                            "bro": {
+                              "type": "number",
+                              "description": "브롬산염",
+                              "properties": {}
+                            },
+                            "durnm": {
+                              "type": "number",
+                              "description": "우라늄",
+                              "properties": {}
+                            },
+                            "phen": {
+                              "type": "number",
+                              "description": "페놀",
+                              "properties": {}
+                            },
+                            "dia": {
+                              "type": "number",
+                              "description": "다이아지논",
+                              "properties": {}
+                            },
+                            "al": {
+                              "type": "number",
+                              "description": "알루미늄",
+                              "properties": {}
+                            },
+                            "thms": {
+                              "type": "number",
+                              "description": "총트리할로메탄",
+                              "properties": {}
+                            },
+                            "rc": {
+                              "type": "number",
+                              "description": "잔류염소",
+                              "properties": {}
+                            },
+                            "cf": {
+                              "type": "number",
+                              "description": "클로로포름",
+                              "properties": {}
+                            },
+                            "nm": {
+                              "type": "string",
+                              "description": "시설명",
+                              "properties": {}
+                            },
+                            "tce": {
+                              "type": "number",
+                              "description": "1_1_1트리클로로에탄",
+                              "properties": {}
+                            },
+                            "tcf": {
+                              "type": "number",
+                              "description": "트리클로로에틸렌",
+                              "properties": {}
+                            },
+                            "dcm": {
+                              "type": "number",
+                              "description": "디클로로메탄",
+                              "properties": {}
+                            },
+                            "bz": {
+                              "type": "number",
+                              "description": "벤젠",
+                              "properties": {}
+                            },
+                            "tol": {
+                              "type": "number",
+                              "description": "톨루엔",
+                              "properties": {}
+                            },
+                            "eb": {
+                              "type": "number",
+                              "description": "에틸벤젠",
+                              "properties": {}
+                            },
+                            "xyl": {
+                              "type": "number",
+                              "description": "크실렌",
+                              "properties": {}
+                            },
+                            "dde": {
+                              "type": "number",
+                              "description": "1_1-디클로로에틸렌",
+                              "properties": {}
+                            },
+                            "cc": {
+                              "type": "number",
+                              "description": "사염화탄소",
+                              "properties": {}
+                            },
+                            "diox": {
+                              "type": "number",
+                              "description": "1_4-다이옥산",
+                              "properties": {}
+                            },
+                            "hr": {
+                              "type": "number",
+                              "description": "경도",
+                              "properties": {}
+                            },
+                            "kmn": {
+                              "type": "number",
+                              "description": "과망간산칼륨소비량",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "정수 소규모 수도시설(년) 수질검사 조회서비스",
+        "description": "정수 소규모 수도시설(년) 수질검사 조회서비스",
+        "operationId": "smscl/yearList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "지역(시도)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "nm",
+          "description": "시설명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/smscl/quList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "durnm": {
+                              "type": "number",
+                              "description": "우라늄",
+                              "properties": {}
+                            },
+                            "inspctMonth": {
+                              "type": "string",
+                              "description": "검사월",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "div": {
+                              "type": "string",
+                              "description": "시설구분",
+                              "properties": {}
+                            },
+                            "nm": {
+                              "type": "string",
+                              "description": "시설명",
+                              "properties": {}
+                            },
+                            "lc": {
+                              "type": "string",
+                              "description": "소재지",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "cpcty": {
+                              "type": "string",
+                              "description": "시설용량",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "tcc": {
+                              "type": "number",
+                              "description": "일반세균",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "fl": {
+                              "type": "number",
+                              "description": "불소",
+                              "properties": {}
+                            },
+                            "nhn": {
+                              "type": "number",
+                              "description": "암모니아성질소",
+                              "properties": {}
+                            },
+                            "non": {
+                              "type": "number",
+                              "description": "질산성질소",
+                              "properties": {}
+                            },
+                            "bor": {
+                              "type": "number",
+                              "description": "붕소",
+                              "properties": {}
+                            },
+                            "odor": {
+                              "type": "string",
+                              "description": "냄새",
+                              "properties": {}
+                            },
+                            "tw": {
+                              "type": "string",
+                              "description": "맛",
+                              "properties": {}
+                            },
+                            "cw": {
+                              "type": "number",
+                              "description": "색도",
+                              "properties": {}
+                            },
+                            "cl": {
+                              "type": "number",
+                              "description": "염소이온",
+                              "properties": {}
+                            },
+                            "mn": {
+                              "type": "number",
+                              "description": "망간",
+                              "properties": {}
+                            },
+                            "tu": {
+                              "type": "number",
+                              "description": "탁도",
+                              "properties": {}
+                            },
+                            "al": {
+                              "type": "number",
+                              "description": "알루미늄",
+                              "properties": {}
+                            },
+                            "rc": {
+                              "type": "number",
+                              "description": "잔류염소",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "정수 소규모 수도시설(분기) 수질검사 조회서비스",
+        "description": "정수 소규모 수도시설(분기) 수질검사 조회서비스",
+        "operationId": "smscl/quList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "stMt",
+          "description": "조회 시작월",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "edMt",
+          "description": "조회 종료월",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "지역(시도)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "nm",
+          "description": "시설명",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/wdr/fctList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "rc": {
+                              "type": "number",
+                              "description": "잔류염소",
+                              "properties": {}
+                            },
+                            "inspctMonth": {
+                              "type": "string",
+                              "description": "검사월",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "nm": {
+                              "type": "string",
+                              "description": "공급정수장",
+                              "properties": {}
+                            },
+                            "lc": {
+                              "type": "string",
+                              "description": "수도꼭지 위치",
+                              "properties": {}
+                            },
+                            "div": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "tcc": {
+                              "type": "number",
+                              "description": "일반세균",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "nhn": {
+                              "type": "number",
+                              "description": "암모니아성질소",
+                              "properties": {}
+                            },
+                            "cu": {
+                              "type": "number",
+                              "description": "동",
+                              "properties": {}
+                            },
+                            "zn": {
+                              "type": "number",
+                              "description": "아연",
+                              "properties": {}
+                            },
+                            "cl": {
+                              "type": "number",
+                              "description": "염소이온",
+                              "properties": {}
+                            },
+                            "fe": {
+                              "type": "number",
+                              "description": "철",
+                              "properties": {}
+                            },
+                            "mn": {
+                              "type": "number",
+                              "description": "망간",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "정수 광역 및 지방상수도 수도꼭지(월) 수질검사 조회서비스",
+        "description": "정수 광역 및 지방상수도 수도꼭지(월) 수질검사 조회서비스",
+        "operationId": "wdr/fctList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "stMt",
+          "description": "조회 시작월",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "edMt",
+          "description": "조회 종료월",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "지역(시도)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "nm",
+          "description": "공급정수장",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "wdr/clwrList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            },
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "cn": {
+                      "type": "number",
+                      "description": "시안"
+                    },
+                    "inspctMonth": {
+                      "type": "string",
+                      "description": "검사월"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "nm": {
+                      "type": "string",
+                      "description": "시설명"
+                    },
+                    "lc": {
+                      "type": "string",
+                      "description": "소재지"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "cpcty": {
+                      "type": "string",
+                      "description": "시설용량"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "tcc": {
+                      "type": "number",
+                      "description": "일반세균"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "fl": {
+                      "type": "number",
+                      "description": "불소"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "se": {
+                      "type": "number",
+                      "description": "셀레늄"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "has": {
+                      "type": "number",
+                      "description": "할로아세틱에시드"
+                    },
+                    "bdcm": {
+                      "type": "number",
+                      "description": "브로모디클로로메탄"
+                    },
+                    "dbcm": {
+                      "type": "number",
+                      "description": "디브로모클로로메탄"
+                    },
+                    "foah": {
+                      "type": "number",
+                      "description": "포름알데히드"
+                    },
+                    "ttce": {
+                      "type": "number",
+                      "description": "테트라클로로에틸렌"
+                    },
+                    "tcf": {
+                      "type": "number",
+                      "description": "트리클로로에틸렌"
+                    },
+                    "dcm": {
+                      "type": "number",
+                      "description": "디클로로메탄"
+                    },
+                    "bz": {
+                      "type": "number",
+                      "description": "벤젠"
+                    },
+                    "tol": {
+                      "type": "number",
+                      "description": "톨루엔"
+                    },
+                    "eb": {
+                      "type": "number",
+                      "description": "에틸벤젠"
+                    },
+                    "xyl": {
+                      "type": "number",
+                      "description": "크실렌"
+                    },
+                    "dde": {
+                      "type": "number",
+                      "description": "1_1-디클로로에틸렌"
+                    },
+                    "cc": {
+                      "type": "number",
+                      "description": "사염화탄소"
+                    },
+                    "diox": {
+                      "type": "number",
+                      "description": "1_4-다이옥산"
+                    },
+                    "hr": {
+                      "type": "number",
+                      "description": "경도"
+                    },
+                    "kmn": {
+                      "type": "number",
+                      "description": "과망간산칼륨소비량"
+                    },
+                    "odor": {
+                      "type": "string",
+                      "description": "냄새"
+                    },
+                    "tw": {
+                      "type": "string",
+                      "description": "맛"
+                    },
+                    "cu": {
+                      "type": "number",
+                      "description": "동"
+                    },
+                    "cw": {
+                      "type": "number",
+                      "description": "색도"
+                    },
+                    "dtg": {
+                      "type": "number",
+                      "description": "세제"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "zn": {
+                      "type": "number",
+                      "description": "아연"
+                    },
+                    "cl": {
+                      "type": "number",
+                      "description": "염소이온"
+                    },
+                    "re": {
+                      "type": "number",
+                      "description": "증발잔류물"
+                    },
+                    "fe": {
+                      "type": "number",
+                      "description": "철"
+                    },
+                    "mn": {
+                      "type": "number",
+                      "description": "망간"
+                    },
+                    "tu": {
+                      "type": "number",
+                      "description": "탁도"
+                    },
+                    "so": {
+                      "type": "number",
+                      "description": "황산이온"
+                    },
+                    "al": {
+                      "type": "number",
+                      "description": "알루미늄"
+                    },
+                    "thms": {
+                      "type": "number",
+                      "description": "총트리할로메탄"
+                    },
+                    "rc": {
+                      "type": "number",
+                      "description": "잔류염소"
+                    },
+                    "cf": {
+                      "type": "number",
+                      "description": "클로로포름"
+                    },
+                    "ch": {
+                      "type": "number",
+                      "description": "클로랄하이드레이트"
+                    },
+                    "dit": {
+                      "type": "number",
+                      "description": "디브로모아세토니트릴"
+                    },
+                    "trt": {
+                      "type": "number",
+                      "description": "디클로로아세토니트릴"
+                    },
+                    "trl": {
+                      "type": "number",
+                      "description": "트리클로로아세토니트릴"
+                    },
+                    "non": {
+                      "type": "number",
+                      "description": "질산성질소"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "bor": {
+                      "type": "number",
+                      "description": "붕소"
+                    },
+                    "bro": {
+                      "type": "number",
+                      "description": "브롬산염"
+                    },
+                    "durnm": {
+                      "type": "number",
+                      "description": "우라늄"
+                    },
+                    "phen": {
+                      "type": "number",
+                      "description": "페놀"
+                    },
+                    "dia": {
+                      "type": "number",
+                      "description": "다이아지논"
+                    },
+                    "para": {
+                      "type": "number",
+                      "description": "파라티온"
+                    },
+                    "dbcp": {
+                      "type": "number",
+                      "description": "1_2-디브로모-3-클로로프로판"
+                    },
+                    "peni": {
+                      "type": "number",
+                      "description": "페니트로티온"
+                    },
+                    "cbr": {
+                      "type": "number",
+                      "description": "카바릴"
+                    },
+                    "tce": {
+                      "type": "number",
+                      "description": "1_1_1트리클로로에탄"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    },
+                    "nhn": {
+                      "type": "number",
+                      "description": "암모니아성질소"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "wdr/fctList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "rc": {
+                      "type": "number",
+                      "description": "잔류염소"
+                    },
+                    "inspctMonth": {
+                      "type": "string",
+                      "description": "검사월"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "nm": {
+                      "type": "string",
+                      "description": "공급정수장"
+                    },
+                    "lc": {
+                      "type": "string",
+                      "description": "수도꼭지 위치"
+                    },
+                    "div": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "tcc": {
+                      "type": "number",
+                      "description": "일반세균"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "nhn": {
+                      "type": "number",
+                      "description": "암모니아성질소"
+                    },
+                    "cu": {
+                      "type": "number",
+                      "description": "동"
+                    },
+                    "zn": {
+                      "type": "number",
+                      "description": "아연"
+                    },
+                    "cl": {
+                      "type": "number",
+                      "description": "염소이온"
+                    },
+                    "fe": {
+                      "type": "number",
+                      "description": "철"
+                    },
+                    "mn": {
+                      "type": "number",
+                      "description": "망간"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "wdr/wspList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            },
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "rc": {
+                      "type": "number",
+                      "description": "잔류염소"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "inspctQu": {
+                      "type": "string",
+                      "description": "검사분기"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "fcltyNo": {
+                      "type": "string",
+                      "description": "시설물번호"
+                    },
+                    "nm": {
+                      "type": "string",
+                      "description": "시설명"
+                    },
+                    "bhfNm": {
+                      "type": "string",
+                      "description": "지점명"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "tcc": {
+                      "type": "number",
+                      "description": "일반세균"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "nhn": {
+                      "type": "number",
+                      "description": "암모니아성질소"
+                    },
+                    "cu": {
+                      "type": "number",
+                      "description": "동"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "zn": {
+                      "type": "number",
+                      "description": "아연"
+                    },
+                    "fe": {
+                      "type": "number",
+                      "description": "철"
+                    },
+                    "tu": {
+                      "type": "number",
+                      "description": "탁도"
+                    },
+                    "thms": {
+                      "type": "number",
+                      "description": "총트리할로메탄"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "smscl/yearList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "cbr": {
+                      "type": "number",
+                      "description": "카바릴"
+                    },
+                    "ttce": {
+                      "type": "number",
+                      "description": "테트라클로로에틸렌"
+                    },
+                    "lc": {
+                      "type": "string",
+                      "description": "소재지"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "div": {
+                      "type": "string",
+                      "description": "시설구분"
+                    },
+                    "para": {
+                      "type": "number",
+                      "description": "파라티온"
+                    },
+                    "dbcp": {
+                      "type": "number",
+                      "description": "1_2-디브로모-3-클로로프로판"
+                    },
+                    "peni": {
+                      "type": "number",
+                      "description": "페니트로티온"
+                    },
+                    "odor": {
+                      "type": "string",
+                      "description": "냄새"
+                    },
+                    "tw": {
+                      "type": "string",
+                      "description": "맛"
+                    },
+                    "cu": {
+                      "type": "number",
+                      "description": "동"
+                    },
+                    "cw": {
+                      "type": "number",
+                      "description": "색도"
+                    },
+                    "dtg": {
+                      "type": "number",
+                      "description": "세제"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "zn": {
+                      "type": "number",
+                      "description": "아연"
+                    },
+                    "cl": {
+                      "type": "number",
+                      "description": "염소이온"
+                    },
+                    "re": {
+                      "type": "number",
+                      "description": "증발잔류물"
+                    },
+                    "fe": {
+                      "type": "number",
+                      "description": "철"
+                    },
+                    "mn": {
+                      "type": "number",
+                      "description": "망간"
+                    },
+                    "tu": {
+                      "type": "number",
+                      "description": "탁도"
+                    },
+                    "so": {
+                      "type": "number",
+                      "description": "황산이온"
+                    },
+                    "ch": {
+                      "type": "number",
+                      "description": "클로랄하이드레이트"
+                    },
+                    "dit": {
+                      "type": "number",
+                      "description": "디브로모아세토니트릴"
+                    },
+                    "trt": {
+                      "type": "number",
+                      "description": "디클로로아세토니트릴"
+                    },
+                    "trl": {
+                      "type": "number",
+                      "description": "트리클로로아세토니트릴"
+                    },
+                    "has": {
+                      "type": "number",
+                      "description": "할로아세틱에시드"
+                    },
+                    "bdcm": {
+                      "type": "number",
+                      "description": "브로모디클로로메탄"
+                    },
+                    "dbcm": {
+                      "type": "number",
+                      "description": "디브로모클로로메탄"
+                    },
+                    "foah": {
+                      "type": "number",
+                      "description": "포름알데히드"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "cpcty": {
+                      "type": "string",
+                      "description": "시설용량"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "tcc": {
+                      "type": "number",
+                      "description": "일반세균"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "fl": {
+                      "type": "number",
+                      "description": "불소"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "se": {
+                      "type": "number",
+                      "description": "셀레늄"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "cn": {
+                      "type": "number",
+                      "description": "시안"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    },
+                    "nhn": {
+                      "type": "number",
+                      "description": "암모니아성질소"
+                    },
+                    "non": {
+                      "type": "number",
+                      "description": "질산성질소"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "bor": {
+                      "type": "number",
+                      "description": "붕소"
+                    },
+                    "bro": {
+                      "type": "number",
+                      "description": "브롬산염"
+                    },
+                    "durnm": {
+                      "type": "number",
+                      "description": "우라늄"
+                    },
+                    "phen": {
+                      "type": "number",
+                      "description": "페놀"
+                    },
+                    "dia": {
+                      "type": "number",
+                      "description": "다이아지논"
+                    },
+                    "al": {
+                      "type": "number",
+                      "description": "알루미늄"
+                    },
+                    "thms": {
+                      "type": "number",
+                      "description": "총트리할로메탄"
+                    },
+                    "rc": {
+                      "type": "number",
+                      "description": "잔류염소"
+                    },
+                    "cf": {
+                      "type": "number",
+                      "description": "클로로포름"
+                    },
+                    "nm": {
+                      "type": "string",
+                      "description": "시설명"
+                    },
+                    "tce": {
+                      "type": "number",
+                      "description": "1_1_1트리클로로에탄"
+                    },
+                    "tcf": {
+                      "type": "number",
+                      "description": "트리클로로에틸렌"
+                    },
+                    "dcm": {
+                      "type": "number",
+                      "description": "디클로로메탄"
+                    },
+                    "bz": {
+                      "type": "number",
+                      "description": "벤젠"
+                    },
+                    "tol": {
+                      "type": "number",
+                      "description": "톨루엔"
+                    },
+                    "eb": {
+                      "type": "number",
+                      "description": "에틸벤젠"
+                    },
+                    "xyl": {
+                      "type": "number",
+                      "description": "크실렌"
+                    },
+                    "dde": {
+                      "type": "number",
+                      "description": "1_1-디클로로에틸렌"
+                    },
+                    "cc": {
+                      "type": "number",
+                      "description": "사염화탄소"
+                    },
+                    "diox": {
+                      "type": "number",
+                      "description": "1_4-다이옥산"
+                    },
+                    "hr": {
+                      "type": "number",
+                      "description": "경도"
+                    },
+                    "kmn": {
+                      "type": "number",
+                      "description": "과망간산칼륨소비량"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "smscl/quList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            },
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "durnm": {
+                      "type": "number",
+                      "description": "우라늄"
+                    },
+                    "inspctMonth": {
+                      "type": "string",
+                      "description": "검사월"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "div": {
+                      "type": "string",
+                      "description": "시설구분"
+                    },
+                    "nm": {
+                      "type": "string",
+                      "description": "시설명"
+                    },
+                    "lc": {
+                      "type": "string",
+                      "description": "소재지"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "cpcty": {
+                      "type": "string",
+                      "description": "시설용량"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "tcc": {
+                      "type": "number",
+                      "description": "일반세균"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "fl": {
+                      "type": "number",
+                      "description": "불소"
+                    },
+                    "nhn": {
+                      "type": "number",
+                      "description": "암모니아성질소"
+                    },
+                    "non": {
+                      "type": "number",
+                      "description": "질산성질소"
+                    },
+                    "bor": {
+                      "type": "number",
+                      "description": "붕소"
+                    },
+                    "odor": {
+                      "type": "string",
+                      "description": "냄새"
+                    },
+                    "tw": {
+                      "type": "string",
+                      "description": "맛"
+                    },
+                    "cw": {
+                      "type": "number",
+                      "description": "색도"
+                    },
+                    "cl": {
+                      "type": "number",
+                      "description": "염소이온"
+                    },
+                    "mn": {
+                      "type": "number",
+                      "description": "망간"
+                    },
+                    "tu": {
+                      "type": "number",
+                      "description": "탁도"
+                    },
+                    "al": {
+                      "type": "number",
+                      "description": "알루미늄"
+                    },
+                    "rc": {
+                      "type": "number",
+                      "description": "잔류염소"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.kwater.or.kr/openapi-data/service/pubd/waternow/twdClwr/wdr/fctList",
+      "oprtinNm": "정수 광역 및 지방상수도 수도꼭지(월) 수질검사 조회서비스",
+      "oprtinDc": "정수 광역 및 지방상수도 수도꼭지(월) 수질검사 조회서비스",
+      "gwSvcNm": "wdr/fctList",
+      "operationId": "wdr/fctList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "xml/json 선택",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "stMt",
+          "paramtrDc": "조회 시작월",
+          "paramtrBassValue": "01",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "edMt",
+          "paramtrDc": "조회 종료월",
+          "paramtrBassValue": "02",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtwkBsnm",
+          "paramtrDc": "지역(시도)",
+          "paramtrBassValue": "서울특별시",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "nm",
+          "paramtrDc": "공급정수장",
+          "paramtrBassValue": "강북",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-2-header",
+          "subDefNm": "oper-2-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-2-body",
+          "subDefNm": "oper-2-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-2-items",
+              "subDefNm": "oper-2-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-2-item",
+                  "subDefNm": "oper-2-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "rc",
+                      "paramtrDc": "잔류염소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "inspctMonth",
+                      "paramtrDc": "검사월",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtwkBsnm",
+                      "paramtrDc": "수도사업자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "nm",
+                      "paramtrDc": "공급정수장",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lc",
+                      "paramtrDc": "수도꼭지 위치",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "div",
+                      "paramtrDc": "구분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "collDt",
+                      "paramtrDc": "채수일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tcc",
+                      "paramtrDc": "일반세균",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tc",
+                      "paramtrDc": "총대장균군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "efc",
+                      "paramtrDc": "대장균/분원성대장균군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "nhn",
+                      "paramtrDc": "암모니아성질소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cu",
+                      "paramtrDc": "동",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "zn",
+                      "paramtrDc": "아연",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cl",
+                      "paramtrDc": "염소이온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fe",
+                      "paramtrDc": "철",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "mn",
+                      "paramtrDc": "망간",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

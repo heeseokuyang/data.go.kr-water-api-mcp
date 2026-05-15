@@ -1,0 +1,418 @@
+{
+  "id": "15058316",
+  "title": "기후에너지환경부 국립환경과학원_환경기초시설 정보제공서비스",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15058316/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/EnvmntBaseFcltyService/getFcltyBassSttusInfo",
+    "http://apis.data.go.kr/1480523/EnvmntBaseFcltyService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물환경연구부 유역총량연구과",
+    "관리부서 전화번호": "var telNo = \"0325607487\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "171",
+    "키워드": "전국오염원조사,환경기초시설,공공하수처리시설,소규모공공하수처리시설,공공폐수처리시설,분뇨처리시설,가축분뇨공공처리시설,기타공공처리시설",
+    "등록일": "2017-01-03",
+    "수정일": "2025-05-26",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "NIA-API-OpenAPI활용가이드-06.국립환경과학원_전국수질오염원조사정보_-V3.0.hwp"
+  },
+  "operations": [
+    {
+      "name": "환경기초시설 기본현황 정보를 제공한다.",
+      "parameters": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식"
+        },
+        {
+          "ko": "검색시작년도",
+          "name": "startYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "검색시작년도"
+        },
+        {
+          "ko": "검색종료년도",
+          "name": "endYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2014",
+          "desc": "검색종료년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adivicd",
+          "size": "",
+          "required": "optional",
+          "sample": "3020014200",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "처리시설코드",
+          "name": "facilcd",
+          "size": "",
+          "required": "optional",
+          "sample": "302000W01",
+          "desc": "처리시설코드"
+        },
+        {
+          "ko": "구분",
+          "name": "faciltype",
+          "size": "",
+          "required": "optional",
+          "sample": "가동중",
+          "desc": "구분"
+        },
+        {
+          "ko": "시도 명",
+          "name": "citynm",
+          "size": "",
+          "required": "optional",
+          "sample": "대전광역시",
+          "desc": "시도 명"
+        },
+        {
+          "ko": "시군구 명",
+          "name": "citicoungunm",
+          "size": "",
+          "required": "optional",
+          "sample": "유성구",
+          "desc": "시군구 명"
+        },
+        {
+          "ko": "읍면동 명",
+          "name": "adividoungnm",
+          "size": "",
+          "required": "optional",
+          "sample": "원촌동",
+          "desc": "읍면동 명"
+        },
+        {
+          "ko": "리 명",
+          "name": "adivi_ni_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "리 명"
+        },
+        {
+          "ko": "처리시설명",
+          "name": "facilnm",
+          "size": "100",
+          "required": "optional",
+          "sample": "대전하수종말처리장",
+          "desc": "처리시설명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "순번",
+          "name": "num",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "순번"
+        },
+        {
+          "ko": "년도",
+          "name": "year",
+          "size": "4",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "년도"
+        },
+        {
+          "ko": "처리시설명",
+          "name": "facilnm",
+          "size": "100",
+          "required": "optional",
+          "sample": "대전하수종말처리장",
+          "desc": "처리시설명"
+        },
+        {
+          "ko": "처리시설코드",
+          "name": "facilcd",
+          "size": "30",
+          "required": "optional",
+          "sample": "412730H02",
+          "desc": "처리시설코드"
+        },
+        {
+          "ko": "구분",
+          "name": "facilType",
+          "size": "30",
+          "required": "optional",
+          "sample": "가동중",
+          "desc": "구분"
+        },
+        {
+          "ko": "시도",
+          "name": "citynm",
+          "size": "100",
+          "required": "optional",
+          "sample": "경기도",
+          "desc": "시도"
+        },
+        {
+          "ko": "시군구",
+          "name": "citicoungunm",
+          "size": "100",
+          "required": "optional",
+          "sample": "안산시단원구",
+          "desc": "시군구"
+        },
+        {
+          "ko": "읍면동",
+          "name": "adiviDoungnm",
+          "size": "100",
+          "required": "optional",
+          "sample": "선감동",
+          "desc": "읍면동"
+        },
+        {
+          "ko": "리",
+          "name": "adiviNiNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "리"
+        },
+        {
+          "ko": "번지",
+          "name": "adiviNoNm",
+          "size": "20",
+          "required": "optional",
+          "sample": "",
+          "desc": "번지"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adiviCd",
+          "size": "10",
+          "required": "optional",
+          "sample": "4127311300",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "시설용량(㎥/일)_물리적",
+          "name": "fcapPhy",
+          "size": "30",
+          "required": "optional",
+          "sample": "",
+          "desc": "시설용량(㎥/일)_물리적"
+        },
+        {
+          "ko": "시설용량(㎥/일)_생물학적",
+          "name": "fcapBio",
+          "size": "30",
+          "required": "optional",
+          "sample": "",
+          "desc": "시설용량(㎥/일)_생물학적"
+        },
+        {
+          "ko": "시설용량(㎥/일)_고도",
+          "name": "facilHigh",
+          "size": "30",
+          "required": "optional",
+          "sample": "15",
+          "desc": "시설용량(㎥/일)_고도"
+        },
+        {
+          "ko": "시설용량_합",
+          "name": "facilSum",
+          "size": "30",
+          "required": "optional",
+          "sample": "15",
+          "desc": "시설용량_합"
+        },
+        {
+          "ko": "처리공정_전처리",
+          "name": "treatPre",
+          "size": "50",
+          "required": "optional",
+          "sample": "침사지",
+          "desc": "처리공정_전처리"
+        },
+        {
+          "ko": "처리공정_1차",
+          "name": "treat1",
+          "size": "70",
+          "required": "optional",
+          "sample": "침전분류실",
+          "desc": "처리공정_1차"
+        },
+        {
+          "ko": "처리공정_2차",
+          "name": "treat2",
+          "size": "70",
+          "required": "optional",
+          "sample": "활성슬러지",
+          "desc": "처리공정_2차"
+        },
+        {
+          "ko": "처리공정_3차",
+          "name": "treat3",
+          "size": "70",
+          "required": "optional",
+          "sample": "",
+          "desc": "처리공정_3차"
+        },
+        {
+          "ko": "운영기관명",
+          "name": "orgNm",
+          "size": "70",
+          "required": "optional",
+          "sample": "",
+          "desc": "운영기관명"
+        },
+        {
+          "ko": "가동개시일",
+          "name": "operdt",
+          "size": "60",
+          "required": "optional",
+          "sample": "08/27/2004",
+          "desc": "가동개시일"
+        },
+        {
+          "ko": "가동율(%)",
+          "name": "operrate",
+          "size": "30",
+          "required": "optional",
+          "sample": "38",
+          "desc": "가동율(%)"
+        },
+        {
+          "ko": "가동일수",
+          "name": "operdays",
+          "size": "30",
+          "required": "optional",
+          "sample": "366",
+          "desc": "가동일수"
+        },
+        {
+          "ko": "방류수수질적용기준지역구분",
+          "name": "dischWaterapplyType",
+          "size": "30",
+          "required": "optional",
+          "sample": "",
+          "desc": "방류수수질적용기준지역구분"
+        },
+        {
+          "ko": "재이용량(m2/일)_계",
+          "name": "reuseCnt",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "재이용량(m2/일)_계"
+        },
+        {
+          "ko": "재이용량(㎥/일)_조경수",
+          "name": "reuseLcap",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "재이용량(㎥/일)_조경수"
+        },
+        {
+          "ko": "재이용량(㎥/일)_세척수(축봉수포함)",
+          "name": "reuseWash",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "재이용량(㎥/일)_세척수(축봉수포함)"
+        },
+        {
+          "ko": "재이용량(㎥/일)_공정재이용",
+          "name": "reuseProc",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "재이용량(㎥/일)_공정재이용"
+        },
+        {
+          "ko": "재이용량(㎥/일)_기타",
+          "name": "reuseEtc",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "재이용량(㎥/일)_기타"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

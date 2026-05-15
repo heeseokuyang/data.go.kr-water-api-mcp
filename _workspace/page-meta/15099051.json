@@ -1,0 +1,16 @@
+{
+  "id": "15099051",
+  "title": "한국수자원공사_다기능보 운영 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/multiFunctionBarrierManagementpresentconditon/presentconditonlist",
+    "http://apis.data.go.kr/B500001/dam/multiFunctionBarrierManagementpresentconditon"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "K-water에서 관리중인 다기능보 운영정보"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15059252",
+  "title": "부산광역시_하수처리시설 월별 평균 수질현황 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanTblSwgqtyStusService/getTblSwgqtyStusInfo",
+    "http://apis.data.go.kr/6260000/BusanTblSwgqtyStusService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "하수처리시설 월별 평균 수질현황의 항목, 평균, 월 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

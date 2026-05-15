@@ -1,0 +1,229 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "지하수 수질검사 결과 조회서비스 API는 지역 내 지하수의 수질 상태를 체계적으로 제공하는 데이터 서비스입니다. 이 API는 용도와 음용 여부를 기준으로 주소, 용도, 음용 여부, 검사 항목, 검사 결과 등의 정보를 조회할 수 있어, 지하수의 안전성과 이용 가능성을 쉽게 확인할 수 있습니다. 이를 통해 행정기관은 수질 관리, 환경 보호, 안전한 수자원 공급 계획 수립에 활용할 수 있으며, 연구자나 개발자는 데이터를 기반으로 수질 분석, 환경 모니터링 시스템, 지도 기반 정보 제공 서비스 등을 구축할 수 있습니다. 지하수 수질검사 결과 공개는 주민 건강 보호, 안전한 음용수 관리, 환경 정책 투명성 제고에 기여하며, 지속 가능한 수자원 관리와 지역 환경 보전에 도움을 줍니다.",
+    "version": "1.0.0",
+    "title": "대구광역시 동구_지하수 수질검사 결과"
+  },
+  "host": "apis.data.go.kr/3420000/grndWtrQualityTestResultsService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getGrndWtrQualityTestResults": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "$ref": "#/definitions/oper-1-header"
+                },
+                "body": {
+                  "$ref": "#/definitions/oper-1-body"
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "대구광역시 동구 지하수 수질검사 결과 데이터 조회",
+        "description": "대구광역시 동구 지하수 수질검사 결과 데이터의 주소, 용도, 음용 여부, 검사 항목, 검사 결과 데이터 조회",
+        "operationId": "getGrndWtrQualityTestResults",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "PRPOS",
+          "description": "지하수 수질검사 결과의 용도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "DKPS_AT",
+          "description": "지하수 수질검사 결과의 음용 여부",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "oper-1-header": {
+      "type": "object",
+      "properties": {
+        "resultCode": {
+          "type": "string",
+          "description": "결과코드"
+        },
+        "resultMsg": {
+          "type": "string",
+          "description": "결과메세지"
+        }
+      }
+    },
+    "oper-1-body": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "$ref": "#/definitions/oper-1-items"
+        },
+        "numOfRows": {
+          "type": "integer",
+          "description": "한 페이지 결과 "
+        },
+        "pageNo": {
+          "type": "integer",
+          "description": "페이지번호"
+        },
+        "totalCount": {
+          "type": "integer",
+          "description": "전체 결과 수"
+        }
+      }
+    },
+    "oper-1-items": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "$ref": "#/definitions/oper-1-item"
+        }
+      }
+    },
+    "oper-1-item": {
+      "type": "object",
+      "properties": {
+        "ADRES": {
+          "type": "string",
+          "description": "지하수 수질검사 결과의 주소"
+        },
+        "PRPOS": {
+          "type": "string",
+          "description": "지하수 수질검사 결과의 용도"
+        },
+        "DKPS_AT": {
+          "type": "string",
+          "description": "지하수 수질검사 결과의 음용 여부"
+        },
+        "INSPCT_IEM": {
+          "type": "string",
+          "description": "지하수 수질검사 결과의 검사 항목"
+        },
+        "PRSEC_RESULT": {
+          "type": "string",
+          "description": "지하수 수질검사 결과의 검사 결과"
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.dong.daegu.kr/open/api/POST_000000000000052/DATASET_000000000000052/EXPORT_000000000000036/getData.do",
+      "oprtinNm": "대구광역시 동구 지하수 수질검사 결과 데이터 조회",
+      "oprtinDc": "대구광역시 동구 지하수 수질검사 결과 데이터의 주소, 용도, 음용 여부, 검사 항목, 검사 결과 데이터 조회",
+      "gwSvcNm": "getGrndWtrQualityTestResults",
+      "operationId": "getGrndWtrQualityTestResults",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "integer",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "integer",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "PRPOS",
+          "paramtrDc": "지하수 수질검사 결과의 용도",
+          "paramtrBassValue": "공업용",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "DKPS_AT",
+          "paramtrDc": "지하수 수질검사 결과의 음용 여부",
+          "paramtrBassValue": "비음용",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "oprtinNo": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "15099100",
+  "title": "한국수자원공사_공업생활용수 수질 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/waterways/wdr/dailwater/dailwaterlist",
+    "http://apis.data.go.kr/B500001/waterways/wdr/dailindwater/dailindwaterlist",
+    "http://apis.data.go.kr/B500001/waterways/wdr"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "한국수자원공사 광역정수장에서 생산되는 공업용수의 일일 수질정보"
+  ],
+  "attachment_files": []
+}

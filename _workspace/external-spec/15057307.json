@@ -1,0 +1,28 @@
+{
+  "id": "15057307",
+  "title": "경기도_상수도요금 업종별 부과 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057307/openapi.do",
+  "description": "이 데이터는 각 업종별로 상수도 사용에 따른 요금 부과 현황을 집계한 자료로, 산업·상업·가정용 등 다양한 업종을 기준으로 수도요금이 어떻게 부과되는지 상세하게 보여줍니다. 주요 항목으로는 집계년도(SUM_YY), 시군명(SIGUN_NM), 시군코드(SIGUN_CD), 업종구분명(INDUTYPE_DIV_NM), 부과액(LEVY_AMT), 부과량(LEVY_QTY), 평균단가(AVG_UNPC), 최초1㎥요금(FIRST_CM1_CHRG)이 있으며, 이를 통해 업종 간 수도요금 차이를 비교하고 분석할 수 있습니다. 해당 데이터는 요금 정책",
+  "matched_keywords": [
+    "상수도",
+    "수자원"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "공공행정",
+  "view_cnt": 3029,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_상수도요금 업종별 부과 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

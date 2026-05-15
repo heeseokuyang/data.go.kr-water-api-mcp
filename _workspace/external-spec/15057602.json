@@ -1,0 +1,29 @@
+{
+  "id": "15057602",
+  "title": "경기도_수질오염원설치시설(기타) 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057602/openapi.do",
+  "description": "이 데이터는 경기도 내 수질오염물질을 배출하는 기타 시설의 현황을 수록한 자료로, 폐수배출시설, 하수발생시설, 축사 등 점오염원 및 비점오염원으로 분류되지 않는 기타 수질오염원을 대상으로 합니다. 사업장명, 인허가일자 및 취소일자, 영업상태, 업종 및 업태 정보, 소재지 주소(도로명 및 지번), 위경도 좌표(WGS84 기준), 주요 생산품, 배출시설 및 방지시설의 조업 시간과 연간 가동일수 등 다양한 항목으로 구성되어 있습니다. 본 데이터는 수질 환경 관리, 산업오염원 감시, 오염원 지도 작성, 지역 환경정책 수립 등에 활용될 수 ",
+  "matched_keywords": [
+    "폐수",
+    "수질",
+    "비점오염"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2627,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_수질오염원설치시설(기타) 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

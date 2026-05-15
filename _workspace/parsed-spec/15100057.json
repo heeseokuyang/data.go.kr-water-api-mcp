@@ -1,0 +1,782 @@
+{
+  "id": "15100057",
+  "title": "전국지하수표준이용실태정보표준데이터",
+  "org_nm": "공공데이터활용지원센터(STD)",
+  "list_type": "STANDARD",
+  "page_url": "https://www.data.go.kr/data/15100057/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "https://api.data.go.kr/openapi/tn_pubr_public_un_wa_info_api"
+  ],
+  "meta": {},
+  "operations": [
+    {
+      "name": "미리보기",
+      "parameters": [
+        {
+          "ko": "pageNo",
+          "name": "1",
+          "size": null,
+          "required": null,
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "numOfRows",
+          "name": "100",
+          "size": null,
+          "required": null,
+          "sample": "100",
+          "desc": "한 페이지 결과 수 (최대 값 : 1000)"
+        },
+        {
+          "ko": "type",
+          "name": "xml",
+          "size": null,
+          "required": null,
+          "sample": "xml",
+          "desc": "XML/JSON 여부"
+        },
+        {
+          "ko": "facilitySe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시설구분"
+        },
+        {
+          "ko": "permNtNo",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "허가신고번호"
+        },
+        {
+          "ko": "law",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관련법률"
+        },
+        {
+          "ko": "tkcgDeptNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "담당부서명"
+        },
+        {
+          "ko": "ctpvNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시도명"
+        },
+        {
+          "ko": "sggNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시군구명"
+        },
+        {
+          "ko": "lctnLotnoAddr",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "소재지지번주소"
+        },
+        {
+          "ko": "lctnRoadNmAddr",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "소재지도로명주소"
+        },
+        {
+          "ko": "pubPrivSe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "공공/사설구분"
+        },
+        {
+          "ko": "alluvialRockSe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "충적/암반구분"
+        },
+        {
+          "ko": "uwaterSrvCode",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수용도"
+        },
+        {
+          "ko": "uwaterDtlSrvCode",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수세부용도"
+        },
+        {
+          "ko": "uwaterPotaYn",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수음용여부"
+        },
+        {
+          "ko": "digDph",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "굴착심도"
+        },
+        {
+          "ko": "digDiam",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "굴착직경"
+        },
+        {
+          "ko": "pumInsDph",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "펌프설치심도"
+        },
+        {
+          "ko": "frwPlnQua",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "취수계획량"
+        },
+        {
+          "ko": "rwtCap",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "양수능력"
+        },
+        {
+          "ko": "dynEqnHrp",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "동력장치마력"
+        },
+        {
+          "ko": "pipeDiam",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "토출관직경"
+        },
+        {
+          "ko": "annualSupply",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "연사용량"
+        },
+        {
+          "ko": "developmentDate",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "개발일자"
+        },
+        {
+          "ko": "hydrogenIonConcentration",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "pH"
+        },
+        {
+          "ko": "totalColiformGroup",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "총대장균군"
+        },
+        {
+          "ko": "nitrateNitrogen",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "질산성질소"
+        },
+        {
+          "ko": "chlorineIon",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "염소이온"
+        },
+        {
+          "ko": "cadmium",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "카드뮴"
+        },
+        {
+          "ko": "arsenic",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "비소"
+        },
+        {
+          "ko": "cyanogen",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시안"
+        },
+        {
+          "ko": "mercury",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "수은"
+        },
+        {
+          "ko": "diazinon",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "다이아지논"
+        },
+        {
+          "ko": "parathion",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "파라티온"
+        },
+        {
+          "ko": "phenol",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "페놀"
+        },
+        {
+          "ko": "lead",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "납"
+        },
+        {
+          "ko": "chrome",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "크롬"
+        },
+        {
+          "ko": "trichlorethylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "트리클로로에틸렌"
+        },
+        {
+          "ko": "tetrachlorethylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "테트라클로로에틸렌"
+        },
+        {
+          "ko": "trichloroethane",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "1.1.1-트리클로로에탄"
+        },
+        {
+          "ko": "benzene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "벤젠"
+        },
+        {
+          "ko": "toluene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "톨루엔"
+        },
+        {
+          "ko": "ethylbenzene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "에틸벤젠"
+        },
+        {
+          "ko": "xylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "크실렌"
+        },
+        {
+          "ko": "stbltYn",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "적합여부"
+        },
+        {
+          "ko": "collectionYmd",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "채수일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "facilitySe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시설구분"
+        },
+        {
+          "ko": "permNtNo",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "허가신고번호"
+        },
+        {
+          "ko": "law",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관련법률"
+        },
+        {
+          "ko": "tkcgDeptNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "담당부서명"
+        },
+        {
+          "ko": "ctpvNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시도명"
+        },
+        {
+          "ko": "sggNm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시군구명"
+        },
+        {
+          "ko": "lctnLotnoAddr",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "소재지지번주소"
+        },
+        {
+          "ko": "lctnRoadNmAddr",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "소재지도로명주소"
+        },
+        {
+          "ko": "pubPrivSe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "공공/사설구분"
+        },
+        {
+          "ko": "alluvialRockSe",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "충적/암반구분"
+        },
+        {
+          "ko": "uwaterSrvCode",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수용도"
+        },
+        {
+          "ko": "uwaterDtlSrvCode",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수세부용도"
+        },
+        {
+          "ko": "uwaterPotaYn",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "지하수음용여부"
+        },
+        {
+          "ko": "digDph",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "굴착심도"
+        },
+        {
+          "ko": "digDiam",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "굴착직경"
+        },
+        {
+          "ko": "pumInsDph",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "펌프설치심도"
+        },
+        {
+          "ko": "frwPlnQua",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "취수계획량"
+        },
+        {
+          "ko": "rwtCap",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "양수능력"
+        },
+        {
+          "ko": "dynEqnHrp",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "동력장치마력"
+        },
+        {
+          "ko": "pipeDiam",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "토출관직경"
+        },
+        {
+          "ko": "annualSupply",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "연사용량"
+        },
+        {
+          "ko": "developmentDate",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "개발일자"
+        },
+        {
+          "ko": "hydrogenIonConcentration",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "pH"
+        },
+        {
+          "ko": "totalColiformGroup",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "총대장균군"
+        },
+        {
+          "ko": "nitrateNitrogen",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "질산성질소"
+        },
+        {
+          "ko": "chlorineIon",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "염소이온"
+        },
+        {
+          "ko": "cadmium",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "카드뮴"
+        },
+        {
+          "ko": "arsenic",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "비소"
+        },
+        {
+          "ko": "cyanogen",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시안"
+        },
+        {
+          "ko": "mercury",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "수은"
+        },
+        {
+          "ko": "diazinon",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "다이아지논"
+        },
+        {
+          "ko": "parathion",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "파라티온"
+        },
+        {
+          "ko": "phenol",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "페놀"
+        },
+        {
+          "ko": "lead",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "납"
+        },
+        {
+          "ko": "chrome",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "크롬"
+        },
+        {
+          "ko": "trichlorethylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "트리클로로에틸렌"
+        },
+        {
+          "ko": "tetrachlorethylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "테트라클로로에틸렌"
+        },
+        {
+          "ko": "trichloroethane",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "1.1.1-트리클로로에탄"
+        },
+        {
+          "ko": "benzene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "벤젠"
+        },
+        {
+          "ko": "toluene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "톨루엔"
+        },
+        {
+          "ko": "ethylbenzene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "에틸벤젠"
+        },
+        {
+          "ko": "xylene",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "크실렌"
+        },
+        {
+          "ko": "stbltYn",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "적합여부"
+        },
+        {
+          "ko": "collectionYmd",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "채수일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15057371",
+  "title": "한국수자원공사_실시간 수도정보 수위(시간) 조회 서비스(GW)",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/rwis/waterLevel/list",
+    "http://apis.data.go.kr/B500001/rwis/waterLevel"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "1시간 수위정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

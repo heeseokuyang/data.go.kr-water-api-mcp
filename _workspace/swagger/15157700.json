@@ -1,0 +1,200 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "“원자력발전소 실시간 폐수 수질 현황” API는 한국수력원자력㈜이 제공하는 공공데이터 서비스입니다. 이 API는 한국수력원자력에서 운영 중인 원자력발전소(고리원자력본부, 한빛원자력본부, 월성원자력본부, 한울원자력본부)의 실시간 폐수 수질 현황 자료를 XML 형식으로 제공합니다. 각 원자력발전소의 폐수 방류량(㎥/h), pH 등 수질 데이터를 실시간으로 모니터링하여, 환경 규제 준수 여부를 확인할 수 있고 이상 상황 발생 시 신속하게 대응할 수 있습니다. 개발계정 기준으로 10,000회 호출이 가능합니다. 운영계정은 활용 사례 등록을 통해 트래픽 증가가 가능합니다.",
+    "version": "1.0.0",
+    "title": "한국수력원자력(주)_원자력발전소 실시간 폐수 수질현황"
+  },
+  "host": "apis.data.go.kr/B552041/wastewater",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getwastewater": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "expl": {
+                              "type": "string",
+                              "description": "아이템 설명",
+                              "properties": {}
+                            },
+                            "name": {
+                              "type": "string",
+                              "description": "아이템 설명",
+                              "properties": {}
+                            },
+                            "time": {
+                              "type": "string",
+                              "description": "실시간 갱신 시간",
+                              "properties": {}
+                            },
+                            "value": {
+                              "type": "string",
+                              "description": "폐수수질-방류량,폐수수질-PH",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원자력발전소 실시간 폐수 수질 현황 조회",
+        "description": "Nuclear Power Plant",
+        "operationId": "getwastewater",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genName",
+          "description": "발전소 구분 WS : 월성 KR : 고리 YK : 한빛 UJ : 한울",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getwastewater_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "expl": {
+                      "type": "string",
+                      "description": "아이템 설명"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "아이템 설명"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "실시간 갱신 시간"
+                    },
+                    "value": {
+                      "type": "string",
+                      "description": "폐수수질-방류량,폐수수질-PH"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

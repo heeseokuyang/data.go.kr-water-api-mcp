@@ -1,0 +1,210 @@
+{
+  "id": "15057290",
+  "title": "한국수자원공사_실시간 수도정보 수질(시간) 조회 서비스(GW)",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057290/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/rwis/waterQuality/list",
+    "http://apis.data.go.kr/B500001/rwis/waterQuality"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "721",
+    "키워드": "정수장,수돗물,수질,수도정보,생활정수장,공업정수장",
+    "등록일": "2016-01-05",
+    "수정일": "2025-08-22",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "OpenAPI활용가이드_수자원공사_실시간_수도정보_수질(시간)_v1.2.docx"
+  },
+  "operations": [
+    {
+      "name": "1시간 수질정보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "조회시작일자",
+          "name": "stDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2015-11-18",
+          "desc": "조회시작일자"
+        },
+        {
+          "ko": "조회시작시간",
+          "name": "stTm",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "조회시작시간"
+        },
+        {
+          "ko": "조회종료일자",
+          "name": "edDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2015-11-18",
+          "desc": "조회종료일자"
+        },
+        {
+          "ko": "조회종료시간",
+          "name": "edTm",
+          "size": "2",
+          "required": "optional",
+          "sample": "24",
+          "desc": "조회종료시간"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4824012333",
+          "desc": "시설관리번호"
+        },
+        {
+          "ko": "사업장코드",
+          "name": "sujCode",
+          "size": "3",
+          "required": "optional",
+          "sample": "333",
+          "desc": "사업장코드"
+        },
+        {
+          "ko": "생활공업구분",
+          "name": "liIndDiv",
+          "size": "1",
+          "required": "optional",
+          "sample": "1",
+          "desc": "생활:1, 공업:2"
+        },
+        {
+          "ko": "줄수",
+          "name": "numOfRows",
+          "size": "10",
+          "required": "optional",
+          "sample": "10",
+          "desc": "줄수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        }
+      ],
+      "response": [
+        {
+          "ko": "번호",
+          "name": "no",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "데이터 출력 번호"
+        },
+        {
+          "ko": "발생일시",
+          "name": "occrrncDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2015111824",
+          "desc": "수질정보가 측정된 발생일시"
+        },
+        {
+          "ko": "시설관리명",
+          "name": "fcltyMngNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "사천정수장",
+          "desc": "실시간수도정보시스템에서 관리 하는 시설관리명"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4824012333",
+          "desc": "실시간수도정보시스템에서 관리 하는 시설관리번호"
+        },
+        {
+          "ko": "시설주소",
+          "name": "fcltyAddr",
+          "size": "100",
+          "required": "optional",
+          "sample": "경남 사천시 축동면",
+          "desc": "시설주소"
+        },
+        {
+          "ko": "용수구분명",
+          "name": "liIndDivName",
+          "size": "10",
+          "required": "optional",
+          "sample": "생활정수",
+          "desc": "생활,공업 용수 구분명"
+        },
+        {
+          "ko": "잔류염소",
+          "name": "clVal",
+          "size": "16.4",
+          "required": "optional",
+          "sample": ".8116",
+          "desc": "잔류염소"
+        },
+        {
+          "ko": "pH",
+          "name": "phVal",
+          "size": "16.4",
+          "required": "optional",
+          "sample": "6.9795",
+          "desc": "pH"
+        },
+        {
+          "ko": "탁도",
+          "name": "tbVal",
+          "size": "16.4",
+          "required": "optional",
+          "sample": ".0421",
+          "desc": "탁도"
+        },
+        {
+          "ko": "pH단위",
+          "name": "phUnit",
+          "size": "5",
+          "required": "optional",
+          "sample": "PH",
+          "desc": "pH단위"
+        },
+        {
+          "ko": "탁도단위",
+          "name": "tbUnit",
+          "size": "5",
+          "required": "optional",
+          "sample": "NTU",
+          "desc": "탁도단위"
+        },
+        {
+          "ko": "잔류단위",
+          "name": "clUnit",
+          "size": "5",
+          "required": "optional",
+          "sample": "MG/L",
+          "desc": "잔류단위"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

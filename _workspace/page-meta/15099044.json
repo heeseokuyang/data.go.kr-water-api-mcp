@@ -1,0 +1,16 @@
+{
+  "id": "15099044",
+  "title": "한국수자원공사_광역정수장 슬러지 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/waterways/sludge/waterwayssludgelist",
+    "http://apis.data.go.kr/B500001/waterways/sludge"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "월별 광역정수장의 처리 슬러지량, 처리비용, 처리방법을 제공하는 슬러지 처리실적 조회 서비스"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15058316",
+  "title": "기후에너지환경부 국립환경과학원_환경기초시설 정보제공서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/EnvmntBaseFcltyService/getFcltyBassSttusInfo",
+    "http://apis.data.go.kr/1480523/EnvmntBaseFcltyService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "환경기초시설 기본현황 정보를 제공한다."
+  ],
+  "attachment_files": []
+}

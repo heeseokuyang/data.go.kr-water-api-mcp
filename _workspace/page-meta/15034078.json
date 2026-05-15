@@ -1,0 +1,16 @@
+{
+  "id": "15034078",
+  "title": "부산광역시_실시간 낙동강 염분 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanNkdngSltpwInfoService/getNkdngSltpwInfo",
+    "http://apis.data.go.kr/6260000/BusanNkdngSltpwInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "실시간 낙동강염분의 측정소명, 측정시간, 수심, 수온 측정값, 수온 상태값, EC 측정값, EC 상태값, 염분 측정값 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

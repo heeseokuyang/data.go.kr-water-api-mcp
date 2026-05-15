@@ -1,0 +1,27 @@
+{
+  "id": "15101088",
+  "title": "국토교통부_하수종말처리시설",
+  "org_nm": "국토교통부",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(국토공간정보플랫폼(VWORLD)) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.vworld.kr",
+  "external_portal_name": "국토공간정보플랫폼(VWORLD)",
+  "data_go_kr_page": "https://www.data.go.kr/data/15101088/openapi.do",
+  "description": "국립환경과학원에서 제공하는 데이터로 하수를 최종적으로 처리하여 하천과 그 외의 해역에 방류하기 위한 처리시설에 대한 정보",
+  "matched_keywords": [
+    "하천"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4503,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "국토교통부_하수종말처리시설",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

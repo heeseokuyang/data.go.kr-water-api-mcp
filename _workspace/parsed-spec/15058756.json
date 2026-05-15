@@ -1,0 +1,202 @@
+{
+  "id": "15058756",
+  "title": "부산광역시_하수처리시설 일일수질 현황 서비스",
+  "org_nm": "부산광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15058756/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanWtrtrFcltsInfoService/getWtrtrFcltsInfo",
+    "http://apis.data.go.kr/6260000/BusanWtrtrFcltsInfoService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "부산광역시",
+    "관리부서명": "빅데이터과",
+    "관리부서 전화번호": "var telNo = \"0518882361\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "46",
+    "키워드": "오염,수질,하수도,처리,농도",
+    "등록일": "2018-11-23",
+    "수정일": "2025-05-19",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "하수처리시설 일일수질 현황 서비스.docx"
+  },
+  "operations": [
+    {
+      "name": "하수처리시설 일일수질의 사업소명, 하수처리량(㎥/일), BOD, cod, ss 등을 조회하는 기능",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "JSON방식 호출",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "json",
+          "desc": "JSON방식으로 호출 시 파라미터 resultType=json 입력"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "BOD",
+          "name": "oBod",
+          "size": "20",
+          "required": "optional",
+          "sample": "2.9",
+          "desc": "BOD"
+        },
+        {
+          "ko": "월(MM)",
+          "name": "oMonth",
+          "size": "20",
+          "required": "optional",
+          "sample": "11",
+          "desc": "월(MM)"
+        },
+        {
+          "ko": "tn",
+          "name": "oTn",
+          "size": "20",
+          "required": "optional",
+          "sample": "9.599",
+          "desc": "tn"
+        },
+        {
+          "ko": "tp",
+          "name": "oTp",
+          "size": "20",
+          "required": "optional",
+          "sample": "0.983",
+          "desc": "tp"
+        },
+        {
+          "ko": "년(YYYY)",
+          "name": "oYear",
+          "size": "20",
+          "required": "optional",
+          "sample": "2018",
+          "desc": "년(YYYY)"
+        },
+        {
+          "ko": "사업소명",
+          "name": "shop",
+          "size": "100",
+          "required": "optional",
+          "sample": "수영사업소",
+          "desc": "사업소명"
+        },
+        {
+          "ko": "ss",
+          "name": "oSs",
+          "size": "20",
+          "required": "optional",
+          "sample": "3.1",
+          "desc": "ss"
+        },
+        {
+          "ko": "등록일자",
+          "name": "writeDate",
+          "size": "20",
+          "required": "optional",
+          "sample": "20181113173817",
+          "desc": "등록일자"
+        },
+        {
+          "ko": "cod",
+          "name": "oCod",
+          "size": "20",
+          "required": "optional",
+          "sample": "6.7",
+          "desc": "cod"
+        },
+        {
+          "ko": "하수처리량(㎥/일)",
+          "name": "oHasu",
+          "size": "50",
+          "required": "optional",
+          "sample": "378286",
+          "desc": "하수처리량(㎥/일)"
+        },
+        {
+          "ko": "일(DD)",
+          "name": "oDay",
+          "size": "100",
+          "required": "optional",
+          "sample": "11",
+          "desc": "일(DD)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

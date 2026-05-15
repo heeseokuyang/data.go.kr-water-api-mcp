@@ -1,0 +1,755 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "이 데이터는 해양수산부에서 해양수질자동측정망을 통해 실시간으로 측정되는 센서 정보를 제공하기 위해 제작되었습니다.  \n전체 데이터 조회 또는 정점코드, 측정시작/종료일시 등 특정 파라미터 입력을 통해 데이터를 조회할 수 있으며, 본 데이터의 주요 내용은 현장 센서가 실시간으로 측정한 해양 내 화학적 산소요구량(COD), 총질소량(T-N), 총인량(T-P) 등으로 구성되어 있습니다. \n본 데이터는 해양환경 변화 모니터링, 해양 오염 관리정책 지원, 지역별 해양수질 비교분석, 연구 및 교육자료로 활용할 수 있습니다. 산업단지 인근 해역, 주요 어장관리, 해안 도시 계획 등 실시간 해양수질 데이터가 필요한 분야에서 해양 관리 기반 자료로 활용 가능합니다.",
+    "version": "1.0.0",
+    "title": "해양수산부_실시간 해양수질자동측정망 관측정보 센서자료 정보"
+  },
+  "host": "apis.data.go.kr/1192000/OceanWemoSnsrRtmInfoService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/OceanWemoSeaWaterRtmSnsrInfo": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "num": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "ocWqSnsrStaCd": {
+                              "type": "string",
+                              "description": "해양수질센서정점코드",
+                              "properties": {}
+                            },
+                            "rtmOcWtchDtlDt": {
+                              "type": "string",
+                              "description": "실시간해양관측상세일시",
+                              "properties": {}
+                            },
+                            "rtmOcCmclCoxdQy": {
+                              "type": "string",
+                              "description": "실시간해양화학적산소요구량",
+                              "properties": {}
+                            },
+                            "rtmOcTnQy": {
+                              "type": "string",
+                              "description": "실시간해양총질소량",
+                              "properties": {}
+                            },
+                            "rtmOcTpQy": {
+                              "type": "string",
+                              "description": "실시간해양총인량",
+                              "properties": {}
+                            },
+                            "rtmOcAmontrQy": {
+                              "type": "string",
+                              "description": "실시간해양암모니아성질소량",
+                              "properties": {}
+                            },
+                            "ocWqSnsrNo3nQy": {
+                              "type": "string",
+                              "description": "해양수질센서질산성질소량",
+                              "properties": {}
+                            },
+                            "rtmOcPop4Qy": {
+                              "type": "string",
+                              "description": "실시간해양인산성인량",
+                              "properties": {}
+                            },
+                            "rtmOcCndctv": {
+                              "type": "string",
+                              "description": "실시간해양전기전도도",
+                              "properties": {}
+                            },
+                            "ocWqSnsrWtem": {
+                              "type": "string",
+                              "description": "해양수질센서수온",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "string",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "ocWqSnsrDoxn": {
+                              "type": "string",
+                              "description": "해양수질센서용존산소량",
+                              "properties": {}
+                            },
+                            "rtmOcTu": {
+                              "type": "string",
+                              "description": "실시간해양탁도",
+                              "properties": {}
+                            },
+                            "rtmOcSlrqt": {
+                              "type": "string",
+                              "description": "실시간해양일사량",
+                              "properties": {}
+                            },
+                            "rtmOcAtem": {
+                              "type": "string",
+                              "description": "실시간해양기온",
+                              "properties": {}
+                            },
+                            "rtmOcPartnHu": {
+                              "type": "string",
+                              "description": "실시간해양상대습도",
+                              "properties": {}
+                            },
+                            "rtmOcWnspd": {
+                              "type": "string",
+                              "description": "실시간해양풍속",
+                              "properties": {}
+                            },
+                            "ocWqSnsrWndrct": {
+                              "type": "string",
+                              "description": "해양수질센서풍향",
+                              "properties": {}
+                            },
+                            "rtmOcPramt": {
+                              "type": "string",
+                              "description": "실시간해양강수량",
+                              "properties": {}
+                            },
+                            "ocWqSnsrSlnty": {
+                              "type": "string",
+                              "description": "해양수질센서염분",
+                              "properties": {}
+                            },
+                            "rtmOcChplaQy": {
+                              "type": "string",
+                              "description": "실시간해양클로로필A량",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "페이지 크기",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "전체 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "해양수질자동측정망 해수일반항목 실시간 센서 자료 조회",
+        "description": "해양수질자동측정망의 센서가 실시간으로 측정하는 해수일반항목의 자료를 조회한다.",
+        "operationId": "OceanWemoSeaWaterRtmSnsrInfo",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "oc_wq_snsr_sta_cd",
+          "description": "해양수질센서정점코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtch_dt_start",
+          "description": "실시간해양관측상세시작일시",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtch_dt_end",
+          "description": "실시간해양관측상세종료일시",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "페이지 문서 형태",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "페이지 크기",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 발급받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "OceanWemoSeaWaterRtmSnsrInfo_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "num": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "ocWqSnsrStaCd": {
+                      "type": "string",
+                      "description": "해양수질센서정점코드"
+                    },
+                    "rtmOcWtchDtlDt": {
+                      "type": "string",
+                      "description": "실시간해양관측상세일시"
+                    },
+                    "rtmOcCmclCoxdQy": {
+                      "type": "string",
+                      "description": "실시간해양화학적산소요구량"
+                    },
+                    "rtmOcTnQy": {
+                      "type": "string",
+                      "description": "실시간해양총질소량"
+                    },
+                    "rtmOcTpQy": {
+                      "type": "string",
+                      "description": "실시간해양총인량"
+                    },
+                    "rtmOcAmontrQy": {
+                      "type": "string",
+                      "description": "실시간해양암모니아성질소량"
+                    },
+                    "ocWqSnsrNo3nQy": {
+                      "type": "string",
+                      "description": "해양수질센서질산성질소량"
+                    },
+                    "rtmOcPop4Qy": {
+                      "type": "string",
+                      "description": "실시간해양인산성인량"
+                    },
+                    "rtmOcCndctv": {
+                      "type": "string",
+                      "description": "실시간해양전기전도도"
+                    },
+                    "ocWqSnsrWtem": {
+                      "type": "string",
+                      "description": "해양수질센서수온"
+                    },
+                    "ph": {
+                      "type": "string",
+                      "description": "수소이온농도"
+                    },
+                    "ocWqSnsrDoxn": {
+                      "type": "string",
+                      "description": "해양수질센서용존산소량"
+                    },
+                    "rtmOcTu": {
+                      "type": "string",
+                      "description": "실시간해양탁도"
+                    },
+                    "rtmOcSlrqt": {
+                      "type": "string",
+                      "description": "실시간해양일사량"
+                    },
+                    "rtmOcAtem": {
+                      "type": "string",
+                      "description": "실시간해양기온"
+                    },
+                    "rtmOcPartnHu": {
+                      "type": "string",
+                      "description": "실시간해양상대습도"
+                    },
+                    "rtmOcWnspd": {
+                      "type": "string",
+                      "description": "실시간해양풍속"
+                    },
+                    "ocWqSnsrWndrct": {
+                      "type": "string",
+                      "description": "해양수질센서풍향"
+                    },
+                    "rtmOcPramt": {
+                      "type": "string",
+                      "description": "실시간해양강수량"
+                    },
+                    "ocWqSnsrSlnty": {
+                      "type": "string",
+                      "description": "해양수질센서염분"
+                    },
+                    "rtmOcChplaQy": {
+                      "type": "string",
+                      "description": "실시간해양클로로필A량"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "페이지 크기"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "전체 결과수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.meis.go.kr/service/OceanWemoSnsrRtmInfoService/OceanWemoSeaWaterRtmSnsrInfo",
+      "oprtinNm": "해양수질자동측정망 해수일반항목 실시간 센서 자료 조회",
+      "oprtinDc": "해양수질자동측정망의 센서가 실시간으로 측정하는 해수일반항목의 자료를 조회한다.",
+      "gwSvcNm": "OceanWemoSeaWaterRtmSnsrInfo",
+      "operationId": "OceanWemoSeaWaterRtmSnsrInfo",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "oc_wq_snsr_sta_cd",
+          "paramtrDc": "해양수질센서정점코드",
+          "paramtrBassValue": "NEP2002",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtch_dt_start",
+          "paramtrDc": "실시간해양관측상세시작일시",
+          "paramtrBassValue": "1/7/20",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtch_dt_end",
+          "paramtrDc": "실시간해양관측상세종료일시",
+          "paramtrBassValue": "1/9/20",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "페이지 문서 형태",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "페이지 크기",
+          "paramtrBassValue": "10",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지 번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 발급받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "num",
+                      "paramtrDc": "순번",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrStaCd",
+                      "paramtrDc": "해양수질센서정점코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcWtchDtlDt",
+                      "paramtrDc": "실시간해양관측상세일시",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcCmclCoxdQy",
+                      "paramtrDc": "실시간해양화학적산소요구량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcTnQy",
+                      "paramtrDc": "실시간해양총질소량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcTpQy",
+                      "paramtrDc": "실시간해양총인량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcAmontrQy",
+                      "paramtrDc": "실시간해양암모니아성질소량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrNo3nQy",
+                      "paramtrDc": "해양수질센서질산성질소량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcPop4Qy",
+                      "paramtrDc": "실시간해양인산성인량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcCndctv",
+                      "paramtrDc": "실시간해양전기전도도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrWtem",
+                      "paramtrDc": "해양수질센서수온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ph",
+                      "paramtrDc": "수소이온농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrDoxn",
+                      "paramtrDc": "해양수질센서용존산소량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcTu",
+                      "paramtrDc": "실시간해양탁도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcSlrqt",
+                      "paramtrDc": "실시간해양일사량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcAtem",
+                      "paramtrDc": "실시간해양기온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcPartnHu",
+                      "paramtrDc": "실시간해양상대습도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcWnspd",
+                      "paramtrDc": "실시간해양풍속",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrWndrct",
+                      "paramtrDc": "해양수질센서풍향",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcPramt",
+                      "paramtrDc": "실시간해양강수량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ocWqSnsrSlnty",
+                      "paramtrDc": "해양수질센서염분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rtmOcChplaQy",
+                      "paramtrDc": "실시간해양클로로필A량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "페이지 크기",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

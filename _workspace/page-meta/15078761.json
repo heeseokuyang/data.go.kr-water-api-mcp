@@ -1,0 +1,16 @@
+{
+  "id": "15078761",
+  "title": "충청북도_수질측정망 운영결과",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/waterMesOperaService/getWaterMesOpera",
+    "http://apis.data.go.kr/6430000/waterMesOperaService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "충청북도내 하천 수질측정망의 지점 명, 물 온도, 구분, 측정 결과 변수를 구분으로 한 운영결과 데이터 조회"
+  ],
+  "attachment_files": []
+}

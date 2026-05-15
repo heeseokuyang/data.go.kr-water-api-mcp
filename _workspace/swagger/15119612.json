@@ -1,0 +1,629 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "해당 데이터는 한국남동발전이 운영하는 각 발전소에서 배출하는 수질오염물질의 일일 실적 현황을 제공하는 공공 데이터입니다. 발전소의 냉각수나 폐수를 정화 처리한 후 방류하는 과정에서 발생하는 오염물질의 농도를 공개한 자료이며, 기관의 친환경 상태를 보여주는 중요한 지표입니다. 사업소별, 오염물질 항목 코드별로 배출 실적을 제공하여 환경 단체나 연구 기관에서는 이 데이터를 활용하여 발전소가 주변 수생태계에 미치는 영향을 모니터링하고, 정부의 환경 규제 준수 여부를 감독하는 데 활용될 수 있습니다.",
+    "version": "1.0.0",
+    "title": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황"
+  },
+  "host": "apis.data.go.kr/B551893/ndod-water-quality",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/list": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "first": {
+                      "type": "boolean",
+                      "description": "첫 페이지 여부",
+                      "properties": {}
+                    },
+                    "last": {
+                      "type": "boolean",
+                      "description": "마지막 페이지 여부",
+                      "properties": {}
+                    },
+                    "sort": {
+                      "type": "array",
+                      "description": "분류기준(사용안함)",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "direction": {
+                            "type": "string",
+                            "description": "내림차순 DESC 오름차순 ASC",
+                            "properties": {}
+                          },
+                          "property": {
+                            "type": "string",
+                            "description": "대상컬럼",
+                            "properties": {}
+                          },
+                          "ignoreCase": {
+                            "type": "boolean",
+                            "description": "해당 정렬에 대해 대소문자를 무시여부",
+                            "properties": {}
+                          },
+                          "nullHandling": {
+                            "type": "string",
+                            "description": "null 값의 정렬여부. 기본 ",
+                            "properties": {}
+                          },
+                          "ascending": {
+                            "type": "boolean",
+                            "description": "오름차순 여부",
+                            "properties": {}
+                          },
+                          "descending": {
+                            "type": "boolean",
+                            "description": "내림차순 여부",
+                            "properties": {}
+                          }
+                        }
+                      }
+                    },
+                    "totalElements": {
+                      "type": "number",
+                      "description": "전체 데이터 개수",
+                      "properties": {}
+                    },
+                    "size": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "numberOfElements": {
+                      "type": "number",
+                      "description": "가져온 결과 개수",
+                      "properties": {}
+                    },
+                    "number": {
+                      "type": "number",
+                      "description": "현재페이지+1",
+                      "properties": {}
+                    },
+                    "content": {
+                      "type": "array",
+                      "description": "컨텐트",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "ym": {
+                            "type": "string",
+                            "description": "년월",
+                            "properties": {}
+                          },
+                          "hoki": {
+                            "type": "string",
+                            "description": "호기",
+                            "properties": {}
+                          },
+                          "itemCode": {
+                            "type": "string",
+                            "description": "항목코드",
+                            "properties": {}
+                          },
+                          "avgVal": {
+                            "type": "number",
+                            "description": "평균값",
+                            "properties": {}
+                          },
+                          "enterDate": {
+                            "type": "string",
+                            "description": "입력일",
+                            "properties": {}
+                          },
+                          "orgNo": {
+                            "type": "string",
+                            "description": "사업소코드",
+                            "properties": {}
+                          }
+                        }
+                      }
+                    },
+                    "totalPages": {
+                      "type": "number",
+                      "description": "전체 페이지수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황",
+        "description": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황",
+        "operationId": "list",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "page",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "size",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "startD",
+          "description": "조회시작일",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "endD",
+          "description": "조회종료일",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "list_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "first": {
+              "type": "boolean",
+              "description": "첫 페이지 여부"
+            },
+            "last": {
+              "type": "boolean",
+              "description": "마지막 페이지 여부"
+            },
+            "sort": {
+              "type": "array",
+              "description": "분류기준(사용안함)",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "type": "string",
+                    "description": "내림차순 DESC 오름차순 ASC"
+                  },
+                  "property": {
+                    "type": "string",
+                    "description": "대상컬럼"
+                  },
+                  "ignoreCase": {
+                    "type": "boolean",
+                    "description": "해당 정렬에 대해 대소문자를 무시여부"
+                  },
+                  "nullHandling": {
+                    "type": "string",
+                    "description": "null 값의 정렬여부. 기본 "
+                  },
+                  "ascending": {
+                    "type": "boolean",
+                    "description": "오름차순 여부"
+                  },
+                  "descending": {
+                    "type": "boolean",
+                    "description": "내림차순 여부"
+                  }
+                }
+              }
+            },
+            "totalElements": {
+              "type": "number",
+              "description": "전체 데이터 개수"
+            },
+            "size": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "numberOfElements": {
+              "type": "number",
+              "description": "가져온 결과 개수"
+            },
+            "number": {
+              "type": "number",
+              "description": "현재페이지+1"
+            },
+            "content": {
+              "type": "array",
+              "description": "컨텐트",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ym": {
+                    "type": "string",
+                    "description": "년월"
+                  },
+                  "hoki": {
+                    "type": "string",
+                    "description": "호기"
+                  },
+                  "itemCode": {
+                    "type": "string",
+                    "description": "항목코드"
+                  },
+                  "avgVal": {
+                    "type": "number",
+                    "description": "평균값"
+                  },
+                  "enterDate": {
+                    "type": "string",
+                    "description": "입력일"
+                  },
+                  "orgNo": {
+                    "type": "string",
+                    "description": "사업소코드"
+                  }
+                }
+              }
+            },
+            "totalPages": {
+              "type": "number",
+              "description": "전체 페이지수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://openapi.koenergy.kr:8080/openapi/ndod-water-quality/list",
+      "oprtinNm": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황",
+      "oprtinDc": "한국남동발전㈜_일자별 수질오염물질 배출 실적 현황",
+      "gwSvcNm": "list",
+      "operationId": "list",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrBassValue": "-",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "page",
+          "paramtrBassValue": "1",
+          "paramtrDc": "페이지번호",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "size",
+          "paramtrBassValue": "10",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "startD",
+          "paramtrBassValue": "20220101",
+          "paramtrDc": "조회시작일",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "endD",
+          "paramtrBassValue": "20230101",
+          "paramtrDc": "조회종료일",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "first",
+              "paramtrDc": "첫 페이지 여부",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "boolean",
+              "paramtrDivision": "옵션",
+              "ck": true
+            },
+            {
+              "paramtrNm": "last",
+              "paramtrDc": "마지막 페이지 여부",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "boolean",
+              "paramtrDivision": "옵션",
+              "ck": true
+            },
+            {
+              "paramtrNm": "sort",
+              "paramtrDc": "분류기준(사용안함)",
+              "arrayYn": "Y",
+              "paramtrDefNm": "#/definitions/oper-2-items",
+              "subDefNm": "oper-2-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "옵션",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "direction",
+                  "paramtrDc": "내림차순 DESC 오름차순 ASC",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "property",
+                  "paramtrDc": "대상컬럼",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "ignoreCase",
+                  "paramtrDc": "해당 정렬에 대해 대소문자를 무시여부",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "boolean",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "nullHandling",
+                  "paramtrDc": "null 값의 정렬여부. 기본 ",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "ascending",
+                  "paramtrDc": "오름차순 여부",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "boolean",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "descending",
+                  "paramtrDc": "내림차순 여부",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "boolean",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                }
+              ]
+            },
+            {
+              "paramtrNm": "totalElements",
+              "paramtrDc": "전체 데이터 개수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "size",
+              "paramtrDc": "한 페이지 결과수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numberOfElements",
+              "paramtrDc": "가져온 결과 개수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "number",
+              "paramtrDc": "현재페이지+1",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "content",
+              "paramtrDc": "컨텐트",
+              "arrayYn": "Y",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "ym",
+                  "paramtrDc": "년월",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "hoki",
+                  "paramtrDc": "호기",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "itemCode",
+                  "paramtrDc": "항목코드",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "avgVal",
+                  "paramtrDc": "평균값",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "number",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "enterDate",
+                  "paramtrDc": "입력일",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "orgNo",
+                  "paramtrDc": "사업소코드",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                }
+              ]
+            },
+            {
+              "paramtrNm": "totalPages",
+              "paramtrDc": "전체 페이지수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

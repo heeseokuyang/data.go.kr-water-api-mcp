@@ -1,0 +1,109 @@
+{
+  "id": "15139740",
+  "title": "행정안전부_공유플랫폼_취정수장",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "1214",
+  "dataset_name": "취정수장",
+  "interface_id": "DSSP-IF-10569",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "department": "재난정보통신과",
+  "telephone": "044-205-8461",
+  "update_interval": "월1회",
+  "domain_tags": "가뭄,조류대발생(녹조),지진,풍수해(태풍,호우,대설),한파,댐사고,산불",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139740/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=1214",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10569",
+  "operations": [
+    {
+      "name": "취정수장",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "GIS관리번호",
+          "name": "GIS_MNG_NO",
+          "type": "",
+          "size": "13",
+          "required": "required",
+          "desc": "GIS관리번호"
+        },
+        {
+          "ko": "GIS일련번호",
+          "name": "GIS_SN",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "GIS일련번호"
+        },
+        {
+          "ko": "주소",
+          "name": "ADDR",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "주소"
+        },
+        {
+          "ko": "전화번호",
+          "name": "TELNO",
+          "type": "",
+          "size": "30",
+          "required": "required",
+          "desc": "전화번호"
+        },
+        {
+          "ko": "취득일자",
+          "name": "ACQS_YMD",
+          "type": "",
+          "size": "4000",
+          "required": "required",
+          "desc": "취득일자"
+        },
+        {
+          "ko": "GID",
+          "name": "GID",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "GID"
+        }
+      ]
+    }
+  ]
+}

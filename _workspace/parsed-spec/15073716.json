@@ -1,0 +1,226 @@
+{
+  "id": "15073716",
+  "title": "한국수자원공사_가뭄대응정보_지하수 시설 제원정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15073716/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtUgrwtrBase/ugrwtrBaseList",
+    "http://apis.data.go.kr/B500001/drghtUgrwtrBase"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "58",
+    "키워드": "가뭄,가뭄대응,지하수,시설,제원정보",
+    "등록일": "2020-11-23",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "KW-DR-BS-05_기술문서_한국수자원공사_지하수시설제원정보.zip"
+  },
+  "operations": [
+    {
+      "name": "지하수시설 제원 정보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "4",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "시군코드",
+          "name": "sigunCd",
+          "size": "5",
+          "required": "required",
+          "sample": "11",
+          "desc": "시군코드"
+        },
+        {
+          "ko": "응답 결과 형태",
+          "name": "_type",
+          "size": "5",
+          "required": "required",
+          "sample": "json",
+          "desc": "응답 결과 형태 : json, xml"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "402",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "주소",
+          "name": "baseAddr",
+          "size": "200",
+          "required": "required",
+          "sample": "서울특별시 강남구 개포동 12번지 10호",
+          "desc": "시설주소"
+        },
+        {
+          "ko": "시설구분명",
+          "name": "ugrwtrDivNm",
+          "size": "10",
+          "required": "required",
+          "sample": "공공관정",
+          "desc": "시설구분명"
+        },
+        {
+          "ko": "시설명",
+          "name": "ugrwtrNm",
+          "size": "100",
+          "required": "required",
+          "sample": "1200800010",
+          "desc": "시설명"
+        },
+        {
+          "ko": "위도",
+          "name": "la",
+          "size": "10",
+          "required": "required",
+          "sample": "37 29 20.72",
+          "desc": "위도"
+        },
+        {
+          "ko": "경도",
+          "name": "lngt",
+          "size": "10",
+          "required": "required",
+          "sample": "127 4 32.51",
+          "desc": "경도"
+        },
+        {
+          "ko": "TM X좌표",
+          "name": "xcrd",
+          "size": "10",
+          "required": "required",
+          "sample": "206496.677373",
+          "desc": "TM X좌표"
+        },
+        {
+          "ko": "TM Y좌표",
+          "name": "ycrd",
+          "size": "10",
+          "required": "required",
+          "sample": "443618.183724",
+          "desc": "TM Y좌표"
+        },
+        {
+          "ko": "굴착구경",
+          "name": "wellCalbr",
+          "size": "10",
+          "required": "required",
+          "sample": "200",
+          "desc": "굴착구경(mm)"
+        },
+        {
+          "ko": "심도",
+          "name": "wellDph",
+          "size": "10",
+          "required": "required",
+          "sample": "375",
+          "desc": "심도(m)"
+        },
+        {
+          "ko": "취수가능량",
+          "name": "wpQy",
+          "size": "10",
+          "required": "required",
+          "sample": "114",
+          "desc": "취수가능량(m3/일)"
+        },
+        {
+          "ko": "수질검사일자",
+          "name": "wqcDe",
+          "size": "8",
+          "required": "required",
+          "sample": "20160812",
+          "desc": "수질검사일자"
+        },
+        {
+          "ko": "수질검사결과",
+          "name": "wqcRstNm",
+          "size": "10",
+          "required": "required",
+          "sample": "적합",
+          "desc": "수질검사결과"
+        },
+        {
+          "ko": "담당자연락처",
+          "name": "chargerCttpc",
+          "size": "200",
+          "required": "required",
+          "sample": "02-3423-6626",
+          "desc": "담당자연락처"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

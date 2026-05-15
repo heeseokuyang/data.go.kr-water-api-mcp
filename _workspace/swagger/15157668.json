@@ -1,0 +1,1385 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "본 데이터는 갑문 수위 측정값, 점검일시, 내수수위, 외수수위, 최초 등록 시점, 최종 수정 시점 등 수위 측정과 관련된 항목들을 포함합니다, 본 API는 KLSI타입의 REST API이며, XML 포맷으로 데이터를 제공하며 연간 호출량 제한은 10,000건입니다. 검색 조건으로는 조회 연도, 시작일자, 조회코드 등이 있으며, 수위 변화 추적, 갑문 운영 상황 진단, 항만 안전관리 체계 수립 등 해양 인프라 안정성 확보와 관련된 다양한 활용 가능성이 있습니다. 또한 스마트 항만 운영이나 실시간 수문 제어 시스템 등과의 연계도 기대할 수 있습니다.",
+    "version": "1.0.0",
+    "title": "인천항만공사_갑문 수위관련 정보 조회 서비스"
+  },
+  "host": "apis.data.go.kr/B551504/ipaLmWaterInfo",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getLmLgTideGraph": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "ftideWtrLvlAm": {
+                              "type": "string",
+                              "description": "만조수위_오전",
+                              "properties": {}
+                            },
+                            "ftideWtrLvlAmTm": {
+                              "type": "string",
+                              "description": "만조수위_오전_시간",
+                              "properties": {}
+                            },
+                            "ftideWtrLvlPm": {
+                              "type": "string",
+                              "description": "만조수위_오후",
+                              "properties": {}
+                            },
+                            "ftideWtrLvlPmTm": {
+                              "type": "string",
+                              "description": "만조수위_오후_시간",
+                              "properties": {}
+                            },
+                            "inspDt": {
+                              "type": "string",
+                              "description": "점검일자",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조석표 정보",
+        "description": "갑문운영 조석표 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmLgTideGraph",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtFrom",
+          "description": "조회 시작일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtTo",
+          "description": "조회 종료일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmLgShipIoport": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "wtrLvlOthb": {
+                              "type": "string",
+                              "description": "수위_외항",
+                              "properties": {}
+                            },
+                            "agent": {
+                              "type": "string",
+                              "description": "대리점",
+                              "properties": {}
+                            },
+                            "berthNo": {
+                              "type": "string",
+                              "description": "선석번호",
+                              "properties": {}
+                            },
+                            "callLetter": {
+                              "type": "string",
+                              "description": "호출부호",
+                              "properties": {}
+                            },
+                            "cargoNm": {
+                              "type": "string",
+                              "description": "화물명",
+                              "properties": {}
+                            },
+                            "factorGT": {
+                              "type": "string",
+                              "description": "제원_G/T",
+                              "properties": {}
+                            },
+                            "factorLen": {
+                              "type": "string",
+                              "description": "제원_길이",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inspDt": {
+                              "type": "string",
+                              "description": "점검일자",
+                              "properties": {}
+                            },
+                            "ioCd": {
+                              "type": "string",
+                              "description": "입출코드",
+                              "properties": {}
+                            },
+                            "ioTm": {
+                              "type": "string",
+                              "description": "입출시간",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "lgClose": {
+                              "type": "string",
+                              "description": "갑문_CLOSE",
+                              "properties": {}
+                            },
+                            "lgCloseDttm": {
+                              "type": "string",
+                              "description": "갑문_CLOSE일시",
+                              "properties": {}
+                            },
+                            "lgOpen": {
+                              "type": "string",
+                              "description": "갑문_OPEN",
+                              "properties": {}
+                            },
+                            "lgOpenDttm": {
+                              "type": "string",
+                              "description": "갑문_OPEN일시",
+                              "properties": {}
+                            },
+                            "naty": {
+                              "type": "string",
+                              "description": "국적",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "seq": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "shipDvsnCd": {
+                              "type": "string",
+                              "description": "선박분류",
+                              "properties": {}
+                            },
+                            "shipNm": {
+                              "type": "string",
+                              "description": "선명",
+                              "properties": {}
+                            },
+                            "shipStatus": {
+                              "type": "string",
+                              "description": "선박의 갑문입출거상태",
+                              "properties": {}
+                            },
+                            "wtrLvlInhb": {
+                              "type": "string",
+                              "description": "수위_내항",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "선박입출항 정보",
+        "description": "선박입출항 정보를 조회하는 서비스를 제공한다.",
+        "operationId": "getLmLgShipIoport",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtFrom",
+          "description": "조회 시작일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtTo",
+          "description": "조회 종료일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmLgOprtDiary": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "apprStatus": {
+                              "type": "string",
+                              "description": "결재상태",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inspDt": {
+                              "type": "string",
+                              "description": "점검일자",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "spcCont": {
+                              "type": "string",
+                              "description": "특이사항",
+                              "properties": {}
+                            },
+                            "apprReqNo": {
+                              "type": "string",
+                              "description": "결재번호",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영일지 정보",
+        "description": "갑문운영일지 정보를 조회하는 서비스를 제공한다.",
+        "operationId": "getLmLgOprtDiary",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtFrom",
+          "description": "조회 시작일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchInspDtTo",
+          "description": "조회 종료일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmLgNaturalFswt": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "seq": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "artificialFswtChgWtrLvl": {
+                              "type": "string",
+                              "description": "수동입력담수변경수위",
+                              "properties": {}
+                            },
+                            "artificialFswtMaxWtrLvl": {
+                              "type": "string",
+                              "description": "수동담수최고수위",
+                              "properties": {}
+                            },
+                            "artificialFswtOrgWtrLvl": {
+                              "type": "string",
+                              "description": "수동입력담수당초수위",
+                              "properties": {}
+                            },
+                            "artificialFswtQty": {
+                              "type": "string",
+                              "description": "수동입력담수량",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "fswtChgWtrLvl": {
+                              "type": "string",
+                              "description": "담수변경수위",
+                              "properties": {}
+                            },
+                            "fswtEndTm": {
+                              "type": "string",
+                              "description": "담수종료시간",
+                              "properties": {}
+                            },
+                            "fswtMaxWtrLvl": {
+                              "type": "string",
+                              "description": "담수최고수위",
+                              "properties": {}
+                            },
+                            "fswtOrgWtrLvl": {
+                              "type": "string",
+                              "description": "담수당초수위",
+                              "properties": {}
+                            },
+                            "fswtQty": {
+                              "type": "string",
+                              "description": "담수량",
+                              "properties": {}
+                            },
+                            "fswtStTm": {
+                              "type": "string",
+                              "description": "담수시작시간",
+                              "properties": {}
+                            },
+                            "fswtUnitQty": {
+                              "type": "string",
+                              "description": "담수단위량",
+                              "properties": {}
+                            },
+                            "inspDt": {
+                              "type": "string",
+                              "description": "점검일자",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "자연담수 정보",
+        "description": "자연담수 정보를 조회하는 서비스를 제공한다.",
+        "operationId": "getLmLgNaturalFswt",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStDt",
+          "description": "조회 시작일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEdDt",
+          "description": "조회 종료일자",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmLgWtrLvl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "othbWtrLvl": {
+                              "type": "string",
+                              "description": "외항수위",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inhbWtrLvl": {
+                              "type": "string",
+                              "description": "내항수위",
+                              "properties": {}
+                            },
+                            "inspDttm": {
+                              "type": "string",
+                              "description": "점검일시",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문수위정보",
+        "description": "갑문수위정보를 조회하는 정보를 제공한다.",
+        "operationId": "getLmLgWtrLvl",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStDt",
+          "description": "조회 시작일",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEdDt",
+          "description": "조회 종료일",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getLmLgTideGraph_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "ftideWtrLvlAm": {
+                      "type": "string",
+                      "description": "만조수위_오전"
+                    },
+                    "ftideWtrLvlAmTm": {
+                      "type": "string",
+                      "description": "만조수위_오전_시간"
+                    },
+                    "ftideWtrLvlPm": {
+                      "type": "string",
+                      "description": "만조수위_오후"
+                    },
+                    "ftideWtrLvlPmTm": {
+                      "type": "string",
+                      "description": "만조수위_오후_시간"
+                    },
+                    "inspDt": {
+                      "type": "string",
+                      "description": "점검일자"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmLgShipIoport_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "wtrLvlOthb": {
+                      "type": "string",
+                      "description": "수위_외항"
+                    },
+                    "agent": {
+                      "type": "string",
+                      "description": "대리점"
+                    },
+                    "berthNo": {
+                      "type": "string",
+                      "description": "선석번호"
+                    },
+                    "callLetter": {
+                      "type": "string",
+                      "description": "호출부호"
+                    },
+                    "cargoNm": {
+                      "type": "string",
+                      "description": "화물명"
+                    },
+                    "factorGT": {
+                      "type": "string",
+                      "description": "제원_G/T"
+                    },
+                    "factorLen": {
+                      "type": "string",
+                      "description": "제원_길이"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inspDt": {
+                      "type": "string",
+                      "description": "점검일자"
+                    },
+                    "ioCd": {
+                      "type": "string",
+                      "description": "입출코드"
+                    },
+                    "ioTm": {
+                      "type": "string",
+                      "description": "입출시간"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "lgClose": {
+                      "type": "string",
+                      "description": "갑문_CLOSE"
+                    },
+                    "lgCloseDttm": {
+                      "type": "string",
+                      "description": "갑문_CLOSE일시"
+                    },
+                    "lgOpen": {
+                      "type": "string",
+                      "description": "갑문_OPEN"
+                    },
+                    "lgOpenDttm": {
+                      "type": "string",
+                      "description": "갑문_OPEN일시"
+                    },
+                    "naty": {
+                      "type": "string",
+                      "description": "국적"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "seq": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "shipDvsnCd": {
+                      "type": "string",
+                      "description": "선박분류"
+                    },
+                    "shipNm": {
+                      "type": "string",
+                      "description": "선명"
+                    },
+                    "shipStatus": {
+                      "type": "string",
+                      "description": "선박의 갑문입출거상태"
+                    },
+                    "wtrLvlInhb": {
+                      "type": "string",
+                      "description": "수위_내항"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmLgOprtDiary_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "apprStatus": {
+                      "type": "string",
+                      "description": "결재상태"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inspDt": {
+                      "type": "string",
+                      "description": "점검일자"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "spcCont": {
+                      "type": "string",
+                      "description": "특이사항"
+                    },
+                    "apprReqNo": {
+                      "type": "string",
+                      "description": "결재번호"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmLgNaturalFswt_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "seq": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "artificialFswtChgWtrLvl": {
+                      "type": "string",
+                      "description": "수동입력담수변경수위"
+                    },
+                    "artificialFswtMaxWtrLvl": {
+                      "type": "string",
+                      "description": "수동담수최고수위"
+                    },
+                    "artificialFswtOrgWtrLvl": {
+                      "type": "string",
+                      "description": "수동입력담수당초수위"
+                    },
+                    "artificialFswtQty": {
+                      "type": "string",
+                      "description": "수동입력담수량"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "fswtChgWtrLvl": {
+                      "type": "string",
+                      "description": "담수변경수위"
+                    },
+                    "fswtEndTm": {
+                      "type": "string",
+                      "description": "담수종료시간"
+                    },
+                    "fswtMaxWtrLvl": {
+                      "type": "string",
+                      "description": "담수최고수위"
+                    },
+                    "fswtOrgWtrLvl": {
+                      "type": "string",
+                      "description": "담수당초수위"
+                    },
+                    "fswtQty": {
+                      "type": "string",
+                      "description": "담수량"
+                    },
+                    "fswtStTm": {
+                      "type": "string",
+                      "description": "담수시작시간"
+                    },
+                    "fswtUnitQty": {
+                      "type": "string",
+                      "description": "담수단위량"
+                    },
+                    "inspDt": {
+                      "type": "string",
+                      "description": "점검일자"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmLgWtrLvl_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "othbWtrLvl": {
+                      "type": "string",
+                      "description": "외항수위"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inhbWtrLvl": {
+                      "type": "string",
+                      "description": "내항수위"
+                    },
+                    "inspDttm": {
+                      "type": "string",
+                      "description": "점검일시"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

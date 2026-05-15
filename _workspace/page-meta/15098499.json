@@ -1,0 +1,16 @@
+{
+  "id": "15098499",
+  "title": "세종특별자치시_세종특별자치시 지방하천 현황",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjLocalRiver/sj_00001020",
+    "http://apis.data.go.kr/5690000/sjLocalRiver"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "세종특별자치시 하천명, 하천 시점·종점 위치, 연장 정보를 제공합니다."
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,266 @@
+{
+  "id": "15034081",
+  "title": "부산광역시_해양환경 측정(망) 정보",
+  "org_nm": "부산광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15034081/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanMrnEnvrnInfoService/getMrnEnvrnInfo",
+    "http://apis.data.go.kr/6260000/BusanMrnEnvrnInfoService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 해양환경",
+    "제공기관": "부산광역시",
+    "관리부서명": "빅데이터과",
+    "관리부서 전화번호": "var telNo = \"0518882361\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "68",
+    "키워드": "해양,오염,수질,대장균,등급",
+    "등록일": "2018-11-23",
+    "수정일": "2025-05-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "해양환경측정망 정보 서비스.docx"
+  },
+  "operations": [
+    {
+      "name": "해양환경측정망의 측정년, 측정분기, 측정지점, WQI, 등급, DIN, DIP, Chl-a, 저층산소포화도, 투명도, pH 등을 조회하는 기능",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "JSON방식 호출",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "json",
+          "desc": "JSON방식으로 호출 시 파라미터 resultType=json 입력"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "측정년",
+          "name": "inspecYy",
+          "size": "6",
+          "required": "optional",
+          "sample": "2018",
+          "desc": "측정년"
+        },
+        {
+          "ko": "측정분기",
+          "name": "inspecQt",
+          "size": "1",
+          "required": "optional",
+          "sample": "2",
+          "desc": "측정분기"
+        },
+        {
+          "ko": "측정지점",
+          "name": "site",
+          "size": "30",
+          "required": "optional",
+          "sample": "해운대해수욕장",
+          "desc": "측정지점"
+        },
+        {
+          "ko": "WQI",
+          "name": "water01",
+          "size": "30",
+          "required": "optional",
+          "sample": "30",
+          "desc": "WQI"
+        },
+        {
+          "ko": "등급",
+          "name": "water02",
+          "size": "30",
+          "required": "optional",
+          "sample": "II",
+          "desc": "등급"
+        },
+        {
+          "ko": "DIN",
+          "name": "water03",
+          "size": "30",
+          "required": "optional",
+          "sample": "113.7",
+          "desc": "DIN"
+        },
+        {
+          "ko": "DIP",
+          "name": "water04",
+          "size": "30",
+          "required": "optional",
+          "sample": "28.1",
+          "desc": "DIP"
+        },
+        {
+          "ko": "Chl-a",
+          "name": "water05",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.82",
+          "desc": "Chl-a"
+        },
+        {
+          "ko": "저층산소포화도",
+          "name": "water06",
+          "size": "30",
+          "required": "optional",
+          "sample": "90",
+          "desc": "저층산소포화도"
+        },
+        {
+          "ko": "투명도",
+          "name": "water07",
+          "size": "30",
+          "required": "optional",
+          "sample": "3.5",
+          "desc": "투명도"
+        },
+        {
+          "ko": "pH",
+          "name": "water08",
+          "size": "30",
+          "required": "optional",
+          "sample": "8.3",
+          "desc": "pH"
+        },
+        {
+          "ko": "총대장균군",
+          "name": "water09",
+          "size": "30",
+          "required": "optional",
+          "sample": "490",
+          "desc": "총대장균군"
+        },
+        {
+          "ko": "Cd",
+          "name": "water10",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "Cd"
+        },
+        {
+          "ko": "Pb",
+          "name": "water11",
+          "size": "30",
+          "required": "optional",
+          "sample": "0",
+          "desc": "Pb"
+        },
+        {
+          "ko": "COD",
+          "name": "water12",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.2",
+          "desc": "COD"
+        },
+        {
+          "ko": "DO",
+          "name": "water13",
+          "size": "30",
+          "required": "optional",
+          "sample": "9.2",
+          "desc": "DO"
+        },
+        {
+          "ko": "수온",
+          "name": "water14",
+          "size": "30",
+          "required": "optional",
+          "sample": "15.5",
+          "desc": "수온"
+        },
+        {
+          "ko": "전기전도도",
+          "name": "water15",
+          "size": "30",
+          "required": "optional",
+          "sample": "51",
+          "desc": "전기전도도"
+        },
+        {
+          "ko": "염분",
+          "name": "water16",
+          "size": "30",
+          "required": "optional",
+          "sample": "33.5",
+          "desc": "염분"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "15021450",
+  "title": "기후에너지환경부 한강홍수통제소_수도시설 관련정보",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "국가수자원관리시스템(WAMIS)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

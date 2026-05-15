@@ -1,0 +1,1572 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국수자원공사의 지하수 세부용도별 이용 현황으로  지하수 조사연보 통계작성을 통해 생산된 정보입니다. 시도, 시군구, 구분, 총계, 개소수(개소), 이용량(㎥/년) 등 의 정보 데이터 항목을 제공합니다. 해당 자료는 다양한 기관의 연구와 정책 수립, 산업 발전, 시민 생활 개선 등 여러 분야에서 활용되어, 이용자의 편익 증진과 신산업 창출에 기여합니다.\n\n제공되는 지하수 정보는 지역 간 지하수 현황 비교, 지질 및 환경 여건 파악, 지하수 개발이용을 위한 참고자료로의 활용 등 다양한 분야에서 사용될 수 있습니다. 기타 관련된 지하수 정보는 국가지하수정보센터 홈페이지(https://www.gims.go.kr)에서 확인하실 수 있습니다.",
+    "version": "1.0.0",
+    "title": "한국수자원공사_지하수 세부용도별 이용 현황"
+  },
+  "host": "apis.data.go.kr/B500001/ngw/ugrwtrUtztnDtlPrp",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/lifList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "ctpv": {
+                              "type": "string",
+                              "description": "시도",
+                              "properties": {}
+                            },
+                            "sgg": {
+                              "type": "string",
+                              "description": "시군구",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "totalPlcCo": {
+                              "type": "number",
+                              "description": "총계(개소수)",
+                              "properties": {}
+                            },
+                            "totalUtztnQy": {
+                              "type": "number",
+                              "description": "총계(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo1": {
+                              "type": "number",
+                              "description": "가정용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy1": {
+                              "type": "number",
+                              "description": "가정용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo2": {
+                              "type": "number",
+                              "description": "일반용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy2": {
+                              "type": "number",
+                              "description": "일반용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo3": {
+                              "type": "number",
+                              "description": "학교용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy3": {
+                              "type": "number",
+                              "description": "학교용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo4": {
+                              "type": "number",
+                              "description": "민방위용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy4": {
+                              "type": "number",
+                              "description": "민방위용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo5": {
+                              "type": "number",
+                              "description": "공동주택용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy5": {
+                              "type": "number",
+                              "description": "공동주택용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo6": {
+                              "type": "number",
+                              "description": "간이상수도용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy6": {
+                              "type": "number",
+                              "description": "간이상수도용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo7": {
+                              "type": "number",
+                              "description": "상수도용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy7": {
+                              "type": "number",
+                              "description": "상수도용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo8": {
+                              "type": "number",
+                              "description": "농생활겸용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy8": {
+                              "type": "number",
+                              "description": "농생활겸용(이용량)",
+                              "properties": {}
+                            },
+                            "etcPlcCo": {
+                              "type": "number",
+                              "description": "기타(개소수)",
+                              "properties": {}
+                            },
+                            "etcUtztnQy": {
+                              "type": "number",
+                              "description": "기타(이용량)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "생활용 지하수 조회서비스",
+        "description": "생활용 지하수 조회서비스",
+        "operationId": "lifList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ctpv",
+          "description": "시도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sgg",
+          "description": "시군구",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/indstryList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "ctpv": {
+                              "type": "string",
+                              "description": "시도",
+                              "properties": {}
+                            },
+                            "sgg": {
+                              "type": "string",
+                              "description": "시군구",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "totalPlcCo": {
+                              "type": "string",
+                              "description": "총계(개소수)",
+                              "properties": {}
+                            },
+                            "totalUtztnQy": {
+                              "type": "string",
+                              "description": "총계(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo1": {
+                              "type": "string",
+                              "description": "국가공단(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy1": {
+                              "type": "string",
+                              "description": "국가공단(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo2": {
+                              "type": "string",
+                              "description": "지방공단(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy2": {
+                              "type": "string",
+                              "description": "지방공단(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo3": {
+                              "type": "string",
+                              "description": "농공단지(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy3": {
+                              "type": "string",
+                              "description": "농공단지(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo4": {
+                              "type": "string",
+                              "description": "자유입지업체(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy4": {
+                              "type": "string",
+                              "description": "자유입지업체(이용량)",
+                              "properties": {}
+                            },
+                            "etcPlcCo": {
+                              "type": "string",
+                              "description": "기타(개소수)",
+                              "properties": {}
+                            },
+                            "etcUtztnQy": {
+                              "type": "string",
+                              "description": "기타(이용량)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "공업용 지하수 조회서비스",
+        "description": "공업용 지하수 조회서비스",
+        "operationId": "indstryList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ctpv",
+          "description": "시도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sgg",
+          "description": "시군구",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/agrtList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "ctpv": {
+                              "type": "string",
+                              "description": "시도",
+                              "properties": {}
+                            },
+                            "sgg": {
+                              "type": "string",
+                              "description": "시군구",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "totalPlcCo": {
+                              "type": "number",
+                              "description": "총계(개소수)",
+                              "properties": {}
+                            },
+                            "totalUtztnQy": {
+                              "type": "number",
+                              "description": "총계(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo1": {
+                              "type": "number",
+                              "description": "전작용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy1": {
+                              "type": "number",
+                              "description": "전작용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo2": {
+                              "type": "number",
+                              "description": "답작용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy2": {
+                              "type": "number",
+                              "description": "답작용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo3": {
+                              "type": "number",
+                              "description": "원예용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy3": {
+                              "type": "number",
+                              "description": "원예용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo4": {
+                              "type": "number",
+                              "description": "수산업용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy4": {
+                              "type": "number",
+                              "description": "수산업용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo5": {
+                              "type": "number",
+                              "description": "축산업용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy5": {
+                              "type": "number",
+                              "description": "축산업용(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo6": {
+                              "type": "number",
+                              "description": "양어장용(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy6": {
+                              "type": "number",
+                              "description": "양어장용(이용량)",
+                              "properties": {}
+                            },
+                            "etcPlcCo": {
+                              "type": "number",
+                              "description": "기타(개소수)",
+                              "properties": {}
+                            },
+                            "etcUtztnQy": {
+                              "type": "number",
+                              "description": "기타(이용량)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "농업용 지하수 조회서비스",
+        "description": "농업용 지하수 조회서비스",
+        "operationId": "agrtList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ctpv",
+          "description": "시도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sgg",
+          "description": "시군구",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/etcList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "ctpv": {
+                              "type": "string",
+                              "description": "시도",
+                              "properties": {}
+                            },
+                            "sgg": {
+                              "type": "string",
+                              "description": "시군구",
+                              "properties": {}
+                            },
+                            "se": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "totalPlcCo": {
+                              "type": "number",
+                              "description": "총계(개소수)",
+                              "properties": {}
+                            },
+                            "totalUtztnQy": {
+                              "type": "number",
+                              "description": "총계(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo1": {
+                              "type": "number",
+                              "description": "온천수(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy1": {
+                              "type": "number",
+                              "description": "온천수(이용량)",
+                              "properties": {}
+                            },
+                            "plcCo2": {
+                              "type": "number",
+                              "description": "먹는샘물(개소수)",
+                              "properties": {}
+                            },
+                            "utztnQy2": {
+                              "type": "number",
+                              "description": "먹는샘물(이용량)",
+                              "properties": {}
+                            },
+                            "etcPlcCo": {
+                              "type": "string",
+                              "description": "기타(개소수)",
+                              "properties": {}
+                            },
+                            "etcUtztnQy": {
+                              "type": "string",
+                              "description": "기타(이용량)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "기타용 지하수 조회서비스",
+        "description": "기타용 지하수 조회서비스",
+        "operationId": "etcList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ctpv",
+          "description": "시도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sgg",
+          "description": "시군구",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "lifList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "ctpv": {
+                      "type": "string",
+                      "description": "시도"
+                    },
+                    "sgg": {
+                      "type": "string",
+                      "description": "시군구"
+                    },
+                    "se": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "totalPlcCo": {
+                      "type": "number",
+                      "description": "총계(개소수)"
+                    },
+                    "totalUtztnQy": {
+                      "type": "number",
+                      "description": "총계(이용량)"
+                    },
+                    "plcCo1": {
+                      "type": "number",
+                      "description": "가정용(개소수)"
+                    },
+                    "utztnQy1": {
+                      "type": "number",
+                      "description": "가정용(이용량)"
+                    },
+                    "plcCo2": {
+                      "type": "number",
+                      "description": "일반용(개소수)"
+                    },
+                    "utztnQy2": {
+                      "type": "number",
+                      "description": "일반용(이용량)"
+                    },
+                    "plcCo3": {
+                      "type": "number",
+                      "description": "학교용(개소수)"
+                    },
+                    "utztnQy3": {
+                      "type": "number",
+                      "description": "학교용(이용량)"
+                    },
+                    "plcCo4": {
+                      "type": "number",
+                      "description": "민방위용(개소수)"
+                    },
+                    "utztnQy4": {
+                      "type": "number",
+                      "description": "민방위용(이용량)"
+                    },
+                    "plcCo5": {
+                      "type": "number",
+                      "description": "공동주택용(개소수)"
+                    },
+                    "utztnQy5": {
+                      "type": "number",
+                      "description": "공동주택용(이용량)"
+                    },
+                    "plcCo6": {
+                      "type": "number",
+                      "description": "간이상수도용(개소수)"
+                    },
+                    "utztnQy6": {
+                      "type": "number",
+                      "description": "간이상수도용(이용량)"
+                    },
+                    "plcCo7": {
+                      "type": "number",
+                      "description": "상수도용(개소수)"
+                    },
+                    "utztnQy7": {
+                      "type": "number",
+                      "description": "상수도용(이용량)"
+                    },
+                    "plcCo8": {
+                      "type": "number",
+                      "description": "농생활겸용(개소수)"
+                    },
+                    "utztnQy8": {
+                      "type": "number",
+                      "description": "농생활겸용(이용량)"
+                    },
+                    "etcPlcCo": {
+                      "type": "number",
+                      "description": "기타(개소수)"
+                    },
+                    "etcUtztnQy": {
+                      "type": "number",
+                      "description": "기타(이용량)"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "indstryList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "ctpv": {
+                      "type": "string",
+                      "description": "시도"
+                    },
+                    "sgg": {
+                      "type": "string",
+                      "description": "시군구"
+                    },
+                    "se": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "totalPlcCo": {
+                      "type": "string",
+                      "description": "총계(개소수)"
+                    },
+                    "totalUtztnQy": {
+                      "type": "string",
+                      "description": "총계(이용량)"
+                    },
+                    "plcCo1": {
+                      "type": "string",
+                      "description": "국가공단(개소수)"
+                    },
+                    "utztnQy1": {
+                      "type": "string",
+                      "description": "국가공단(이용량)"
+                    },
+                    "plcCo2": {
+                      "type": "string",
+                      "description": "지방공단(개소수)"
+                    },
+                    "utztnQy2": {
+                      "type": "string",
+                      "description": "지방공단(이용량)"
+                    },
+                    "plcCo3": {
+                      "type": "string",
+                      "description": "농공단지(개소수)"
+                    },
+                    "utztnQy3": {
+                      "type": "string",
+                      "description": "농공단지(이용량)"
+                    },
+                    "plcCo4": {
+                      "type": "string",
+                      "description": "자유입지업체(개소수)"
+                    },
+                    "utztnQy4": {
+                      "type": "string",
+                      "description": "자유입지업체(이용량)"
+                    },
+                    "etcPlcCo": {
+                      "type": "string",
+                      "description": "기타(개소수)"
+                    },
+                    "etcUtztnQy": {
+                      "type": "string",
+                      "description": "기타(이용량)"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "agrtList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "ctpv": {
+                      "type": "string",
+                      "description": "시도"
+                    },
+                    "sgg": {
+                      "type": "string",
+                      "description": "시군구"
+                    },
+                    "se": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "totalPlcCo": {
+                      "type": "number",
+                      "description": "총계(개소수)"
+                    },
+                    "totalUtztnQy": {
+                      "type": "number",
+                      "description": "총계(이용량)"
+                    },
+                    "plcCo1": {
+                      "type": "number",
+                      "description": "전작용(개소수)"
+                    },
+                    "utztnQy1": {
+                      "type": "number",
+                      "description": "전작용(이용량)"
+                    },
+                    "plcCo2": {
+                      "type": "number",
+                      "description": "답작용(개소수)"
+                    },
+                    "utztnQy2": {
+                      "type": "number",
+                      "description": "답작용(이용량)"
+                    },
+                    "plcCo3": {
+                      "type": "number",
+                      "description": "원예용(개소수)"
+                    },
+                    "utztnQy3": {
+                      "type": "number",
+                      "description": "원예용(이용량)"
+                    },
+                    "plcCo4": {
+                      "type": "number",
+                      "description": "수산업용(개소수)"
+                    },
+                    "utztnQy4": {
+                      "type": "number",
+                      "description": "수산업용(이용량)"
+                    },
+                    "plcCo5": {
+                      "type": "number",
+                      "description": "축산업용(개소수)"
+                    },
+                    "utztnQy5": {
+                      "type": "number",
+                      "description": "축산업용(이용량)"
+                    },
+                    "plcCo6": {
+                      "type": "number",
+                      "description": "양어장용(개소수)"
+                    },
+                    "utztnQy6": {
+                      "type": "number",
+                      "description": "양어장용(이용량)"
+                    },
+                    "etcPlcCo": {
+                      "type": "number",
+                      "description": "기타(개소수)"
+                    },
+                    "etcUtztnQy": {
+                      "type": "number",
+                      "description": "기타(이용량)"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "etcList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "ctpv": {
+                      "type": "string",
+                      "description": "시도"
+                    },
+                    "sgg": {
+                      "type": "string",
+                      "description": "시군구"
+                    },
+                    "se": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "totalPlcCo": {
+                      "type": "number",
+                      "description": "총계(개소수)"
+                    },
+                    "totalUtztnQy": {
+                      "type": "number",
+                      "description": "총계(이용량)"
+                    },
+                    "plcCo1": {
+                      "type": "number",
+                      "description": "온천수(개소수)"
+                    },
+                    "utztnQy1": {
+                      "type": "number",
+                      "description": "온천수(이용량)"
+                    },
+                    "plcCo2": {
+                      "type": "number",
+                      "description": "먹는샘물(개소수)"
+                    },
+                    "utztnQy2": {
+                      "type": "number",
+                      "description": "먹는샘물(이용량)"
+                    },
+                    "etcPlcCo": {
+                      "type": "string",
+                      "description": "기타(개소수)"
+                    },
+                    "etcUtztnQy": {
+                      "type": "string",
+                      "description": "기타(이용량)"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://opendata.kwater.or.kr/openapi-data/service/pubd/ngw/ugrwtrUtztnDtlPrp/etcList",
+      "oprtinNm": "기타용 지하수 조회서비스",
+      "oprtinDc": "기타용 지하수 조회서비스",
+      "gwSvcNm": "etcList",
+      "operationId": "etcList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "xml/json 선택",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "ctpv",
+          "paramtrDc": "시도",
+          "paramtrBassValue": "서울특별시",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sgg",
+          "paramtrDc": "시군구",
+          "paramtrBassValue": "강남구",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-4-header",
+          "subDefNm": "oper-4-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-4-body",
+          "subDefNm": "oper-4-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-4-items",
+              "subDefNm": "oper-4-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-4-item",
+                  "subDefNm": "oper-4-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "ctpv",
+                      "paramtrDc": "시도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sgg",
+                      "paramtrDc": "시군구",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "se",
+                      "paramtrDc": "구분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "totalPlcCo",
+                      "paramtrDc": "총계(개소수)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "totalUtztnQy",
+                      "paramtrDc": "총계(이용량)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "plcCo1",
+                      "paramtrDc": "온천수(개소수)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "utztnQy1",
+                      "paramtrDc": "온천수(이용량)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "plcCo2",
+                      "paramtrDc": "먹는샘물(개소수)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "utztnQy2",
+                      "paramtrDc": "먹는샘물(이용량)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "etcPlcCo",
+                      "paramtrDc": "기타(개소수)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "etcUtztnQy",
+                      "paramtrDc": "기타(이용량)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

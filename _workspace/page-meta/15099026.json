@@ -1,0 +1,16 @@
+{
+  "id": "15099026",
+  "title": "한국수자원공사_다목적댐 발전량",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/electric/elcpPerformance/elcpPerformancelist",
+    "http://apis.data.go.kr/B500001/electric/elcpPerformance"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "한국수자원공사 월별 발전 거래량 실적 정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

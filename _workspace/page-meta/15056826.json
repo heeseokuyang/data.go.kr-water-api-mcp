@@ -1,0 +1,16 @@
+{
+  "id": "15056826",
+  "title": "한국수자원공사_가뭄 댐 운영정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtDamOper/operInfoList",
+    "http://apis.data.go.kr/B500001/drghtDamOper"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "가뭄 분석을 위한 댐 운영 정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

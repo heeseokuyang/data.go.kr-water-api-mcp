@@ -1,0 +1,27 @@
+{
+  "id": "15056625",
+  "title": "경기도_수질 기본배출 부과금 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056625/openapi.do",
+  "description": "이 데이터는 경기도 내 수질오염물질을 배출하는 사업장을 대상으로 부과되는 기본 배출부과금의 납부 현황을 정리한 자료로, 수질오염 유발자에게 오염원인자 부담원칙에 따라 비용을 부과하는 제도에 기반합니다. 주요 항목은 집계년도, 시군명, 사업장명, 반기구분(상반기·하반기), 부과금액(원) 등으로 구성되어 있으며, 사업장 단위로 부과 내역을 제공합니다. 이 자료는 지역별 오염원 분포 분석, 고오염 사업장 관리, 환경부담금 제도 개선 및 수질환경 정책 수립의 기초자료로 활용될 수 있는 데이터 입니다.",
+  "matched_keywords": [
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2594,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_수질 기본배출 부과금 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

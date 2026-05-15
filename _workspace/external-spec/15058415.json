@@ -1,0 +1,31 @@
+{
+  "id": "15058415",
+  "title": "경기도_약수터 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058415/openapi.do",
+  "description": "이 데이터는 경기도 내 각 시군별 약수터 시설의 분기별 집계 현황을 나타낸 자료로, 약수터의 운영 여부 및 시설 수 변화, 점검 결과에 따른 사용중지·사용금지 조치 등을 포함하고 있습니다. 주요 항목은 집계년월, 점검분기, 시군명, 이전분기시설수, 사용중지수, 사용금지수, 지정수, 폐쇄수, 현재시설수로 구성되어 있으며, 이는 해당 지역 약수터의 수질 안전성 평가 및 관리 상태를 보여주는 지표로 활용됩니다. 본 데이터는 공공 음용수 공급시설로서 약수터의 위생 관리 실태 파악, 시설 정비 계획 수립, 시민 이용 편의 개선 및 환경보건 ",
+  "matched_keywords": [
+    "하수도",
+    "정수",
+    "용수",
+    "지하수",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3291,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_약수터 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

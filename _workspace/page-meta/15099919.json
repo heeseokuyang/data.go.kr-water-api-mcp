@@ -1,0 +1,16 @@
+{
+  "id": "15099919",
+  "title": "한국농어촌공사_농촌용수 저수지 수위정보 조회",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B552149/reserviorWaterLevel/reservoirlevel/",
+    "http://apis.data.go.kr/B552149/reserviorWaterLevel"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "농업용저수지 수위조회"
+  ],
+  "attachment_files": []
+}

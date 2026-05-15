@@ -1,0 +1,102 @@
+{
+  "batch": 4,
+  "range": "241-320",
+  "judged_at": "2026-05-13",
+  "items": [
+    {"id": "15096492", "org": "김해시도시개발공사", "title": "진례 하수처리시설 계측", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096493", "org": "김해시도시개발공사", "title": "진영 하수처리시설 가동시간", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096494", "org": "김해시도시개발공사", "title": "진영 하수처리시설 계측", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096496", "org": "김해시도시개발공사", "title": "한림 하수처리시설 가동시간", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096497", "org": "김해시도시개발공사", "title": "한림 하수처리시설 계측", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096500", "org": "김해시도시개발공사", "title": "월별 가동시간 종합", "judgment": "MAYBE", "reason": "월별 종합 시계열"},
+    {"id": "15096501", "org": "김해시도시개발공사", "title": "월별 계측 종합", "judgment": "MAYBE", "reason": "월별 종합 시계열"},
+    {"id": "15096502", "org": "김해시도시개발공사", "title": "일자별 가동시간 종합", "judgment": "MAYBE", "reason": "일별 종합 시계열"},
+    {"id": "15096503", "org": "김해시도시개발공사", "title": "일자별 계측 종합", "judgment": "MAYBE", "reason": "일별 종합 시계열"},
+    {"id": "15096504", "org": "김해시도시개발공사", "title": "전력사용량", "judgment": "SKIP", "reason": "전력은 도메인 외"},
+    {"id": "15096505", "org": "김해시도시개발공사", "title": "월별 TMS", "judgment": "MAYBE", "reason": "TMS=원격감시 측정"},
+    {"id": "15096506", "org": "김해시도시개발공사", "title": "일자별 TMS", "judgment": "MAYBE", "reason": "TMS 시계열"},
+    {"id": "15096507", "org": "김해시도시개발공사", "title": "시간대별 TMS", "judgment": "MAYBE", "reason": "TMS 시계열"},
+
+    {"id": "15142143", "org": "농림수산식품교육문화정보원", "title": "지역강수량저수율", "judgment": "PICK", "reason": "★ 농업용 저수지 저수율 + 지역 강수량"},
+
+    {"id": "15056723", "org": "농림축산식품부", "title": "가축 분뇨 살포 현황", "judgment": "MAYBE", "reason": "가축분뇨 = 분뇨 도메인 일부"},
+    {"id": "15057104", "org": "농림축산식품부", "title": "가축분뇨 작물별 액비살포", "judgment": "MAYBE", "reason": "분뇨 자원화 — 도메인 일부"},
+
+    {"id": "15079706", "org": "국립농산물품질관리원", "title": "농산물우수관리(GAP) 인증정보", "judgment": "SKIP", "reason": "fp 우수관=우수관리"},
+    {"id": "15080606", "org": "국립농산물품질관리원", "title": "GAP 인증기관정보", "judgment": "SKIP", "reason": "fp"},
+    {"id": "15080607", "org": "국립농산물품질관리원", "title": "GAP 관리시설정보", "judgment": "SKIP", "reason": "fp"},
+    {"id": "15080635", "org": "국립농산물품질관리원", "title": "농산물검정정보", "judgment": "SKIP", "reason": "fp 정수=도정수율"},
+    {"id": "15141807", "org": "국립농산물품질관리원", "title": "농산물우수관리 인증정보 v2", "judgment": "SKIP", "reason": "fp"},
+
+    {"id": "15064109", "org": "농촌진흥청", "title": "가축분뇨 통합자료 게시판", "judgment": "MAYBE", "reason": "분뇨 관련 정보"},
+    {"id": "15157409", "org": "농촌진흥청", "title": "농업과학기술정보_과학영농시설", "judgment": "MAYBE", "reason": "영농시설 — 도메인 가장자리"},
+    {"id": "15041703", "org": "농촌진흥청", "title": "축산분뇨 처리시설업체", "judgment": "MAYBE", "reason": "분뇨 처리시설 업체"},
+    {"id": "15041772", "org": "농촌진흥청", "title": "축산분뇨 자원화 업체", "judgment": "MAYBE", "reason": "분뇨 자원화"},
+    {"id": "15059306", "org": "농촌진흥청", "title": "농약안전사용지침", "judgment": "SKIP", "reason": "fp 제방"},
+    {"id": "15064154", "org": "농촌진흥청", "title": "농촌다움자원검색", "judgment": "SKIP", "reason": "fp 수자원=지역자원검색"},
+    {"id": "15086484", "org": "농촌진흥청", "title": "축산환경자가진단", "judgment": "MAYBE", "reason": "분뇨/악취 자가진단"},
+    {"id": "15101389", "org": "농촌진흥청", "title": "축산분뇨 농가활용프로그램", "judgment": "MAYBE", "reason": "분뇨 활용"},
+
+    {"id": "15157553", "org": "대구공공시설관리공단", "title": "하수처리 현황_GW", "judgment": "PICK", "reason": "★ 대구 하수처리장 실시간 유입/방류/수질"},
+    {"id": "15157567", "org": "대구공공시설관리공단", "title": "음식물쓰레기 현황", "judgment": "SKIP", "reason": "음식물쓰레기 — 도메인 외"},
+    {"id": "15157578", "org": "대구공공시설관리공단", "title": "상리음식물 처리현황", "judgment": "SKIP", "reason": "음식물 처리"},
+    {"id": "15157588", "org": "대구공공시설관리공단", "title": "소각처리현황", "judgment": "SKIP", "reason": "소각 — 도메인 외"},
+
+    {"id": "15001037", "org": "대구광역시", "title": "유량정보 (정수장)", "judgment": "PICK", "reason": "★ 대구 정수장 유량 연도별"},
+    {"id": "15001024", "org": "대구광역시", "title": "수질정보 (수질통계)", "judgment": "PICK", "reason": "★ 대구 수질통계"},
+    {"id": "15001015", "org": "대구광역시", "title": "시설정보", "judgment": "PICK", "reason": "★ 대구 상수도 시설정보"},
+
+    {"id": "15110538", "org": "대구광역시 동구", "title": "지하수 수질검사", "judgment": "MAYBE", "reason": "시군구 + STANDARD 중복"},
+    {"id": "15110557", "org": "대구광역시 동구", "title": "지하수 준공 현황", "judgment": "MAYBE", "reason": "시군구 + STANDARD 일부"},
+    {"id": "15110560", "org": "대구광역시 동구", "title": "지하수 폐공 현황", "judgment": "MAYBE", "reason": "시군구"},
+    {"id": "15110565", "org": "대구광역시 동구", "title": "저수지 현황", "judgment": "MAYBE", "reason": "시군구 + STANDARD 중복"},
+    {"id": "15110508", "org": "대구광역시 동구", "title": "공용차량 현황", "judgment": "SKIP", "reason": "fp 정수=정수 좌석"},
+
+    {"id": "15095866", "org": "대구광역시 북구", "title": "민영주차장", "judgment": "SKIP", "reason": "fp 제방"},
+    {"id": "15095994", "org": "대구광역시 북구", "title": "공공저작물 현황", "judgment": "SKIP", "reason": "fp 재이용=저작물 재사용"},
+
+    {"id": "15110468", "org": "대구광역시 서구", "title": "지하수시설현황", "judgment": "MAYBE", "reason": "시군구"},
+    {"id": "15110453", "org": "대구광역시 서구", "title": "대기 수질 환경오염배출사업장", "judgment": "MAYBE", "reason": "시군구 사업장 명단"},
+
+    {"id": "15108181", "org": "대전광역시 서구", "title": "폐수배출시설현황", "judgment": "MAYBE", "reason": "시군구 + STANDARD 중복"},
+    {"id": "15108863", "org": "대전광역시 유성구", "title": "측정소별 대기질", "judgment": "SKIP", "reason": "대기 — 도메인 외"},
+    {"id": "15158631", "org": "대전교통공사", "title": "상하수도요금 고지내역", "judgment": "SKIP", "reason": "교통공사 자기 시설 고지(행정)"},
+
+    {"id": "15060837", "org": "대한석탄공사", "title": "석탄광산 주변 수질", "judgment": "PICK", "reason": "석탄광산 폐광 수질 = 우리 도메인 (광해 수질)"},
+    {"id": "15128015", "org": "대한석탄공사", "title": "화순광업소 수질정화장치", "judgment": "MAYBE", "reason": "수질정화장치 설치 — 광업소 1곳"},
+    {"id": "15128016", "org": "대한석탄공사", "title": "화순광업소 수질정화시설", "judgment": "MAYBE", "reason": "수질정화시설 — 광업소 1곳"},
+
+    {"id": "15140241", "org": "법제처", "title": "환경부 법령해석 목록", "judgment": "SKIP", "reason": "법령해석 — 도메인 외"},
+    {"id": "15140310", "org": "법제처", "title": "환경부 법령해석 본문", "judgment": "SKIP", "reason": "법령해석 — 도메인 외"},
+
+    {"id": "15064526", "org": "부산광역시", "title": "상수도 단수현황", "judgment": "PICK", "reason": "★ 광역 상수도 단수 정보"},
+    {"id": "15057385", "org": "부산광역시", "title": "오늘의 수질 정보", "judgment": "PICK", "reason": "★ 정수장 실시간 원수/정수 수질"},
+    {"id": "15058570", "org": "부산광역시", "title": "우리동네 수질 정보", "judgment": "PICK", "reason": "★ 동별 수질 정보"},
+    {"id": "15004513", "org": "부산광역시", "title": "상수도 공사 현황", "judgment": "MAYBE", "reason": "상수도 공사(행정) 가까움"},
+    {"id": "15040628", "org": "부산광역시", "title": "하천 수질(자동측정망)", "judgment": "PICK", "reason": "★ 하천 자동측정 실시간"},
+    {"id": "15034078", "org": "부산광역시", "title": "낙동강 염분", "judgment": "PICK", "reason": "★ 낙동강 하굿둑 염분 모니터링"},
+    {"id": "15034079", "org": "부산광역시", "title": "하천 수질(수질측정망)", "judgment": "PICK", "reason": "★ 부산 5권역 32하천 수질"},
+    {"id": "15034083", "org": "부산광역시", "title": "민방위 비상 급수시설 수질", "judgment": "PICK", "reason": "민방위 비상급수 수질"},
+    {"id": "15034085", "org": "부산광역시", "title": "건설공사 현황", "judgment": "SKIP", "reason": "건설공사 일반"},
+    {"id": "15058756", "org": "부산광역시", "title": "하수처리시설 일일수질", "judgment": "PICK", "reason": "★ 하수처리장 일일 BOD/COD/SS/TN/TP/TOC"},
+    {"id": "15059252", "org": "부산광역시", "title": "하수처리시설 월별 평균", "judgment": "PICK", "reason": "★ 하수처리장 월별 평균"},
+    {"id": "3076459", "org": "부산광역시", "title": "먹는물 약수터 수질검사", "judgment": "MAYBE", "reason": "약수터 — STANDARD 중복"},
+    {"id": "15021070", "org": "부산광역시", "title": "도로굴착정보", "judgment": "SKIP", "reason": "도로굴착 — 도메인 외 (오수=공사구분)"},
+    {"id": "15034074", "org": "부산광역시", "title": "주요 하천 수위 정보", "judgment": "PICK", "reason": "★ 하천 수위 시계열"},
+    {"id": "15034080", "org": "부산광역시", "title": "해수욕장 수질 정보", "judgment": "MAYBE", "reason": "해수욕장 — 도메인 가장자리"},
+    {"id": "15034081", "org": "부산광역시", "title": "해양환경 측정(망)", "judgment": "MAYBE", "reason": "해양 — 도메인 가장자리"},
+    {"id": "15040487", "org": "부산광역시", "title": "구군 전문건설업", "judgment": "SKIP", "reason": "건설업체 명단"},
+    {"id": "15057348", "org": "부산광역시", "title": "대기 중금속 정보", "judgment": "SKIP", "reason": "대기 — 도메인 외 (관로 fp)"},
+    {"id": "15076363", "org": "부산광역시", "title": "악취 VOCs 측정망", "judgment": "SKIP", "reason": "대기/악취 — 도메인 외"},
+    {"id": "15088941", "org": "부산광역시", "title": "환경오염 배출시설", "judgment": "MAYBE", "reason": "오염배출시설 명단(폐수 포함)"},
+    {"id": "3056201", "org": "부산광역시", "title": "실내공기질 실시간 측정", "judgment": "SKIP", "reason": "실내공기 — 도메인 외"},
+
+    {"id": "15074803", "org": "산림청", "title": "사방댐 정보", "judgment": "PICK", "reason": "★ 사방댐(홍수/토사 방재)"},
+    {"id": "15078013", "org": "국립산림과학원", "title": "청정넷 운영현황", "judgment": "SKIP", "reason": "미세먼지 관측 — 도메인 외"},
+    {"id": "15078022", "org": "국립산림과학원", "title": "청정넷 그린인프라", "judgment": "SKIP", "reason": "도시 그린인프라"},
+    {"id": "15078027", "org": "국립산림과학원", "title": "청정넷 그레이인프라", "judgment": "SKIP", "reason": "도시 그레이인프라"},
+    {"id": "15080323", "org": "국립산림과학원", "title": "청정넷 유관기관 변환자료", "judgment": "SKIP", "reason": "DEM/유동인구 등"},
+
+    {"id": "15044104", "org": "서울시설공단", "title": "위탁 공사감독 처리정보", "judgment": "SKIP", "reason": "위탁 공사감독 행정"}
+  ]
+}

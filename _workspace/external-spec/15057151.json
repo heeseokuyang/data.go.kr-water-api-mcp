@@ -1,0 +1,28 @@
+{
+  "id": "15057151",
+  "title": "경기도_배수펌프장 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057151/openapi.do",
+  "description": "이 데이터는 경기도 배수펌프장의 설치 현황 및 운영 정보를 포함하고 있으며, 각 시설의 설치 목적, 용량, 위치, 전력 사용량, 전기요금, 설치일자 등의 정보를 제공합니다. 주요 항목으로는 시군명, 시설명, 소재지 주소(도로명 및 지번), 위도·경도 좌표(WGS84), 설치일자, 설치목적, 모터펌프 및 엔진펌프의 규모 및 대수, 전력공급방식, 비상발전기 유무와 용량, 계약전력, 연간 전력사용량, 연간 전기요금 등이 있습니다. 해당 데이터는 지자체의 침수 대응 능력 분석, 도시 인프라의 안전성 평가, 배수시설 개선 및 재해 예방 정책",
+  "matched_keywords": [
+    "수자원",
+    "펌프장"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "국토관리",
+  "view_cnt": 5105,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_배수펌프장 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

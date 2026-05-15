@@ -1,0 +1,258 @@
+{
+  "id": "15057780",
+  "title": "기후에너지환경부 국립환경과학원_시도 통계 서비스",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057780/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/SidoStatService/getSidoLvlhPpnSttusInfo",
+    "http://apis.data.go.kr/1480523/SidoStatService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물환경연구부 유역총량연구과",
+    "관리부서 전화번호": "var telNo = \"0325607487\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "113",
+    "키워드": "전국오염원조사,생활계(물사용량 인구현황),산업계,축산계,양식계,토지계,환경기초시설,매립계",
+    "등록일": "2017-01-03",
+    "수정일": "2025-05-26",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "NIA-API-OpenAPI활용가이드-06.국립환경과학원_전국수질오염원조사정보_-V3.0.hwp"
+  },
+  "operations": [
+    {
+      "name": "시도 생활계 인구현황 통계정보를 제공한다.",
+      "parameters": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호( 기본 값 : 1 )"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식( XML/JSON, 기본 값 : xml )"
+        },
+        {
+          "ko": "검색시작년도",
+          "name": "startYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "검색시작년도"
+        },
+        {
+          "ko": "검색종료년도",
+          "name": "endYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2014",
+          "desc": "검색종료년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adivi_cd",
+          "size": "",
+          "required": "optional",
+          "sample": "3000000000",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "시도 명",
+          "name": "city_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "시도 명",
+          "desc": "시도 명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "순번",
+          "name": "num",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "순번"
+        },
+        {
+          "ko": "년도",
+          "name": "year",
+          "size": "4",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adiviCd",
+          "size": "10",
+          "required": "optional",
+          "sample": "1100000000",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "시도",
+          "name": "cityNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "서울특별시",
+          "desc": "시도"
+        },
+        {
+          "ko": "인구총계(명)",
+          "name": "popuSumCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "10,369,593",
+          "desc": "인구총계(명)"
+        },
+        {
+          "ko": "시가인구_하수처리지역_분류식",
+          "name": "chySewersysPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "1,362,663",
+          "desc": "시가인구_하수처리지역_분류식"
+        },
+        {
+          "ko": "시가인구_하수처리지역_합류식",
+          "name": "chyConfluPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "8,933,500",
+          "desc": "시가인구_하수처리지역_합류식"
+        },
+        {
+          "ko": "시가인구_하수미처리지역_오수",
+          "name": "chyDirtywNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "1,279,260",
+          "desc": "시가인구_하수미처리지역_오수"
+        },
+        {
+          "ko": "시가인구_하수미처리지역_정화조",
+          "name": "chyWattankNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "1,680,901",
+          "desc": "시가인구_하수미처리지역_정화조"
+        },
+        {
+          "ko": "시가인구_하수미처리지역_수거식",
+          "name": "chyRemovNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "646,696",
+          "desc": "시가인구_하수미처리지역_수거식"
+        },
+        {
+          "ko": "비시가인구_하수처리지역_분류식",
+          "name": "vichySewersysPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "4914418",
+          "desc": "비시가인구_하수처리지역_분류식"
+        },
+        {
+          "ko": "비시가인구_하수처리지역_합류식",
+          "name": "vichyConfluPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "2117680",
+          "desc": "비시가인구_하수처리지역_합류식"
+        },
+        {
+          "ko": "비시가인구_하수미처리지역_오수",
+          "name": "vichyDirtywNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "1,279,260",
+          "desc": "비시가인구_하수미처리지역_오수"
+        },
+        {
+          "ko": "비시가인구_하수미처리지역_정화조",
+          "name": "vichyWattankNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "884252",
+          "desc": "비시가인구_하수미처리지역_정화조"
+        },
+        {
+          "ko": "비시가인구_하수미처리지역_수거식",
+          "name": "vichyRemovNotPopu",
+          "size": "",
+          "required": "optional",
+          "sample": "210,119",
+          "desc": "비시가인구_하수미처리지역_수거식"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

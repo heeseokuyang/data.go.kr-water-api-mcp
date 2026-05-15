@@ -1,0 +1,28 @@
+{
+  "id": "15056017",
+  "title": "제주특별자치도_하수처리장 방류수 실시간 수질정보 조회서",
+  "org_nm": "제주특별자치도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(제주특별자치도) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.jeju.go.kr",
+  "external_portal_name": "제주특별자치도",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056017/openapi.do",
+  "description": "환경보전에 따른 환경오염위반사업장,배출사업장, 방지시설업, 배출시설 현황입니다.",
+  "matched_keywords": [
+    "하수처리",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4525,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "제주특별자치도_하수처리장 방류수 실시간 수질정보 조회서",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

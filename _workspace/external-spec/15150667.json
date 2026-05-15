@@ -1,0 +1,93 @@
+{
+  "id": "15150667",
+  "title": "행정안전부_홍수통제소 우량 10분",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "6",
+  "dataset_name": "한강홍수통제소_우량자료_10분",
+  "interface_id": "DSSP-IF-00006",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "기후에너지환경부 한강홍수통제소",
+  "department": "예보통제과",
+  "telephone": "02-590-9945",
+  "update_interval": "10분",
+  "domain_tags": "산사태,지진,풍수해(태풍,호우,대설),다중밀집건축물붕괴대형사고",
+  "data_go_kr_page": "https://www.data.go.kr/data/15150667/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=6",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-00006",
+  "operations": [
+    {
+      "name": "한강홍수통제소_우량자료_10분",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "수위관측소코드",
+          "name": "WALE_OBSVTR_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "수위관측소코드"
+        },
+        {
+          "ko": "일자시분",
+          "name": "YMD_HM",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "일자시분"
+        },
+        {
+          "ko": "우량자료",
+          "name": "THEX_DATA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "우량자료"
+        },
+        {
+          "ko": "행정안전부입수일시",
+          "name": "MAAS_OBNT_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "행정안전부입수일시"
+        }
+      ]
+    }
+  ]
+}

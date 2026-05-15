@@ -1,0 +1,489 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국동서발전에서 오픈API 형태로 제공하는 온배수 배출 현황 데이터입니다. 이 데이터는 연도·월별로 기관명과 사업소별 온배수 배출량, 입구 수온, 출구 수온 등을 체계적으로 정리하고 있으며, 표준화된 형식을 통해 다른 시스템과 원활하게 연계하고 자동화된 데이터 활용이 가능하도록 설계되었습니다. 이러한 정보는 발전소의 냉각계통 효율화, 열 오염 저감 대책 마련, 연안 생태계 변화 모니터링 등 에너지·환경 분야에서 폭넓게 활용될 수 있으며, 학계·연구 기관에서는 발전소 운전과 수환경 변화의 연관성, 온도 변화가 생물·환경에 끼치는 영향, 에너지 생산 과정의 지속 가능성을 분석하는 기초 자료로 활용될 수 있습니다.",
+    "version": "1.0.0",
+    "title": "한국동서발전(주)_온배수 배출 현황 정보"
+  },
+  "host": "apis.data.go.kr/B552070/drngDscamtService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/oamsFile20": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "INVALID_REQUEST_PARAMETER_ERROR(잘못된 요청 파라미터 에러)"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "sn": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "insttNm": {
+                              "type": "string",
+                              "description": "기관명",
+                              "properties": {}
+                            },
+                            "bizplc": {
+                              "type": "string",
+                              "description": "사업소",
+                              "properties": {}
+                            },
+                            "yrMth": {
+                              "type": "string",
+                              "description": "연월",
+                              "properties": {}
+                            },
+                            "drngDscamt": {
+                              "type": "string",
+                              "description": "온배수배출량",
+                              "properties": {}
+                            },
+                            "entrcTmprt": {
+                              "type": "string",
+                              "description": "입구 수온",
+                              "properties": {}
+                            },
+                            "exitTmprt": {
+                              "type": "string",
+                              "description": "출구 수온",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "온배수 배출 현황 정보",
+        "description": "한국동서발전의 온배수 배출 및 수온 정보를 제공합니다. 온배수 배출 및 수온 정보는 연월, 온배수배출량, 사업소, 입구 수온, 출구 수온 등의 항목으로 제공됩니다.",
+        "operationId": "oamsFile20",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "apiType",
+          "description": "데이터유형 (xml/json) default : xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "insttNm",
+          "description": "기관명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bizplc",
+          "description": "사업소",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "yrMth",
+          "description": "연월",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "oamsFile20_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "sn": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "insttNm": {
+                      "type": "string",
+                      "description": "기관명"
+                    },
+                    "bizplc": {
+                      "type": "string",
+                      "description": "사업소"
+                    },
+                    "yrMth": {
+                      "type": "string",
+                      "description": "연월"
+                    },
+                    "drngDscamt": {
+                      "type": "string",
+                      "description": "온배수배출량"
+                    },
+                    "entrcTmprt": {
+                      "type": "string",
+                      "description": "입구 수온"
+                    },
+                    "exitTmprt": {
+                      "type": "string",
+                      "description": "출구 수온"
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "전체 결과 수"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://opendata.ewp.co.kr/api/callApi/oamsFile20.do",
+      "oprtinNm": "온배수 배출 현황 정보",
+      "oprtinDc": "한국동서발전의 온배수 배출 및 수온 정보를 제공합니다. 온배수 배출 및 수온 정보는 연월, 온배수배출량, 사업소, 입구 수온, 출구 수온 등의 항목으로 제공됩니다.",
+      "gwSvcNm": "oamsFile20",
+      "operationId": "oamsFile20",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "apiType",
+          "paramtrDc": "데이터유형 (xml/json) default : xml",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "insttNm",
+          "paramtrDc": "기관명",
+          "paramtrBassValue": "한국동서발전",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "bizplc",
+          "paramtrDc": "사업소",
+          "paramtrBassValue": "당진",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "yrMth",
+          "paramtrDc": "연월",
+          "paramtrBassValue": "2022-12-01",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oamsFile20-header",
+          "subDefNm": "oamsFile20-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oamsFile20-body",
+          "subDefNm": "oamsFile20-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oamsFile20-items",
+              "subDefNm": "oamsFile20-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oamsFile20-item",
+                  "subDefNm": "oamsFile20-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "sn",
+                      "paramtrDc": "순번",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "insttNm",
+                      "paramtrDc": "기관명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "bizplc",
+                      "paramtrDc": "사업소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "yrMth",
+                      "paramtrDc": "연월",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "drngDscamt",
+                      "paramtrDc": "온배수배출량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "entrcTmprt",
+                      "paramtrDc": "입구 수온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "exitTmprt",
+                      "paramtrDc": "출구 수온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

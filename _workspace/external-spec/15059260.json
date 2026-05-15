@@ -1,0 +1,30 @@
+{
+  "id": "15059260",
+  "title": "경기도_가축분뇨처리시설 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15059260/openapi.do",
+  "description": "경기도 가축분뇨처리시설 현황 데이터는 경기도 내 가축분뇨 공공처리시설의 위치, 처리용량, 설치일자, 처리방식, 방류하천 등을 포함하고 있으며, 각 시설의 도로명 주소 및 지번주소, 우편번호, WGS84 좌표 등의 정보를 제공합니다. 본 데이터는 축산 폐기물의 위생적 처리와 수질오염 방지를 위한 시설 운영 현황을 파악하는 데 활용되며, 환경정책 수립, 가축분뇨 처리 계획 수립, 하천 수질 보호 등의 연구 및 행정에 필수적인 기초자료로 활용 가능합니다. 특히 시설의 처리방식(HBR, BIOSUF, 액상부식법 등)은 지역별 기술 적용 현",
+  "matched_keywords": [
+    "하수처리",
+    "하천",
+    "분뇨",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 5005,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_가축분뇨처리시설 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

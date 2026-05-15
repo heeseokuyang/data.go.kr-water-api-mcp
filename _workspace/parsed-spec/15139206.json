@@ -1,0 +1,398 @@
+{
+  "id": "15139206",
+  "title": "전국하천표준데이터",
+  "org_nm": "공공데이터활용지원센터(STD)",
+  "list_type": "STANDARD",
+  "page_url": "https://www.data.go.kr/data/15139206/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "https://api.data.go.kr/openapi/tn_pubr_public_river_info_api"
+  ],
+  "meta": {},
+  "operations": [
+    {
+      "name": "미리보기",
+      "parameters": [
+        {
+          "ko": "pageNo",
+          "name": "0",
+          "size": null,
+          "required": null,
+          "sample": "0",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "numOfRows",
+          "name": "100",
+          "size": null,
+          "required": null,
+          "sample": "100",
+          "desc": "한 페이지 결과 수 (최대 값 : 1000)"
+        },
+        {
+          "ko": "type",
+          "name": "xml",
+          "size": null,
+          "required": null,
+          "sample": "xml",
+          "desc": "XML/JSON 여부"
+        },
+        {
+          "ko": "RVR_CD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천코드"
+        },
+        {
+          "ko": "RVR_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천명"
+        },
+        {
+          "ko": "FRST_TRBT_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제1지류명"
+        },
+        {
+          "ko": "SCND_TRBT_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제2지류명"
+        },
+        {
+          "ko": "RVR_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천구분명"
+        },
+        {
+          "ko": "RVR_DSGN_BSS_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천지정근거명"
+        },
+        {
+          "ko": "RVR_DSGN_YM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천지정연월"
+        },
+        {
+          "ko": "BGNG_PSTN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치"
+        },
+        {
+          "ko": "END_PSTN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치"
+        },
+        {
+          "ko": "BGNG_PSTN_LAT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치위도"
+        },
+        {
+          "ko": "END_PSTN_LAT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치위도"
+        },
+        {
+          "ko": "BGNG_PSTN_LOT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치경도"
+        },
+        {
+          "ko": "END_PSTN_LOT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치경도"
+        },
+        {
+          "ko": "RVR_LEN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천길이"
+        },
+        {
+          "ko": "RVR_PLAN_FLQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획홍수량"
+        },
+        {
+          "ko": "RVR_PLAN_FLHGT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획홍수위"
+        },
+        {
+          "ko": "RVR_PLAN_RVR_WDH",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획하폭"
+        },
+        {
+          "ko": "MNG_INST_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관명"
+        },
+        {
+          "ko": "MNG_INST_TELNO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관전화번호"
+        },
+        {
+          "ko": "DATA_CRTR_YMD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "데이터기준일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "RVR_CD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천코드"
+        },
+        {
+          "ko": "RVR_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천명"
+        },
+        {
+          "ko": "FRST_TRBT_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제1지류명"
+        },
+        {
+          "ko": "SCND_TRBT_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제2지류명"
+        },
+        {
+          "ko": "RVR_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천구분명"
+        },
+        {
+          "ko": "RVR_DSGN_BSS_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천지정근거명"
+        },
+        {
+          "ko": "RVR_DSGN_YM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천지정연월"
+        },
+        {
+          "ko": "BGNG_PSTN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치"
+        },
+        {
+          "ko": "END_PSTN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치"
+        },
+        {
+          "ko": "BGNG_PSTN_LAT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치위도"
+        },
+        {
+          "ko": "END_PSTN_LAT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치위도"
+        },
+        {
+          "ko": "BGNG_PSTN_LOT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시점위치경도"
+        },
+        {
+          "ko": "END_PSTN_LOT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종점위치경도"
+        },
+        {
+          "ko": "RVR_LEN",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천길이"
+        },
+        {
+          "ko": "RVR_PLAN_FLQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획홍수량"
+        },
+        {
+          "ko": "RVR_PLAN_FLHGT",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획홍수위"
+        },
+        {
+          "ko": "RVR_PLAN_RVR_WDH",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "하천계획하폭"
+        },
+        {
+          "ko": "MNG_INST_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관명"
+        },
+        {
+          "ko": "MNG_INST_TELNO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관전화번호"
+        },
+        {
+          "ko": "DATA_CRTR_YMD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "데이터기준일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

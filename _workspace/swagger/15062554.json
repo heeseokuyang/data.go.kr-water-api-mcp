@@ -1,0 +1,732 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "경상남도 빗물이용시설명, 위치, 적재용량, 사용량등의 정보를 제공하는 서비스",
+    "version": "1.0.0",
+    "title": "경상남도_빗물이용시설 설치현황"
+  },
+  "host": "apis.data.go.kr/6480000/gyeongnamrainusefacilitysituation",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/gyeongnamrainusefacilitylist": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "21": {
+            "description": "일시적으로 사용할 수 없는 서비스키"
+          },
+          "33": {
+            "description": "서명되지 않은 호출"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "seq": {
+                              "type": "string",
+                              "description": "연번",
+                              "properties": {}
+                            },
+                            "signguNm": {
+                              "type": "string",
+                              "description": "시군",
+                              "properties": {}
+                            },
+                            "fcltyNm": {
+                              "type": "string",
+                              "description": "건축물명",
+                              "properties": {}
+                            },
+                            "rdnmadr": {
+                              "type": "string",
+                              "description": "위치",
+                              "properties": {}
+                            },
+                            "installAmt": {
+                              "type": "string",
+                              "description": "설치비(백만원)",
+                              "properties": {}
+                            },
+                            "operateAmt": {
+                              "type": "string",
+                              "description": "연간운영비(백만원_년)",
+                              "properties": {}
+                            },
+                            "storageAmt": {
+                              "type": "string",
+                              "description": "빗물저류조 용량(세제곱미터)",
+                              "properties": {}
+                            },
+                            "rainusage": {
+                              "type": "string",
+                              "description": "빗물이용용도",
+                              "properties": {}
+                            },
+                            "legalbasis": {
+                              "type": "string",
+                              "description": "법적근거",
+                              "properties": {}
+                            },
+                            "yearuseAmt": {
+                              "type": "string",
+                              "description": "연간 사용량",
+                              "properties": {}
+                            },
+                            "januseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(1월)",
+                              "properties": {}
+                            },
+                            "febuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(2월)",
+                              "properties": {}
+                            },
+                            "maruseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(3월)",
+                              "properties": {}
+                            },
+                            "apruseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(4월)",
+                              "properties": {}
+                            },
+                            "mayuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(5월)",
+                              "properties": {}
+                            },
+                            "junuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(6월)",
+                              "properties": {}
+                            },
+                            "juluseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(7월)",
+                              "properties": {}
+                            },
+                            "auguseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(8월)",
+                              "properties": {}
+                            },
+                            "sepuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(9월)",
+                              "properties": {}
+                            },
+                            "octuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(10월)",
+                              "properties": {}
+                            },
+                            "novuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(11월)",
+                              "properties": {}
+                            },
+                            "decuseAmt": {
+                              "type": "string",
+                              "description": "빗물사용량(12월)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "경상남도 빗물이용시설 설치현황 정보",
+        "description": "경상남도 빗물 이용 시설명, 위치, 적재용량, 사용량 등의 정보 조회",
+        "operationId": "gyeongnamrainusefacilitylist",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "자료요청형식",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "gyeongnamrainusefacilitylist_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "seq": {
+                      "type": "string",
+                      "description": "연번"
+                    },
+                    "signguNm": {
+                      "type": "string",
+                      "description": "시군"
+                    },
+                    "fcltyNm": {
+                      "type": "string",
+                      "description": "건축물명"
+                    },
+                    "rdnmadr": {
+                      "type": "string",
+                      "description": "위치"
+                    },
+                    "installAmt": {
+                      "type": "string",
+                      "description": "설치비(백만원)"
+                    },
+                    "operateAmt": {
+                      "type": "string",
+                      "description": "연간운영비(백만원_년)"
+                    },
+                    "storageAmt": {
+                      "type": "string",
+                      "description": "빗물저류조 용량(세제곱미터)"
+                    },
+                    "rainusage": {
+                      "type": "string",
+                      "description": "빗물이용용도"
+                    },
+                    "legalbasis": {
+                      "type": "string",
+                      "description": "법적근거"
+                    },
+                    "yearuseAmt": {
+                      "type": "string",
+                      "description": "연간 사용량"
+                    },
+                    "januseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(1월)"
+                    },
+                    "febuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(2월)"
+                    },
+                    "maruseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(3월)"
+                    },
+                    "apruseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(4월)"
+                    },
+                    "mayuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(5월)"
+                    },
+                    "junuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(6월)"
+                    },
+                    "juluseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(7월)"
+                    },
+                    "auguseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(8월)"
+                    },
+                    "sepuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(9월)"
+                    },
+                    "octuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(10월)"
+                    },
+                    "novuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(11월)"
+                    },
+                    "decuseAmt": {
+                      "type": "string",
+                      "description": "빗물사용량(12월)"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://bigdata.gyeongnam.go.kr/opendata/services/gyeongnamrainusefacilitysituation/gyeongnamrainusefacilitylist",
+      "oprtinNm": "경상남도 빗물이용시설 설치현황 정보",
+      "oprtinDc": "경상남도 빗물 이용 시설명, 위치, 적재용량, 사용량 등의 정보 조회",
+      "gwSvcNm": "gyeongnamrainusefacilitylist",
+      "operationId": "gyeongnamrainusefacilitylist",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "resultType",
+          "paramtrDc": "자료요청형식",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/gyeongnamrainusefacilitylist-header",
+          "subDefNm": "gyeongnamrainusefacilitylist-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/gyeongnamrainusefacilitylist-body",
+          "subDefNm": "gyeongnamrainusefacilitylist-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/gyeongnamrainusefacilitylist-items",
+              "subDefNm": "gyeongnamrainusefacilitylist-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/gyeongnamrainusefacilitylist-item",
+                  "subDefNm": "gyeongnamrainusefacilitylist-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "seq",
+                      "paramtrDc": "연번",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "signguNm",
+                      "paramtrDc": "시군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fcltyNm",
+                      "paramtrDc": "건축물명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rdnmadr",
+                      "paramtrDc": "위치",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "installAmt",
+                      "paramtrDc": "설치비(백만원)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "operateAmt",
+                      "paramtrDc": "연간운영비(백만원_년)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "storageAmt",
+                      "paramtrDc": "빗물저류조 용량(세제곱미터)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "rainusage",
+                      "paramtrDc": "빗물이용용도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "legalbasis",
+                      "paramtrDc": "법적근거",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "yearuseAmt",
+                      "paramtrDc": "연간 사용량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "januseAmt",
+                      "paramtrDc": "빗물사용량(1월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "febuseAmt",
+                      "paramtrDc": "빗물사용량(2월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "maruseAmt",
+                      "paramtrDc": "빗물사용량(3월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "apruseAmt",
+                      "paramtrDc": "빗물사용량(4월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "mayuseAmt",
+                      "paramtrDc": "빗물사용량(5월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "junuseAmt",
+                      "paramtrDc": "빗물사용량(6월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "juluseAmt",
+                      "paramtrDc": "빗물사용량(7월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "auguseAmt",
+                      "paramtrDc": "빗물사용량(8월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sepuseAmt",
+                      "paramtrDc": "빗물사용량(9월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "octuseAmt",
+                      "paramtrDc": "빗물사용량(10월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "novuseAmt",
+                      "paramtrDc": "빗물사용량(11월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "decuseAmt",
+                      "paramtrDc": "빗물사용량(12월)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15059969",
+  "title": "해양환경공단_해양환경측정망 근해 정점조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansNseaInfoService1/getOceansNseaInfo1",
+    "http://apis.data.go.kr/B553931/service/OceansNseaInfoService1"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [],
+  "attachment_files": []
+}

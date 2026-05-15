@@ -1,0 +1,27 @@
+{
+  "id": "15041772",
+  "title": "농촌진흥청_축산분뇨 자원화 업체",
+  "org_nm": "농촌진흥청",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(농사로) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.nongsaro.go.kr",
+  "external_portal_name": "농사로",
+  "data_go_kr_page": "https://www.data.go.kr/data/15041772/openapi.do",
+  "description": "축산분뇨를 효율적으로 처리하고 자원으로 활용할 수 있도록 돕는 통합 정보 서비스입니다. 자원화 업체의 업체명, 대표자, 주소, 자원화 구분 등 핵심 정보를 체계적으로 제공하여 분뇨 처리가 필요한 농가는 적합한 업체를 쉽게 찾고 원활하게 협의할 수 있습니다. 또한 퇴비, 액비 등 자원화 제품을 필요로 하는 농가는 제품의 종류와 특성, 구매 방법까지 사전에 확인할 수 있어 보다 합리적인 선택이 가능합니다. 이를 통해 분뇨 처리의 부담은 줄이고 자원 활용의 가치는 높이며, 친환경적이고 지속 가능한 농업 실현에 기여합니다. 농가와 업체를 ",
+  "matched_keywords": [
+    "분뇨"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "농축수산",
+  "view_cnt": 2589,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "농촌진흥청_축산분뇨 자원화 업체",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "이 데이터는 해양수산부 국립해양조사원에서 조위관측소, 해양관측소 및 해양과학기지 등을 통해 관측된 최신 해양 관측 데이터를 제공하기 위해 수집한 데이터 입니다. 관측소 코드, 관측일자, 시간 간격 값을 파라미터로 데이터를 조회할 수 있으며, 본 데이터의 주요 내용은 관측소명, 관측소 경도/위도 위치정보, 관측일시 및 조위, 수온, 염분, 기온, 기압, 풍향, 풍속, 유향, 유속 등의 해양 관측 데이터로 구성되어 있습니다. 본 데이터를 활용하여 연안 및 항만의 해양 안전관리를 위한 조류 예측, 해양재해 대응 계획 수립, 해상교통 및 어업활동 일정 조정, 연구기관의 조석 분석과 해양 환경 연구 등에 활용될 수 있습니다.",
+    "version": "1.0.0",
+    "title": "해양수산부 국립해양조사원_조위관측소 최신 관측데이터"
+  },
+  "host": "apis.data.go.kr/1192136/dtRecent",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/GetDTRecentApiService": {
+      "get": {
+        "responses": {
+          "3": {
+            "description": "데이터 없음"
+          },
+          "10": {
+            "description": "잘못된 요청 파라메터"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "obsvtrNm": {
+                              "type": "string",
+                              "description": "관측소명",
+                              "properties": {}
+                            },
+                            "lot": {
+                              "type": "number",
+                              "description": "관측소 경도",
+                              "properties": {}
+                            },
+                            "lat": {
+                              "type": "number",
+                              "description": "관측소 위도",
+                              "properties": {}
+                            },
+                            "obsrvnDt": {
+                              "type": "string",
+                              "description": "관측일시",
+                              "properties": {}
+                            },
+                            "wndrct": {
+                              "type": "number",
+                              "description": "풍향(deg)",
+                              "properties": {}
+                            },
+                            "wspd": {
+                              "type": "number",
+                              "description": "풍속(m/s)",
+                              "properties": {}
+                            },
+                            "maxMmntWspd": {
+                              "type": "number",
+                              "description": "최대순간풍속(m/s)",
+                              "properties": {}
+                            },
+                            "artmp": {
+                              "type": "number",
+                              "description": "기온(℃)",
+                              "properties": {}
+                            },
+                            "atmpr": {
+                              "type": "number",
+                              "description": "기압(hPa)",
+                              "properties": {}
+                            },
+                            "wtem": {
+                              "type": "number",
+                              "description": "수온(℃)",
+                              "properties": {}
+                            },
+                            "bscTdlvHgt": {
+                              "type": "number",
+                              "description": "조위(cm)",
+                              "properties": {}
+                            },
+                            "slntQty": {
+                              "type": "number",
+                              "description": "염분(psu)",
+                              "properties": {}
+                            },
+                            "crdir": {
+                              "type": "number",
+                              "description": "유향(deg)",
+                              "properties": {}
+                            },
+                            "crsp": {
+                              "type": "number",
+                              "description": "유속(m/s)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "응답 데이터 타입",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "integer",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "integer",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "integer",
+                      "description": "전체 응답 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조위관측소 최신 관측데이터 조회 API",
+        "description": "조위관측소, 해양과학기지 등에서 관측하는 최신 해양관측데이터(조위, 수온, 염분, 기온, 기압, 풍향, 풍속, 유향, 유속 등)를 제공하는 기능",
+        "operationId": "GetDTRecentApiService",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호 (기본값: 1)",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수 (기본값: 10, 최댓값: 300)",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "데이터 타입 (xml 또는 json)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "obsCode",
+          "description": "관측소 코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "reqDate",
+          "description": "요청일자 (yyyyMMdd)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "min",
+          "description": "시간 간격 (기본값: 1, 최댓값: 60)",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "include",
+          "description": "출력하고자 하는 항목명 (ex: lot, lat)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "exclude",
+          "description": "출력 제외하고자 하는 항목명 (ex: lot, lat)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "GetDTRecentApiService_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "obsvtrNm": {
+                      "type": "string",
+                      "description": "관측소명"
+                    },
+                    "lot": {
+                      "type": "number",
+                      "description": "관측소 경도"
+                    },
+                    "lat": {
+                      "type": "number",
+                      "description": "관측소 위도"
+                    },
+                    "obsrvnDt": {
+                      "type": "string",
+                      "description": "관측일시"
+                    },
+                    "wndrct": {
+                      "type": "number",
+                      "description": "풍향(deg)"
+                    },
+                    "wspd": {
+                      "type": "number",
+                      "description": "풍속(m/s)"
+                    },
+                    "maxMmntWspd": {
+                      "type": "number",
+                      "description": "최대순간풍속(m/s)"
+                    },
+                    "artmp": {
+                      "type": "number",
+                      "description": "기온(℃)"
+                    },
+                    "atmpr": {
+                      "type": "number",
+                      "description": "기압(hPa)"
+                    },
+                    "wtem": {
+                      "type": "number",
+                      "description": "수온(℃)"
+                    },
+                    "bscTdlvHgt": {
+                      "type": "number",
+                      "description": "조위(cm)"
+                    },
+                    "slntQty": {
+                      "type": "number",
+                      "description": "염분(psu)"
+                    },
+                    "crdir": {
+                      "type": "number",
+                      "description": "유향(deg)"
+                    },
+                    "crsp": {
+                      "type": "number",
+                      "description": "유속(m/s)"
+                    }
+                  }
+                }
+              }
+            },
+            "type": {
+              "type": "string",
+              "description": "응답 데이터 타입"
+            },
+            "pageNo": {
+              "type": "integer",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "integer",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "integer",
+              "description": "전체 응답 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.khoa.go.kr/oceandata/odmiapi/GetDTRecentApiService.do",
+      "oprtinNm": "조위관측소 최신 관측데이터 조회 API",
+      "oprtinDc": "조위관측소, 해양과학기지 등에서 관측하는 최신 해양관측데이터(조위, 수온, 염분, 기온, 기압, 풍향, 풍속, 유향, 유속 등)를 제공하는 기능",
+      "gwSvcNm": "GetDTRecentApiService",
+      "operationId": "GetDTRecentApiService",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호 (기본값: 1)",
+          "paramtrBassValue": "1",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수 (기본값: 10, 최댓값: 300)",
+          "paramtrBassValue": "10",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "type",
+          "paramtrDc": "데이터 타입 (xml 또는 json)",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "obsCode",
+          "paramtrDc": "관측소 코드",
+          "paramtrBassValue": "DT_0018",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "reqDate",
+          "paramtrDc": "요청일자 (yyyyMMdd)",
+          "paramtrBassValue": "20250809",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "min",
+          "paramtrDc": "시간 간격 (기본값: 1, 최댓값: 60)",
+          "paramtrBassValue": "60",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "include",
+          "paramtrDc": "출력하고자 하는 항목명 (ex: lot, lat)",
+          "paramtrBassValue": "lot, lat",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "exclude",
+          "paramtrDc": "출력 제외하고자 하는 항목명 (ex: lot, lat)",
+          "paramtrBassValue": "lot, lat",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "obsvtrNm",
+                      "paramtrDc": "관측소명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lot",
+                      "paramtrDc": "관측소 경도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lat",
+                      "paramtrDc": "관측소 위도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrvnDt",
+                      "paramtrDc": "관측일시",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wndrct",
+                      "paramtrDc": "풍향(deg)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wspd",
+                      "paramtrDc": "풍속(m/s)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "maxMmntWspd",
+                      "paramtrDc": "최대순간풍속(m/s)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "artmp",
+                      "paramtrDc": "기온(℃)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "atmpr",
+                      "paramtrDc": "기압(hPa)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtem",
+                      "paramtrDc": "수온(℃)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "bscTdlvHgt",
+                      "paramtrDc": "조위(cm)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "slntQty",
+                      "paramtrDc": "염분(psu)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "crdir",
+                      "paramtrDc": "유향(deg)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "crsp",
+                      "paramtrDc": "유속(m/s)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "type",
+              "paramtrDc": "응답 데이터 타입",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 응답 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15059460",
+  "title": "기후에너지환경부 국립환경과학원_토지계 정보제공서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/LandService/getLandInfo",
+    "http://apis.data.go.kr/1480523/LandService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "토지계 수질오염원 정보를 제공한다."
+  ],
+  "attachment_files": []
+}

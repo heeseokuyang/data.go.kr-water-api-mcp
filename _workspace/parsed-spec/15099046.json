@@ -1,0 +1,298 @@
+{
+  "id": "15099046",
+  "title": "한국수자원공사_하수처리장 일일 수질",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099046/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/sewerage/waterQuality/day/daylist",
+    "http://apis.data.go.kr/B500001/sewerage/waterQuality"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "96",
+    "키워드": "하수도 수질,일일수질,하수도 수질현황,방류수,수질현황,수질정보",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_하수처리장 일일 수질_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "한국수자원공사에서 위탁 운영중인 하수처리장의 유입수 및 방류수의 일일 수질 조회 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "검색시작일자",
+          "name": "stDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2019-09-01",
+          "desc": "검색시작 년월일"
+        },
+        {
+          "ko": "검색종료일자",
+          "name": "edDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2019-09-30",
+          "desc": "검색종료 년월일"
+        },
+        {
+          "ko": "하수처리시설코드",
+          "name": "loccd",
+          "size": "5",
+          "required": "optional",
+          "sample": "90002",
+          "desc": "&#039;하수처리시설 정보 조회 서비스&#039; 참조"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "하수처리시설코드",
+          "name": "loccd",
+          "size": "5",
+          "required": "optional",
+          "sample": "90002",
+          "desc": "하수처리시설코드"
+        },
+        {
+          "ko": "하수처리시설명",
+          "name": "locnm",
+          "size": "50",
+          "required": "optional",
+          "sample": "능곡하수처리시설",
+          "desc": "하수처리시설명"
+        },
+        {
+          "ko": "수질등록일자",
+          "name": "wqdt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2019-09-01",
+          "desc": "수질등록일자"
+        },
+        {
+          "ko": "날씨",
+          "name": "weather",
+          "size": "20",
+          "required": "optional",
+          "sample": "맑음",
+          "desc": "날씨"
+        },
+        {
+          "ko": "기온(℃)",
+          "name": "temper",
+          "size": "20",
+          "required": "optional",
+          "sample": "23.7",
+          "desc": "기온(℃)"
+        },
+        {
+          "ko": "수온(℃)",
+          "name": "wtemper",
+          "size": "20",
+          "required": "optional",
+          "sample": "27.5",
+          "desc": "수온(℃)"
+        },
+        {
+          "ko": "유입수BOD(mg/L)",
+          "name": "uBod",
+          "size": "14",
+          "required": "optional",
+          "sample": "241.8",
+          "desc": "유입수BOD(mg/L)"
+        },
+        {
+          "ko": "유입수COD(mg/L)",
+          "name": "uCod",
+          "size": "14",
+          "required": "optional",
+          "sample": "80.0",
+          "desc": "유입수COD(mg/L)"
+        },
+        {
+          "ko": "유입수SS(mg/L)",
+          "name": "uSs",
+          "size": "14",
+          "required": "optional",
+          "sample": "165.0",
+          "desc": "유입수SS(mg/L)"
+        },
+        {
+          "ko": "유입수TN(mg/L)",
+          "name": "uTn",
+          "size": "16",
+          "required": "optional",
+          "sample": "20.501",
+          "desc": "유입수TN(mg/L)"
+        },
+        {
+          "ko": "유입수TP(mg/L)",
+          "name": "uTp",
+          "size": "16",
+          "required": "optional",
+          "sample": "3.997",
+          "desc": "유입수TP(mg/L)"
+        },
+        {
+          "ko": "유입수대장균수(개/ml)",
+          "name": "uBac",
+          "size": "12",
+          "required": "optional",
+          "sample": "198,000",
+          "desc": "유입수대장균수(개/ml)"
+        },
+        {
+          "ko": "유입량(m3/d)",
+          "name": "uVal",
+          "size": "12",
+          "required": "optional",
+          "sample": "4,508",
+          "desc": "유입량(㎥/d)"
+        },
+        {
+          "ko": "방류수BOD(mg/L)",
+          "name": "bBod",
+          "size": "14",
+          "required": "optional",
+          "sample": "5.2",
+          "desc": "방류수BOD(mg/L)"
+        },
+        {
+          "ko": "방류수COD(mg/L)",
+          "name": "bCod",
+          "size": "14",
+          "required": "optional",
+          "sample": "12.6",
+          "desc": "방류수COD(mg/L)"
+        },
+        {
+          "ko": "방류수SS(mg/L)",
+          "name": "bSs",
+          "size": "14",
+          "required": "optional",
+          "sample": "2.9",
+          "desc": "방류수SS(mg/L)"
+        },
+        {
+          "ko": "방류수TN(mg/L)",
+          "name": "bTn",
+          "size": "16",
+          "required": "optional",
+          "sample": "1.034",
+          "desc": "방류수TN(mg/L)"
+        },
+        {
+          "ko": "방류수TP(mg/L)",
+          "name": "bTp",
+          "size": "16",
+          "required": "optional",
+          "sample": "0.581",
+          "desc": "방류수TP(mg/L)"
+        },
+        {
+          "ko": "방류수대장균수(개/ml)",
+          "name": "bBac",
+          "size": "12",
+          "required": "optional",
+          "sample": "290",
+          "desc": "방류수대장균수(개/ml)"
+        },
+        {
+          "ko": "방류량(m3/d)",
+          "name": "bVal",
+          "size": "12",
+          "required": "optional",
+          "sample": "4,012",
+          "desc": "방류량(㎥/d)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "15057067",
+  "title": "경기도_민방위 급수시설 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057067/openapi.do",
+  "description": "이 데이터는 상수도 공급이 중단되는 비상상황에서 생활용수를 제공하기 위한 민방위 급수시설의 인허가 현황을 수록하고 있으며, 시군별로 정리된 급수시설의 위치와 행정적 상태 정보를 포함합니다. 주요 항목으로는 급수시설명(BIZPLC_NM), 인허가일자(LICENSG_DE), 폐업일자(CLSBIZ_DE), 소재지도로명주소(REFINE_ROADNM_ADDR), 위도·경도좌표(REFINE_WGS84_LAT, REFINE_WGS84_LOGT), 시설구분명(FACLT_DIV_NM), 비상시설위치(EMRGNC_FACLT_LOC), 시설명건물명정보",
+  "matched_keywords": [
+    "상수도",
+    "용수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "재난안전",
+  "view_cnt": 3535,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_민방위 급수시설 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

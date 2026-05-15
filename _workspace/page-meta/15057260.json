@@ -1,0 +1,16 @@
+{
+  "id": "15057260",
+  "title": "기상청_지상기상월보 조회서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1360000/SfcMtlyInfoService/getNote",
+    "http://apis.data.go.kr/1360000/SfcMtlyInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "지상관측자료의 내용, 산출방법 등 월값 에 대한 일러두기 정보를 조회하는 기능"
+  ],
+  "attachment_files": []
+}

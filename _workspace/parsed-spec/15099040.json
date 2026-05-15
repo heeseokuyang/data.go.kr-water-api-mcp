@@ -1,0 +1,170 @@
+{
+  "id": "15099040",
+  "title": "한국수자원공사_하수 처리장 폐기물",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099040/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/sewerage/sludge/seweragesludgelist",
+    "http://apis.data.go.kr/B500001/sewerage/sludge"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "36",
+    "키워드": "하수도 처리시설,탈수슬러지,협잡물,폐기물데이터,폐기물발생,처리결과",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_하수 처리장 폐기물_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "한국수자원공사에서 운영정인 하수처리장의 월별 탈수슬러지 처리량 정보를 조회하는 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "검색시작일자",
+          "name": "stDt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019-09",
+          "desc": "검색시작 년월"
+        },
+        {
+          "ko": "검색종료일자",
+          "name": "edDt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019-12",
+          "desc": "검색종료 년월"
+        },
+        {
+          "ko": "하수처리시설코드",
+          "name": "loccd",
+          "size": "5",
+          "required": "optional",
+          "sample": "60001",
+          "desc": "장항하수처리시설(하수도수질정보_하수도 처리시설 정보 조회 서비스 참조)"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "5",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml : xml 타입 출력(기본), json : json 타입출력"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "4",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "하수처리시설코드",
+          "name": "loccd",
+          "size": "5",
+          "required": "optional",
+          "sample": "60001",
+          "desc": "하수도처리시설코드"
+        },
+        {
+          "ko": "하수처리시설명",
+          "name": "locnm",
+          "size": "50",
+          "required": "optional",
+          "sample": "장항하수처리시설",
+          "desc": "하수도처리시설명"
+        },
+        {
+          "ko": "처리일자",
+          "name": "prodt",
+          "size": "7",
+          "required": "optional",
+          "sample": "2019-09",
+          "desc": "처리일자"
+        },
+        {
+          "ko": "탈수슬러지처리량(Kg)",
+          "name": "dslaAmount",
+          "size": "20",
+          "required": "optional",
+          "sample": "108,307",
+          "desc": "탈수슬러지처리량(Kg)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

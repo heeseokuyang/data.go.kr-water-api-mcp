@@ -1,0 +1,16 @@
+{
+  "id": "15089952",
+  "title": "한국수자원공사_상수도시설정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/fcltySvc/getItkFclty",
+    "http://apis.data.go.kr/B500001/fcltySvc"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "수도사업자가 운영 중인 상수도 취수시설에 대한 수계, 수원, 시설용량 등의 기본정보를 제공하는 서비스"
+  ],
+  "attachment_files": []
+}

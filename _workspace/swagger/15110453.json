@@ -1,0 +1,206 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "입력 파라미터를 통해 대구광역시_서구_대기 수질 환경 오염 배출 사업장 현황에 대한 상호 명, 주소, 업종 항목 정보를 제공합니다.\n본 데이터는 대구광역시 서구 관내 대기 및 수질 관련 오염물질을 배출하는 사업장의 명칭, 주소, 업종 정보를 포함한 현황자료이다. 병원, 주유소, 세차장, 섬유가공업, 절삭가공업, 자동차수리업 등 환경영향이 우려되는 다양한 업종이 수록되어 있으며, 각 사업장은 환경 관련 법령에 따라 관리 및 점검 대상이 될 수 있다. 해당 자료는 환경정책 수립, 오염원 사전 예방, 배출원 관리 등 행정업무의 기반자료로 활용되며, 지역 환경에 대한 이해 증진과 민원 대응, 공공정보 공개에 이바지한다. 환경정보 접근성을 높이기 위한 기초자료로서 민간 활용도 가능하다.",
+    "version": "1.0.0",
+    "title": "대구광역시 서구_대기 수질 환경오염배출사업장 현황"
+  },
+  "host": "apis.data.go.kr/3430000/pollutionDischargePlantService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getPollutionDischargePlant": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "$ref": "#/definitions/oper-1-header"
+                },
+                "body": {
+                  "$ref": "#/definitions/oper-1-body"
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "대구광역시 서구_대기   수질 환경오염배출사업장   현황 데이터 조회",
+        "description": "대구광역시 서구_대기 수질 환경오염배출사업장 현황 데이터의 상호 명,   주소, 업종 항목을 조회",
+        "operationId": "getPollutionDischargePlant",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "MTLTY_NM",
+          "description": "대기 수질 환경오염배출사업장 현황의 상호 명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "oper-1-header": {
+      "type": "object",
+      "properties": {
+        "resultCode": {
+          "type": "string",
+          "description": "결과코드"
+        },
+        "resultMsg": {
+          "type": "string",
+          "description": "결과메세지"
+        }
+      }
+    },
+    "oper-1-body": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "$ref": "#/definitions/oper-1-items"
+        },
+        "pageNo": {
+          "type": "integer",
+          "description": "페이지번호"
+        },
+        "numOfRows": {
+          "type": "integer",
+          "description": "한 페이지 결과 수"
+        },
+        "totalCount": {
+          "type": "integer",
+          "description": "전체 결과 수"
+        }
+      }
+    },
+    "oper-1-items": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "$ref": "#/definitions/oper-1-item"
+        }
+      }
+    },
+    "oper-1-item": {
+      "type": "object",
+      "properties": {
+        "MTLTY_NM": {
+          "type": "string",
+          "description": "대기 수질 환경오염배출사업장 현황의 상호 명"
+        },
+        "ADRES": {
+          "type": "string",
+          "description": "대기 수질 환경오염배출사업장 현황의 주소"
+        },
+        "INDUTY": {
+          "type": "string",
+          "description": "대기 수질 환경오염배출사업장 현황의 업종"
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://152.99.22.231/open/api/POST_000000000000026/DATASET_000000000000026/EXPORT_000000000000122/getData.do",
+      "oprtinNm": "대구광역시 서구_대기   수질 환경오염배출사업장   현황 데이터 조회",
+      "oprtinDc": "대구광역시 서구_대기 수질 환경오염배출사업장 현황 데이터의 상호 명,   주소, 업종 항목을 조회",
+      "gwSvcNm": "getPollutionDischargePlant",
+      "operationId": "getPollutionDischargePlant",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "integer",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "integer",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "MTLTY_NM",
+          "paramtrDc": "대기 수질 환경오염배출사업장 현황의 상호 명",
+          "paramtrBassValue": "대구의료원",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "oprtinNo": 1
+    }
+  ]
+}

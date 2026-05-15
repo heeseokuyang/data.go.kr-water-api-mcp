@@ -1,0 +1,210 @@
+{
+  "id": "15059060",
+  "title": "기상청_레이더자료(경량화) 조회서비스",
+  "org_nm": "기상청",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15059060/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1360000/WthrRadarInfoService/getCompCappiQcdAll",
+    "http://apis.data.go.kr/1360000/WthrRadarInfoService"
+  ],
+  "meta": {
+    "분류체계": "과학기술 - 과학기술연구",
+    "제공기관": "기상청",
+    "관리부서명": "국가기후데이터센터",
+    "관리부서 전화번호": "var telNo = \"0424817480\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "224",
+    "키워드": "기상청 레이더,합성장 한반도,지점별 QCD 한반도,강수,에코",
+    "등록일": "2019-12-27",
+    "수정일": "2025-09-17",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "제3자 권리 포함 : 저작권 표시 공공저작물 : 출처표시 (제 1유형)",
+    "참고문서": "기상청17_레이더자료_경량화_조회서비스_오픈API활용가이드(241128).zip"
+  },
+  "operations": [
+    {
+      "name": "기상청에서 운영하는 레이더 합성장 데이터를 조회하는 기능",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "4",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "응답자료형식",
+          "name": "dataType",
+          "size": "4",
+          "required": "optional",
+          "sample": "XML",
+          "desc": "요청자료형식(XML/JSON)Default: XML"
+        },
+        {
+          "ko": "관측시간",
+          "name": "dateTime",
+          "size": "12",
+          "required": "required",
+          "sample": "201911120300",
+          "desc": "자료 시간 간격 : 5분 YYYYMMDDHH24MI(최근 2일까지 조회가능)"
+        },
+        {
+          "ko": "합성 타입",
+          "name": "compType",
+          "size": "4",
+          "required": "required",
+          "sample": "CPP",
+          "desc": "CPP, PPI, CMX, HSP (활용가이드 하단 첨부 참조)"
+        },
+        {
+          "ko": "자료구분코드",
+          "name": "dataTypeCd",
+          "size": "3",
+          "required": "required",
+          "sample": "CZ",
+          "desc": "CZ, RN(활용가이드 하단 첨부 참조)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "데이터 타입",
+          "name": "dataType",
+          "size": "4",
+          "required": "required",
+          "sample": "XML",
+          "desc": "응답자료형식 (XML/JSON)"
+        },
+        {
+          "ko": "관측시간",
+          "name": "dateTime",
+          "size": "12",
+          "required": "required",
+          "sample": "201911120300",
+          "desc": "자료 시간 간격 : 5분 YYYYMMDDHH24MI"
+        },
+        {
+          "ko": "격자크기",
+          "name": "gridKm",
+          "size": "4",
+          "required": "required",
+          "sample": "0.5",
+          "desc": "격자크기"
+        },
+        {
+          "ko": "X 좌표 개수",
+          "name": "xdim",
+          "size": "4",
+          "required": "required",
+          "sample": "1274",
+          "desc": "X 좌표 개수"
+        },
+        {
+          "ko": "Y 좌표 개수",
+          "name": "ydim",
+          "size": "4",
+          "required": "required",
+          "sample": "1583",
+          "desc": "Y 좌표 개수"
+        },
+        {
+          "ko": "X 좌표 기준점",
+          "name": "x0",
+          "size": "10",
+          "required": "required",
+          "sample": "248.0",
+          "desc": "X 좌표 기준점(활용가이드 하단첨부 참조)"
+        },
+        {
+          "ko": "Y 좌표 기준점",
+          "name": "y0",
+          "size": "10",
+          "required": "required",
+          "sample": "1326.0",
+          "desc": "Y 좌표 기준점(활용가이드 하단첨부 참조)"
+        },
+        {
+          "ko": "단위",
+          "name": "unit",
+          "size": "4",
+          "required": "required",
+          "sample": "dBZ",
+          "desc": "단위"
+        },
+        {
+          "ko": "값",
+          "name": "value",
+          "size": "2",
+          "required": "required",
+          "sample": "18",
+          "desc": "값"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

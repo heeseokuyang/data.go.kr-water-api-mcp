@@ -1,0 +1,170 @@
+{
+  "id": "15078761",
+  "title": "충청북도_수질측정망 운영결과",
+  "org_nm": "충청북도",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15078761/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/waterMesOperaService/getWaterMesOpera",
+    "http://apis.data.go.kr/6430000/waterMesOperaService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "충청북도",
+    "관리부서명": "AI전략과",
+    "관리부서 전화번호": "var telNo = \"0432208493\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON",
+    "활용신청": "34",
+    "키워드": "수질,수질측정,수질측정망,하천환경,수질정보",
+    "등록일": "2021-04-06",
+    "수정일": "2025-12-10",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "250.오픈API활용가이드_[충청북도_수질측정망 운영결과(2019)]_v1.0.docx"
+  },
+  "operations": [
+    {
+      "name": "충청북도내 하천 수질측정망의 지점 명, 물 온도, 구분, 측정 결과 변수를 구분으로 한 운영결과 데이터 조회",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키 (URL Encode)",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "지점 명",
+          "name": "SPOT_NM",
+          "size": "4",
+          "required": "optional",
+          "sample": "가대천",
+          "desc": "지점 명"
+        },
+        {
+          "ko": "물 온도",
+          "name": "WATER_TP",
+          "size": "8",
+          "required": "optional",
+          "sample": "15.4",
+          "desc": "물 온도"
+        },
+        {
+          "ko": "구분",
+          "name": "SE",
+          "size": "23",
+          "required": "optional",
+          "sample": "pH",
+          "desc": "구분"
+        },
+        {
+          "ko": "측정 결과",
+          "name": "MESURE_RESULT",
+          "size": "8",
+          "required": "optional",
+          "sample": "8.0",
+          "desc": "측정 결과"
+        }
+      ],
+      "response": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalRows",
+          "size": "8",
+          "required": "optional",
+          "sample": "595",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "결과메세지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메세지"
+        },
+        {
+          "ko": "지점 명",
+          "name": "SPOT_NM",
+          "size": "4",
+          "required": "optional",
+          "sample": "가대천",
+          "desc": "지점 명"
+        },
+        {
+          "ko": "물 온도",
+          "name": "WATER_TP",
+          "size": "8",
+          "required": "optional",
+          "sample": "15.4",
+          "desc": "물 온도"
+        },
+        {
+          "ko": "구분",
+          "name": "SE",
+          "size": "23",
+          "required": "optional",
+          "sample": "pH",
+          "desc": "구분"
+        },
+        {
+          "ko": "측정 결과",
+          "name": "MESURE_RESULT",
+          "size": "8",
+          "required": "optional",
+          "sample": "8.0",
+          "desc": "측정 결과"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

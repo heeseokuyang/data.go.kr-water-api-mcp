@@ -1,0 +1,534 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "이 데이터는 해양수산부 국립해양조사원에서 조위관측소를 통해 실측된 조위 및 예측 조위 정보를 제공하기 위해 수집한 데이터입니다.  \n관측소 코드, 관측일자 등 값을 파라미터로 데이터를 조회할 수 있으며, 본 데이터의 주요 내용은 관측소명, 관측일시, 관측소의 위도/경도 위치정보 및 실측 조위와 예측된 조위 값 정보로 구성되어 있습니다.\n본 데이터는 연안 및 항만의 해양 안전관리를 위한 조류 예측, 해양재해 대응 계획 수립, 해상교통 및 어업활동 일정 조정, 연구기관의 조석 분석과 해양환경 연구 등에 활용될 수 있습니다.",
+    "version": "1.0.0",
+    "title": "해양수산부 국립해양조사원_조위관측소 실측·예측 조위 조회"
+  },
+  "host": "apis.data.go.kr/1192136/surveyTideLevel",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/GetSurveyTideLevelApiService": {
+      "get": {
+        "responses": {
+          "3": {
+            "description": "데이터없음 에러"
+          },
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "정보 목록",
+                      "properties": {
+                        "item": {
+                          "type": "array",
+                          "description": "item",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "tdlvHgt": {
+                                "type": "number",
+                                "description": "예측조위",
+                                "properties": {}
+                              },
+                              "obsvtrNm": {
+                                "type": "string",
+                                "description": "관측소",
+                                "properties": {}
+                              },
+                              "lat": {
+                                "type": "number",
+                                "description": "위도",
+                                "properties": {}
+                              },
+                              "lot": {
+                                "type": "number",
+                                "description": "경도",
+                                "properties": {}
+                              },
+                              "obsrvnDt": {
+                                "type": "string",
+                                "description": "관측일시",
+                                "properties": {}
+                              },
+                              "bscTdlvHgt": {
+                                "type": "number",
+                                "description": "실측조위",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "integer",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "integer",
+                      "description": "한 페이지당 데이터 갯수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "integer",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "데이터 타입",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조위관측소 실측·예측 조위",
+        "description": "국립해양조사원에서 구축 및 운영 중인 국가해양관측망의 조위관측소에서 관측한 실시간 관측자료(실측·예측 조위) 정보 제공 서비스",
+        "operationId": "GetSurveyTideLevelApiService",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 발급받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "json/xml 중 택 1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "obsCode",
+          "description": "관측소코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "reqDate",
+          "description": "조위관측일 기본값: 현재일시",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "min",
+          "description": "출력되는 시간 간격기본값: 1",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호 기본값: 1",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지당 데이터 개수 기본값: 10, 최대값: 300",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "include",
+          "description": "출력하고자 하는 항목명 (ex lat,lot)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "exclude",
+          "description": "출력 제외하고자하는 항목명 (ex lat,lot)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "GetSurveyTideLevelApiService_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "정보 목록",
+              "properties": {
+                "item": {
+                  "type": "array",
+                  "description": "item",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "tdlvHgt": {
+                        "type": "number",
+                        "description": "예측조위"
+                      },
+                      "obsvtrNm": {
+                        "type": "string",
+                        "description": "관측소"
+                      },
+                      "lat": {
+                        "type": "number",
+                        "description": "위도"
+                      },
+                      "lot": {
+                        "type": "number",
+                        "description": "경도"
+                      },
+                      "obsrvnDt": {
+                        "type": "string",
+                        "description": "관측일시"
+                      },
+                      "bscTdlvHgt": {
+                        "type": "number",
+                        "description": "실측조위"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "integer",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "integer",
+              "description": "한 페이지당 데이터 갯수"
+            },
+            "totalCount": {
+              "type": "integer",
+              "description": "응답 결과 수"
+            },
+            "type": {
+              "type": "string",
+              "description": "데이터 타입"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.khoa.go.kr/oceandata/odmiapi/GetSurveyTideLevelApiService.do",
+      "oprtinNm": "조위관측소 실측·예측 조위",
+      "oprtinDc": "국립해양조사원에서 구축 및 운영 중인 국가해양관측망의 조위관측소에서 관측한 실시간 관측자료(실측·예측 조위) 정보 제공 서비스",
+      "gwSvcNm": "GetSurveyTideLevelApiService",
+      "operationId": "GetSurveyTideLevelApiService",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 발급받은 인증키",
+          "paramtrBassValue": "인증키(URLEncode)",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "type",
+          "paramtrDc": "json/xml 중 택 1",
+          "paramtrBassValue": "json",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "obsCode",
+          "paramtrDc": "관측소코드",
+          "paramtrBassValue": "DT_0001",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "reqDate",
+          "paramtrDc": "조위관측일 기본값: 현재일시",
+          "paramtrBassValue": "20241022",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "min",
+          "paramtrDc": "출력되는 시간 간격기본값: 1",
+          "paramtrBassValue": "60",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지 번호 기본값: 1",
+          "paramtrBassValue": "1",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지당 데이터 개수 기본값: 10, 최대값: 300",
+          "paramtrBassValue": "10",
+          "paramtrTy": "integer",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "include",
+          "paramtrDc": "출력하고자 하는 항목명 (ex lat,lot)",
+          "paramtrBassValue": "",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "exclude",
+          "paramtrDc": "출력 제외하고자하는 항목명 (ex lat,lot)",
+          "paramtrBassValue": "",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "응답 메시지 코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "응답 메시지 내용",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "정보 목록",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "옵션",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "Y",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "tdlvHgt",
+                      "paramtrDc": "예측조위",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsvtrNm",
+                      "paramtrDc": "관측소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lat",
+                      "paramtrDc": "위도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "lot",
+                      "paramtrDc": "경도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrvnDt",
+                      "paramtrDc": "관측일시",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "bscTdlvHgt",
+                      "paramtrDc": "실측조위",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지당 데이터 갯수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "응답 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "integer",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "type",
+              "paramtrDc": "데이터 타입",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

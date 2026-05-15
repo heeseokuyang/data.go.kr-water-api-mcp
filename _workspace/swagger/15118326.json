@@ -1,0 +1,615 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국서부발전 발전소 배출 수질 정보 API 입니다. 한국서부발전 발전소 배출 수질정보 데이터는 발전소 운영 과정에서 사용된 냉각수과 공정수 등이 외부로 방류될 때의 수질 특성을 기록한 환경관리 자료입니다. 이 데이터에는 연도,사업소,방류량(톤),pH,COD기준(㎎/ℓ),COD평균(㎎/ℓ),SS기준(㎎/ℓ),SS평균(㎎/ℓ),광유 기준(㎎/ℓ),광유 평균(㎎/ℓ),T-N기준(㎎/ℓ),T-N평균(㎎/ℓ),T-P기준(㎎/ℓ),T-P평균(㎎/ℓ) 등이 포함됩니다. 측정결과를 통해 법적 배출 기준 준수 여부를 확인하고, 환경오염 방지 설비의 성능을 평가할 수 있습니다.\n\n- pH : 수소이온농도\n- COD: 화학적산소요구량\n- SS: 부유물질량\n- T-N : 총질소\n- T-P : 총인",
+    "version": "1.0.0",
+    "title": "한국서부발전(주)_발전소 배출 수질"
+  },
+  "host": "apis.data.go.kr/B552522/tms/effluentWaterQuality",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getEffluentWaterQuality": {
+      "get": {
+        "responses": {
+          "97": {
+            "description": "CLIENT_ERROR"
+          },
+          "99": {
+            "description": "UNKNOWN_ERROR"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "아이템 리스트",
+                      "properties": {
+                        "item": {
+                          "type": "array",
+                          "description": "아이템",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "date": {
+                                "type": "string",
+                                "description": "일자",
+                                "properties": {}
+                              },
+                              "flx": {
+                                "type": "string",
+                                "description": "방류량(톤)",
+                                "properties": {}
+                              },
+                              "ph": {
+                                "type": "string",
+                                "description": "수소이온농도",
+                                "properties": {}
+                              },
+                              "codBase": {
+                                "type": "string",
+                                "description": "화학적산소요구량기준",
+                                "properties": {}
+                              },
+                              "cod": {
+                                "type": "string",
+                                "description": "화학적산소요구량",
+                                "properties": {}
+                              },
+                              "ssBase": {
+                                "type": "string",
+                                "description": "부유물질량기준",
+                                "properties": {}
+                              },
+                              "ss": {
+                                "type": "string",
+                                "description": "부유물질량",
+                                "properties": {}
+                              },
+                              "tnBase": {
+                                "type": "string",
+                                "description": "총질소기준",
+                                "properties": {}
+                              },
+                              "tn": {
+                                "type": "string",
+                                "description": "총질소",
+                                "properties": {}
+                              },
+                              "tpBase": {
+                                "type": "string",
+                                "description": "총인기준",
+                                "properties": {}
+                              },
+                              "tp": {
+                                "type": "string",
+                                "description": "총인",
+                                "properties": {}
+                              },
+                              "unit": {
+                                "type": "string",
+                                "description": "단위",
+                                "properties": {}
+                              },
+                              "genNm": {
+                                "type": "string",
+                                "description": "발전소명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "페이지당 건수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "총 건수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "NORMAL_CODE"
+          },
+          "01": {
+            "description": "APPLICATION_ERROR"
+          },
+          "03": {
+            "description": "NODATA_ERROR"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "getEffluentWaterQuality",
+        "description": "태안발전소 배출 수질",
+        "operationId": "getEffluentWaterQuality",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "startDate",
+          "description": "조회시작일자(mode=daily 면 YYYYMMDD, 없으면 YYYYMM)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "endDate",
+          "description": "조회종료일자(mode=daily 면 YYYYMMDD, 없으면 YYYYMM)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genNm",
+          "description": "발전소명(ta=태안, gs=군산)",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "mode",
+          "description": "일검색=daily, 월검색=monthly",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getEffluentWaterQuality_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "아이템 리스트",
+              "properties": {
+                "item": {
+                  "type": "array",
+                  "description": "아이템",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "description": "일자"
+                      },
+                      "flx": {
+                        "type": "string",
+                        "description": "방류량(톤)"
+                      },
+                      "ph": {
+                        "type": "string",
+                        "description": "수소이온농도"
+                      },
+                      "codBase": {
+                        "type": "string",
+                        "description": "화학적산소요구량기준"
+                      },
+                      "cod": {
+                        "type": "string",
+                        "description": "화학적산소요구량"
+                      },
+                      "ssBase": {
+                        "type": "string",
+                        "description": "부유물질량기준"
+                      },
+                      "ss": {
+                        "type": "string",
+                        "description": "부유물질량"
+                      },
+                      "tnBase": {
+                        "type": "string",
+                        "description": "총질소기준"
+                      },
+                      "tn": {
+                        "type": "string",
+                        "description": "총질소"
+                      },
+                      "tpBase": {
+                        "type": "string",
+                        "description": "총인기준"
+                      },
+                      "tp": {
+                        "type": "string",
+                        "description": "총인"
+                      },
+                      "unit": {
+                        "type": "string",
+                        "description": "단위"
+                      },
+                      "genNm": {
+                        "type": "string",
+                        "description": "발전소명"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "페이지당 건수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "총 건수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://121.142.167.156:443/api/tms/effluentWaterQuality",
+      "oprtinNm": "getEffluentWaterQuality",
+      "oprtinDc": "태안발전소 배출 수질",
+      "gwSvcNm": "getEffluentWaterQuality",
+      "operationId": "getEffluentWaterQuality",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "startDate",
+          "paramtrDc": "조회시작일자(mode=daily 면 YYYYMMDD, 없으면 YYYYMM)",
+          "paramtrBassValue": "202301",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "endDate",
+          "paramtrDc": "조회종료일자(mode=daily 면 YYYYMMDD, 없으면 YYYYMM)",
+          "paramtrBassValue": "202301",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "genNm",
+          "paramtrDc": "발전소명(ta=태안, gs=군산)",
+          "paramtrBassValue": "ta",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "mode",
+          "paramtrDc": "일검색=daily, 월검색=monthly",
+          "paramtrBassValue": "monthly",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메시지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "아이템 리스트",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "아이템",
+                  "arrayYn": "Y",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "옵션",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "date",
+                      "paramtrDc": "일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "flx",
+                      "paramtrDc": "방류량(톤)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ph",
+                      "paramtrDc": "수소이온농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "codBase",
+                      "paramtrDc": "화학적산소요구량기준",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cod",
+                      "paramtrDc": "화학적산소요구량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ssBase",
+                      "paramtrDc": "부유물질량기준",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ss",
+                      "paramtrDc": "부유물질량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tnBase",
+                      "paramtrDc": "총질소기준",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tn",
+                      "paramtrDc": "총질소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tpBase",
+                      "paramtrDc": "총인기준",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tp",
+                      "paramtrDc": "총인",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "unit",
+                      "paramtrDc": "단위",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "genNm",
+                      "paramtrDc": "발전소명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "페이지당 건수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "총 건수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

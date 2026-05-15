@@ -1,0 +1,242 @@
+{
+  "id": "15098385",
+  "title": "세종특별자치시_세종특별자치시 배수펌프장 시설 현황 조회 서비스",
+  "org_nm": "세종특별자치시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15098385/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjDrainPump/sj_00000400",
+    "http://apis.data.go.kr/5690000/sjDrainPump"
+  ],
+  "meta": {
+    "분류체계": "일반공공행정 - 정부자원관리",
+    "제공기관": "세종특별자치시",
+    "관리부서명": "인공지능디지털담당관",
+    "관리부서 전화번호": "var telNo = \"0443002453\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "17",
+    "키워드": "배수펌프장,유수지,변압기",
+    "등록일": "2022-01-19",
+    "수정일": "2022-02-14",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 심의승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "[세종특별자치시]배수펌프장 시설 현황 공공데이터 오픈API 활용가이드_40.docx"
+  },
+  "operations": [
+    {
+      "name": "세종특별자치시 배수펌프장 시설 현황을 조회 합니다.",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageIndex",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "pageUnit",
+          "size": "4",
+          "required": "optional",
+          "sample": "20",
+          "desc": "한 페이지 결과 수 기본20건"
+        },
+        {
+          "ko": "자료형태",
+          "name": "dataTy",
+          "size": "5",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "자료형태 : xml,json,excel/ 기본값 json"
+        },
+        {
+          "ko": "검색조건",
+          "name": "searchCondition",
+          "size": "20",
+          "required": "optional",
+          "sample": "kepco_Mthd",
+          "desc": "값이 없는 경우 모든조건"
+        },
+        {
+          "ko": "검색어",
+          "name": "searchKeyword",
+          "size": "50",
+          "required": "optional",
+          "sample": "2회선로",
+          "desc": "값이 없는 경우 검색안함"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "4",
+          "required": "optional",
+          "sample": "0",
+          "desc": "성공"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "100",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "성공"
+        },
+        {
+          "ko": "전체건수",
+          "name": "totalCount",
+          "size": "10",
+          "required": "optional",
+          "sample": "6",
+          "desc": "전체건수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageIndex",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "pageUnit",
+          "size": "4",
+          "required": "optional",
+          "sample": "20",
+          "desc": "한 페이지 결과 수 기본20건"
+        },
+        {
+          "ko": "검색조건",
+          "name": "searchCondition",
+          "size": "20",
+          "required": "optional",
+          "sample": "kepco_Mthd",
+          "desc": "값이 없는 경우 모든 조건"
+        },
+        {
+          "ko": "검색어",
+          "name": "searchKeyword",
+          "size": "50",
+          "required": "optional",
+          "sample": "2회선로",
+          "desc": "값이 없는 경우 검색 안함"
+        },
+        {
+          "ko": "배수펌프장 명칭",
+          "name": "Nm",
+          "size": "30",
+          "required": "optional",
+          "sample": "남리 배수펌프장",
+          "desc": "배수펌프장 명칭"
+        },
+        {
+          "ko": "배수펌프장 위치 도로명주소정보",
+          "name": "roadNmAddr",
+          "size": "300",
+          "required": "optional",
+          "sample": "세종특별자치시 조치원읍 배수장길 8",
+          "desc": "배수펌프장 위치 도로명주소정보"
+        },
+        {
+          "ko": "배수펌프장 설치년도",
+          "name": "instlYear",
+          "size": "10",
+          "required": "optional",
+          "sample": "1997",
+          "desc": "배수펌프장 설치년도"
+        },
+        {
+          "ko": "배수펌프장 설치 목적",
+          "name": "purps",
+          "size": "150",
+          "required": "optional",
+          "sample": "조치원읍 남리 외 6개 마을 침수방지",
+          "desc": "배수펌프장 설치 목적"
+        },
+        {
+          "ko": "배수펌프장 유수지용량",
+          "name": "rtdbsnCpcty",
+          "size": "10",
+          "required": "optional",
+          "sample": "20000",
+          "desc": "배수펌프장 유수지용량"
+        },
+        {
+          "ko": "배수펌프장 유수지면적",
+          "name": "rtdbsnAr",
+          "size": "10",
+          "required": "optional",
+          "sample": "8500",
+          "desc": "배수펌프장 유수지면적"
+        },
+        {
+          "ko": "배수펌프장 유출용량",
+          "name": "effluxCpcty",
+          "size": "10",
+          "required": "optional",
+          "sample": "890",
+          "desc": "배수펌프장 유출용량"
+        },
+        {
+          "ko": "배수펌프장 전동기",
+          "name": "bfesync",
+          "size": "10",
+          "required": "optional",
+          "sample": "450",
+          "desc": "배수펌프장 전동기"
+        },
+        {
+          "ko": "배수펌프장 펌프규모",
+          "name": "pumpScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "1350",
+          "desc": "배수펌프장 펌프규모"
+        },
+        {
+          "ko": "배수펌프장 펌프갯수",
+          "name": "pumpCo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4",
+          "desc": "배수펌프장 펌프갯수"
+        },
+        {
+          "ko": "배수펌프장 변압기용량",
+          "name": "trnsfmrCpctyKva",
+          "size": "10",
+          "required": "optional",
+          "sample": "2500",
+          "desc": "배수펌프장 변압기용량"
+        },
+        {
+          "ko": "배수펌프장 한전 전원 공급 방식",
+          "name": "kepcoMthd",
+          "size": "30",
+          "required": "optional",
+          "sample": "2회선로",
+          "desc": "배수펌프장 한전 전원 공급 방식"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

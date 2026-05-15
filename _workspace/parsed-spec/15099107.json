@@ -1,0 +1,242 @@
+{
+  "id": "15099107",
+  "title": "한국수자원공사_수문 제원 현황",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099107/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/dataPresent/dataPresentlist",
+    "http://apis.data.go.kr/B500001/dam/dataPresent"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "76",
+    "키워드": "댐,제원,다목적,수문제원,댐운영",
+    "등록일": "2022-02-22",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_수문 제원 현황_v1.5-수정.docx"
+  },
+  "operations": [
+    {
+      "name": "K-water에서 관리중인 댐 및 보의 제원정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "댐코드",
+          "name": "damcode",
+          "size": "7",
+          "required": "optional",
+          "sample": "1012110",
+          "desc": "낙동강 하굿둑, 주암(조), 횡성, 주암(본), 부안, 군남, 군위, 대곡, 감포, 평림, 김천부항, 소양강 등"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "완료일",
+          "name": "competDe",
+          "size": "10",
+          "required": "optional",
+          "sample": "1973-12-31",
+          "desc": "완료일"
+        },
+        {
+          "ko": "형식",
+          "name": "damFom",
+          "size": "100",
+          "required": "optional",
+          "sample": "E.C.R.D",
+          "desc": "형식"
+        },
+        {
+          "ko": "하천",
+          "name": "damdgr",
+          "size": "30",
+          "required": "optional",
+          "sample": "소양강",
+          "desc": "하천"
+        },
+        {
+          "ko": "댐이름",
+          "name": "damnm",
+          "size": "30",
+          "required": "optional",
+          "sample": "소양강",
+          "desc": "댐이름"
+        },
+        {
+          "ko": "유역면적(㎢)",
+          "name": "dgrar",
+          "size": "20",
+          "required": "optional",
+          "sample": "2,703",
+          "desc": "유역면적(㎢)"
+        },
+        {
+          "ko": "홍수조절용량(백만㎥)",
+          "name": "floodadjstCpcty",
+          "size": "20",
+          "required": "optional",
+          "sample": "500",
+          "desc": "홍수조절용량(백만㎥)"
+        },
+        {
+          "ko": "상시만수위(EL.m)",
+          "name": "floodseLmttWal",
+          "size": "20",
+          "required": "optional",
+          "sample": "190.3",
+          "desc": "상시만수위(EL.m)"
+        },
+        {
+          "ko": "연간용수공급량(백만㎥)",
+          "name": "fyerUswtrsuplyplanqy",
+          "size": "20",
+          "required": "optional",
+          "sample": "1,213",
+          "desc": "연간용수공급량(백만㎥)"
+        },
+        {
+          "ko": "높이(m)",
+          "name": "hg",
+          "size": "20",
+          "required": "optional",
+          "sample": "123",
+          "desc": "높이(m)"
+        },
+        {
+          "ko": "저수위(EL.m)",
+          "name": "lowlevel",
+          "size": "20",
+          "required": "optional",
+          "sample": "150",
+          "desc": "저수위(EL.m)"
+        },
+        {
+          "ko": "길이(m)",
+          "name": "lt",
+          "size": "20",
+          "required": "optional",
+          "sample": "530",
+          "desc": "길이(m)"
+        },
+        {
+          "ko": "정상표고(EL.m)",
+          "name": "nrmltAl",
+          "size": "20",
+          "required": "optional",
+          "sample": "203",
+          "desc": "정상표고(EL.m)"
+        },
+        {
+          "ko": "홍수기제한수위(EL.m)",
+          "name": "ordtmFwal",
+          "size": "20",
+          "required": "optional",
+          "sample": "193.5",
+          "desc": "홍수기제한수위(EL.m)"
+        },
+        {
+          "ko": "계획홍수위(EL.m)",
+          "name": "planFwal",
+          "size": "20",
+          "required": "optional",
+          "sample": "198",
+          "desc": "계획홍수위(EL.m)"
+        },
+        {
+          "ko": "저수면적(㎢)",
+          "name": "rsvwtAr",
+          "size": "20",
+          "required": "optional",
+          "sample": "70",
+          "desc": "저수면적(㎢)"
+        },
+        {
+          "ko": "사업기간",
+          "name": "strwrkDe",
+          "size": "10",
+          "required": "optional",
+          "sample": "1967-04-01",
+          "desc": "사업기간"
+        },
+        {
+          "ko": "총저수용량(백만㎥)",
+          "name": "totRsvwtcpcty",
+          "size": "20",
+          "required": "optional",
+          "sample": "2,900",
+          "desc": "총저수용량(백만㎥)"
+        },
+        {
+          "ko": "유효저수용량(백만㎥)",
+          "name": "validRsvwtcpcty",
+          "size": "20",
+          "required": "optional",
+          "sample": "1,900",
+          "desc": "유효저수용량(백만㎥)"
+        },
+        {
+          "ko": "체적(천㎥)",
+          "name": "vl",
+          "size": "20",
+          "required": "optional",
+          "sample": "9,591",
+          "desc": "체적(천㎥)"
+        },
+        {
+          "ko": "월류정표고(EL.m)",
+          "name": "wollyupvlAl",
+          "size": "20",
+          "required": "optional",
+          "sample": "185.5",
+          "desc": "월류정표고(EL.m)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

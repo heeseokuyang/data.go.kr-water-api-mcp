@@ -1,0 +1,304 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "대구공공시설관리공단에서 제공하는 하수처리현황 조회 서비스를 이용하면 대구 지역 내 여러 하수처리장의 운영 데이터를 실시간으로 확인할 수 있습니다. 이 서비스는 하수 유입량, 방류량 및 수질 지표 등 핵심 정보를 투명하게 공개하여 공공시설의 효율적인 관리 상태를 시민들이 직접 파악할 수 있도록 돕습니다.\n\n하수처리현황 조회 서비스 주요 내용\n실시간 데이터 제공: 각 처리장별 실시간 유입 및 방류 수치 확인\n수질 정보 공개: BOD(생물화학적 산소요구량), COD(화학적 산소요구량) 등 주요 수질 항목 정보 제공\n통계 분석: 일일, 월간 처리 현황을 통해 하수 처리의 흐름과 변화 추이 파악\n투명성 제고: 환경 오염 방지를 위한 공단의 노력과 처리 공정의 신뢰도 확보",
+    "version": "1.0.0",
+    "title": "대구공공시설관리공단_하수 처리 현황_GW"
+  },
+  "host": "apis.data.go.kr/B554808/Hasu",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/svHasu": {
+      "get": {
+        "responses": {
+          "99": {
+            "description": "서비스키 미등록 오류"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "agoClass": {
+                              "type": "string",
+                              "description": "이전자료유무",
+                              "properties": {}
+                            },
+                            "agoDay": {
+                              "type": "string",
+                              "description": "이전자료일수",
+                              "properties": {}
+                            },
+                            "BMeter": {
+                              "type": "string",
+                              "description": "가동값",
+                              "properties": {}
+                            },
+                            "CDesc": {
+                              "type": "string",
+                              "description": "행명",
+                              "properties": {}
+                            },
+                            "cno": {
+                              "type": "string",
+                              "description": "행ID",
+                              "properties": {}
+                            },
+                            "GDesc": {
+                              "type": "string",
+                              "description": "항목명",
+                              "properties": {}
+                            },
+                            "gno": {
+                              "type": "string",
+                              "description": "항목ID",
+                              "properties": {}
+                            },
+                            "meter": {
+                              "type": "string",
+                              "description": "가동값",
+                              "properties": {}
+                            },
+                            "opdate": {
+                              "type": "string",
+                              "description": "가동일",
+                              "properties": {}
+                            },
+                            "ouId": {
+                              "type": "string",
+                              "description": "처리장명",
+                              "properties": {}
+                            },
+                            "QDesc": {
+                              "type": "string",
+                              "description": "열명",
+                              "properties": {}
+                            },
+                            "qno": {
+                              "type": "string",
+                              "description": "열ID",
+                              "properties": {}
+                            },
+                            "SDesc": {
+                              "type": "string",
+                              "description": "계열명",
+                              "properties": {}
+                            },
+                            "sno": {
+                              "type": "string",
+                              "description": "계열ID",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "하수 처리 현황 조회",
+        "description": "대구공공시설관리공단 하수 처리 현황을 제공합니다.",
+        "operationId": "svHasu",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ymd",
+          "description": "조회날",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "서비스키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "svHasu_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "agoClass": {
+                      "type": "string",
+                      "description": "이전자료유무"
+                    },
+                    "agoDay": {
+                      "type": "string",
+                      "description": "이전자료일수"
+                    },
+                    "BMeter": {
+                      "type": "string",
+                      "description": "가동값"
+                    },
+                    "CDesc": {
+                      "type": "string",
+                      "description": "행명"
+                    },
+                    "cno": {
+                      "type": "string",
+                      "description": "행ID"
+                    },
+                    "GDesc": {
+                      "type": "string",
+                      "description": "항목명"
+                    },
+                    "gno": {
+                      "type": "string",
+                      "description": "항목ID"
+                    },
+                    "meter": {
+                      "type": "string",
+                      "description": "가동값"
+                    },
+                    "opdate": {
+                      "type": "string",
+                      "description": "가동일"
+                    },
+                    "ouId": {
+                      "type": "string",
+                      "description": "처리장명"
+                    },
+                    "QDesc": {
+                      "type": "string",
+                      "description": "열명"
+                    },
+                    "qno": {
+                      "type": "string",
+                      "description": "열ID"
+                    },
+                    "SDesc": {
+                      "type": "string",
+                      "description": "계열명"
+                    },
+                    "sno": {
+                      "type": "string",
+                      "description": "계열ID"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

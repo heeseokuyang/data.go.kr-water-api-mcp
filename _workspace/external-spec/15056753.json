@@ -1,0 +1,29 @@
+{
+  "id": "15056753",
+  "title": "경기도_수질 자동측정소 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056753/openapi.do",
+  "description": "이 데이터는 경기도 내 수질자동측정소에 대한 설치 및 운영 현황 정보를 제공하며, 측정소명, 설치주소(도로명·지번), 하천명, 설치연월, 측정항목, 위경도 좌표(WGS84 기준) 등의 항목으로 구성되어 있습니다. 수질자동측정소는 수질 오염을 실시간으로 감시하고 주요 수질 항목을 자동으로 측정할 수 있는 설비를 갖춘 장소로, 환경오염의 조기 탐지와 대응에 활용됩니다. 해당 데이터는 수질 환경 분석, 수계별 수질 오염 감시체계 구축, 수자원 관리정책 수립 등에 유용하게 활용될 수 있으나, 현재는 운영이 중단되었으며 일부 측정소는 202",
+  "matched_keywords": [
+    "하천",
+    "수자원",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3274,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_수질 자동측정소 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "해당 데이터는 경상북도 영천시의 강우량 시설 현황에 관한 데이터입니다. 영천시 내에 위치한 다양한 관공서, 복지시설, 관광지, 교량 등 22개 시설의 명칭, 소재지, 좌표정보, 관리기관명, 연락처, 담당 부서명, 데이터 기준일자 등을 포함하고 있습니다. 본 데이터는 영천시의 강우량 측정 및 관련 시설의 위치 정보를 체계적으로 제공하여, 재난 안전, 도시 계획, 시설 관리, 지역 개발 등 다양한 분야에서 활용될 수 있습니다. 각 시설은 관공서, 복지시설, 교량, 관광지 등으로 구분되어 있으며, 위치 정보는 도로명주소와 지번주소, 좌표(X, Y)를 함께 제공하여 사용자들이 쉽게 시설 위치를 파악할 수 있도록 하였습니다. 이를 통해 영천시의 강우량 관련 시설 현황을 한눈에 파악할 수 있으며, 재난 대응 및 도시 인프라 개선에 유용하게 활용될 것으로 기대됩니다. 해당 데이터와 관련하여 궁금하신 사항이 있으실 경우 영천시 안전재난하천과로 연락주시기 바랍니다.",
+    "version": "1.0.0",
+    "title": "경상북도 영천시_강우량시설 현황"
+  },
+  "host": "apis.data.go.kr/5100000/YeongcheonRainfallstation",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getResult": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "no": {
+                              "type": "integer",
+                              "description": "연번",
+                              "properties": {}
+                            },
+                            "placeNm": {
+                              "type": "string",
+                              "description": "장소명",
+                              "properties": {}
+                            },
+                            "roadAddr": {
+                              "type": "string",
+                              "description": "소재지도로명주소",
+                              "properties": {}
+                            },
+                            "lotAddr": {
+                              "type": "string",
+                              "description": "소재지지번주소",
+                              "properties": {}
+                            },
+                            "cnt": {
+                              "type": "integer",
+                              "description": "수량",
+                              "properties": {}
+                            },
+                            "instlFcltySe": {
+                              "type": "string",
+                              "description": "설치시설구분",
+                              "properties": {}
+                            },
+                            "coordX": {
+                              "type": "string",
+                              "description": "좌표정보(X)",
+                              "properties": {}
+                            },
+                            "coordY": {
+                              "type": "string",
+                              "description": "좌표정보(Y)",
+                              "properties": {}
+                            },
+                            "mgrFcltyNm": {
+                              "type": "string",
+                              "description": "관리기관명",
+                              "properties": {}
+                            },
+                            "mgrFcltyTel": {
+                              "type": "string",
+                              "description": "관리기관전화번호",
+                              "properties": {}
+                            },
+                            "dept": {
+                              "type": "string",
+                              "description": "담당부서명",
+                              "properties": {}
+                            },
+                            "baseDt": {
+                              "type": "string",
+                              "description": "데이터기준일자",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "integer",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "integer",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "integer",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상 서비스"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "강우량시설 현황 조회",
+        "description": "해당 데이터는 경상북도 영천시의 강우량 시설 현황에 관한 데이터입니다. ",
+        "operationId": "getResult",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "no",
+          "description": "연번",
+          "type": "integer",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "instlFcltySe",
+          "description": "설치시설구분",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getResult_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "no": {
+                      "type": "integer",
+                      "description": "연번"
+                    },
+                    "placeNm": {
+                      "type": "string",
+                      "description": "장소명"
+                    },
+                    "roadAddr": {
+                      "type": "string",
+                      "description": "소재지도로명주소"
+                    },
+                    "lotAddr": {
+                      "type": "string",
+                      "description": "소재지지번주소"
+                    },
+                    "cnt": {
+                      "type": "integer",
+                      "description": "수량"
+                    },
+                    "instlFcltySe": {
+                      "type": "string",
+                      "description": "설치시설구분"
+                    },
+                    "coordX": {
+                      "type": "string",
+                      "description": "좌표정보(X)"
+                    },
+                    "coordY": {
+                      "type": "string",
+                      "description": "좌표정보(Y)"
+                    },
+                    "mgrFcltyNm": {
+                      "type": "string",
+                      "description": "관리기관명"
+                    },
+                    "mgrFcltyTel": {
+                      "type": "string",
+                      "description": "관리기관전화번호"
+                    },
+                    "dept": {
+                      "type": "string",
+                      "description": "담당부서명"
+                    },
+                    "baseDt": {
+                      "type": "string",
+                      "description": "데이터기준일자"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "integer",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "integer",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "integer",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

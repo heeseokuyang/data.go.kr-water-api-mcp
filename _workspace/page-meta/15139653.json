@@ -1,0 +1,13 @@
+{
+  "id": "15139653",
+  "title": "행정안전부_공유플랫폼_비상급수",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "재난안전데이터(safetydata)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

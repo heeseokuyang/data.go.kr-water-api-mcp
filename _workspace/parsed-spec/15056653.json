@@ -1,0 +1,178 @@
+{
+  "id": "15056653",
+  "title": "한국수자원공사_실시간 수도정보 유량(시간) 조회 서비스(GW)",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15056653/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/rwis/waterFlux/waterFlux",
+    "http://apis.data.go.kr/B500001/rwis/waterFlux"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "453",
+    "키워드": "정수장,수돗물,유량,가압장,취수장,수도정보",
+    "등록일": "2016-01-05",
+    "수정일": "2025-08-22",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "OpenAPI활용가이드_수자원공사_실시간_수도정보_유량(시간)_v1.1.docx"
+  },
+  "operations": [
+    {
+      "name": "1시간 유량정보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "정수장코드",
+          "name": "sujCode",
+          "size": "3",
+          "required": "optional",
+          "sample": "318",
+          "desc": "정수장코드"
+        },
+        {
+          "ko": "조회시작일",
+          "name": "stDt",
+          "size": "10",
+          "required": "required",
+          "sample": "2015-11-20",
+          "desc": "조회시작일"
+        },
+        {
+          "ko": "조회시작시간",
+          "name": "stTm",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "조회시작시간"
+        },
+        {
+          "ko": "조회종료일",
+          "name": "edDt",
+          "size": "10",
+          "required": "required",
+          "sample": "2015-11-20",
+          "desc": "조회종료일"
+        },
+        {
+          "ko": "조회종료시간",
+          "name": "edTm",
+          "size": "2",
+          "required": "required",
+          "sample": "24",
+          "desc": "조회종료시간"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지수"
+        },
+        {
+          "ko": "줄수",
+          "name": "numOfRows",
+          "size": "10",
+          "required": "optional",
+          "sample": "10",
+          "desc": "줄수"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4148012318",
+          "desc": "시설관리번호"
+        }
+      ],
+      "response": [
+        {
+          "ko": "발생일시",
+          "name": "occrrncDt",
+          "size": "10",
+          "required": "required",
+          "sample": "2015112024",
+          "desc": "발생일시"
+        },
+        {
+          "ko": "시설명",
+          "name": "fcltyNm",
+          "size": "100",
+          "required": "required",
+          "sample": "파주정수장",
+          "desc": "시설명"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "required",
+          "sample": "4148012318",
+          "desc": "시설관리번호"
+        },
+        {
+          "ko": "유량",
+          "name": "dataVal",
+          "size": "10",
+          "required": "optional",
+          "sample": "680",
+          "desc": "유량"
+        },
+        {
+          "ko": "측정단위",
+          "name": "itemUnit",
+          "size": "10",
+          "required": "optional",
+          "sample": "㎥",
+          "desc": "측정단위"
+        },
+        {
+          "ko": "자료 수집 TAG 설명",
+          "name": "dataItemDesc",
+          "size": "70",
+          "required": "optional",
+          "sample": "고양 파주(정) 정수 유출 유량 적산차",
+          "desc": "자료 수집 TAG 설명"
+        },
+        {
+          "ko": "태그SN",
+          "name": "dataItemTagsn",
+          "size": "6",
+          "required": "optional",
+          "sample": "19166",
+          "desc": "태그SN"
+        },
+        {
+          "ko": "데이터항목구분",
+          "name": "dataItemDiv",
+          "size": "1",
+          "required": "optional",
+          "sample": "D",
+          "desc": "A:적산, D:적산차, M:순시, F:순시 적산(적산계가 없고 순시만 있을경우 순시를 적산으로 사용)"
+        },
+        {
+          "ko": "번호",
+          "name": "no",
+          "size": "10",
+          "required": "required",
+          "sample": "48",
+          "desc": "번호"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

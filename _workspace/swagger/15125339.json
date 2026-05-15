@@ -1,0 +1,513 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국남부발전(주)은 친환경 에너지로 미래를 밝히는 글로벌 에너지 리더를 비전으로 하는 발전공기업입니다. \n\n본 API는 한국남부발전(주)의 폐수배출 및 수질오염 물질 배출량 현황_GW 입니다.\n\n사용자는 한국남부발전(주)의 발전소별(하동, 안동, 부산, 남제주, 영월 등 빛드림본부별)로 월별 종합폐수처리량 정보를 조회할 수 있습니다.\n\n해당 데이터를 개방함으로서 발전소 운영에 대한 이해도를 높이고 환경 정보에 대한 접근성을 높이고 있습니다.\n또한 공개된 데이터를 활용하여 합리적인 환경 정책 수립 및 평가의 기초 자료로 활용할 수 있습니다. ",
+    "version": "1.0.0",
+    "title": "한국남부발전(주)_폐수배출 및 수질오염 물질 배출량 현황_GW"
+  },
+  "host": "apis.data.go.kr/B552520/Wastes",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getDataService": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "number",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "orgNm": {
+                              "type": "string",
+                              "description": "발전소명",
+                              "properties": {}
+                            },
+                            "ym": {
+                              "type": "string",
+                              "description": "년월",
+                              "properties": {}
+                            },
+                            "genrate": {
+                              "type": "string",
+                              "description": "발생량",
+                              "properties": {}
+                            },
+                            "throurate": {
+                              "type": "string",
+                              "description": "처리량",
+                              "properties": {}
+                            },
+                            "reuserate": {
+                              "type": "string",
+                              "description": "재이용량",
+                              "properties": {}
+                            },
+                            "dischargerate": {
+                              "type": "string",
+                              "description": "방류량",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "paginginfo": {
+                      "type": "object",
+                      "description": "paginginfo",
+                      "properties": {
+                        "pageNo": {
+                          "type": "number",
+                          "description": "페이지번호",
+                          "properties": {}
+                        },
+                        "numOfRows": {
+                          "type": "number",
+                          "description": "한페이지 출력건수",
+                          "properties": {}
+                        },
+                        "totalCnt": {
+                          "type": "number",
+                          "description": "총 건수",
+                          "properties": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "APPLICATION_ERROR.": {
+            "description": "어플리케이션 에러"
+          },
+          "NODATA_ERROR.": {
+            "description": "데이터없음 에러"
+          },
+          "HTTP_ERROR.": {
+            "description": "HTTP 에러"
+          },
+          "INVALID_REQUEST_PARAMETER_ERROR.": {
+            "description": "잘못된 요청 파라메터"
+          },
+          "NO_MANDATORY_REQUEST_PARAMETERS_ERROR.": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "NO_OEPNAPI_SERVICE_ERROR.": {
+            "description": "해당 오픈 API서비스가 없거나 폐기됨"
+          },
+          "SERVICE_ACCESS_DENIED_ERROR.": {
+            "description": "서비스 접근거부"
+          },
+          "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR.": {
+            "description": "서비스 요청제한횟수 초과에러"
+          },
+          "SERVICE_KEY_IS_NOT_EXPIRED_ERROR.": {
+            "description": "인증 등록되지 않은 서비스키"
+          },
+          "DEADLINE_HAS_EXPIRED_ERROR.": {
+            "description": "활용기한 만료됨"
+          },
+          "UNREGISTERED_IP_ERROR.": {
+            "description": "등록되지 않은 IP"
+          },
+          "UNKNOWN_ERROR.": {
+            "description": "기타 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "종합폐수처리량관리 서비스",
+        "description": "남부발전 종합폐수처리량 정보를 제공",
+        "operationId": "getDataService",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "strSdate",
+          "description": "조회 시작월",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "strEdate",
+          "description": "조회 종료월",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "strOrgCd",
+          "description": "발전소 코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getDataService_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "number",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "orgNm": {
+                      "type": "string",
+                      "description": "발전소명"
+                    },
+                    "ym": {
+                      "type": "string",
+                      "description": "년월"
+                    },
+                    "genrate": {
+                      "type": "string",
+                      "description": "발생량"
+                    },
+                    "throurate": {
+                      "type": "string",
+                      "description": "처리량"
+                    },
+                    "reuserate": {
+                      "type": "string",
+                      "description": "재이용량"
+                    },
+                    "dischargerate": {
+                      "type": "string",
+                      "description": "방류량"
+                    }
+                  }
+                }
+              }
+            },
+            "paginginfo": {
+              "type": "object",
+              "description": "paginginfo",
+              "properties": {
+                "pageNo": {
+                  "type": "number",
+                  "description": "페이지번호"
+                },
+                "numOfRows": {
+                  "type": "number",
+                  "description": "한페이지 출력건수"
+                },
+                "totalCnt": {
+                  "type": "number",
+                  "description": "총 건수"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://dataopen.kospo.co.kr/openApi/Fuel/Wastes",
+      "oprtinNm": "종합폐수처리량관리 서비스",
+      "oprtinDc": "남부발전 종합폐수처리량 정보를 제공",
+      "gwSvcNm": "getDataService",
+      "operationId": "getDataService",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "strSdate",
+          "paramtrDc": "조회 시작월",
+          "paramtrBassValue": "202311",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "strEdate",
+          "paramtrDc": "조회 종료월",
+          "paramtrBassValue": "202311",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "strOrgCd",
+          "paramtrDc": "발전소 코드",
+          "paramtrBassValue": "5100",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/getDataService-header",
+          "subDefNm": "getDataService-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/getDataService-body",
+          "subDefNm": "getDataService-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/getDataService-items",
+              "subDefNm": "getDataService-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/getDataService-item",
+                  "subDefNm": "getDataService-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "orgNm",
+                      "paramtrDc": "발전소명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ym",
+                      "paramtrDc": "년월",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "genrate",
+                      "paramtrDc": "발생량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "throurate",
+                      "paramtrDc": "처리량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "reuserate",
+                      "paramtrDc": "재이용량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dischargerate",
+                      "paramtrDc": "방류량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "paginginfo",
+              "paramtrDc": "paginginfo",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/getDataService-paginginfo",
+              "subDefNm": "getDataService-paginginfo",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "pageNo",
+                  "paramtrDc": "페이지번호",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "number",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "numOfRows",
+                  "paramtrDc": "한페이지 출력건수",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "number",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "totalCnt",
+                  "paramtrDc": "총 건수",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "number",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "oprtinNo": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15074803",
+  "title": "산림청_사방댐 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1400000/ecndmInfoService/ecndmInfoList",
+    "http://apis.data.go.kr/1400000/ecndmInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "산사태관리기관명, 사방댐관리번호, 사방댐관리상세주소, 사방댐위치위도값, 사방댐위치경도값을 기준으로 사방댐 정보를 조회하는 목록 조회 기능"
+  ],
+  "attachment_files": []
+}

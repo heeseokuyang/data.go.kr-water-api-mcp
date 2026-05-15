@@ -1,0 +1,730 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "환경영향평가 사업의  수리수문에 대한  사업구역을 기준으로 하천사업의 속성(부피(m3), 연장(km), 면적(km2), 사업위치,  총연장(km), 사업구분) 조회와  사업구역을 기준으로 면적사업의 속성(산정빈도(년), 홍수유출량 개발전(m3/s), 홍수유출량 개발중(m3/s), 홍수유출량 개발후(m3/s), 홍수유출량 산정빈도(년),  영구저류지의 홍수량 저감효과 개발후 저류지 설치 전 첨두홍수량(m3/s), 영구저류지의 홍수량 저감효과 개발 후 저류지 설치 후 첨두홍수량(m3/s))을 조회 정보를 제공하는 서비스입니다.",
+    "version": "1.0.0",
+    "title": "환경부 국립환경과학원_환경영향평가 수리수문정보"
+  },
+  "host": "apis.data.go.kr/1480523/HydraulicsService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getArea": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "ids": {
+                      "type": "object",
+                      "description": "id배열",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "description": "아이디",
+                          "properties": {}
+                        },
+                        "dgrNm": {
+                          "type": "string",
+                          "description": "소유역",
+                          "properties": {}
+                        },
+                        "ar": {
+                          "type": "string",
+                          "description": "면적(ha)",
+                          "properties": {}
+                        },
+                        "bfeFloodqy": {
+                          "type": "string",
+                          "description": "홍수유출량 개발전(m3/s)",
+                          "properties": {}
+                        },
+                        "midFloodqy": {
+                          "type": "string",
+                          "description": "홍수유출량 개발중(m3/s)",
+                          "properties": {}
+                        },
+                        "aftFloodqy": {
+                          "type": "string",
+                          "description": "홍수유출량 개발후(m3/s)",
+                          "properties": {}
+                        },
+                        "floodqyFq": {
+                          "type": "string",
+                          "description": "홍수유출량 산정빈도(년)",
+                          "properties": {}
+                        },
+                        "nowPktmFloodqy": {
+                          "type": "string",
+                          "description": "영구저류지의 홍수량 저감효과 개발전 첨두홍수량(m3/s)",
+                          "properties": {}
+                        },
+                        "bfefcltyPktmFloodqy": {
+                          "type": "string",
+                          "description": "영구저류지의 홍수량 저감효과 개발후 저류지 설치 전 첨두홍수량(m3/s)",
+                          "properties": {}
+                        },
+                        "aftfcltyPktmFloodqy": {
+                          "type": "string",
+                          "description": "영구저류지의 홍수량 저감효과 개발후 저류지 설치 후 첨두홍수량(m3/s)",
+                          "properties": {}
+                        },
+                        "pktmFloodqyFq": {
+                          "type": "string",
+                          "description": "산정빈도(년)",
+                          "properties": {}
+                        }
+                      }
+                    },
+                    "mgtno": {
+                      "type": "string",
+                      "description": "환경영향평가 사업코드",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "면적사업속성조회",
+        "description": "환경영향평가 사업구역을 기준으로 면적사업의 속성을 조회",
+        "operationId": "getArea",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "mgtNo",
+          "description": "환경영향평가 사업코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답받을 xml/json 타입",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getRiver": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "ids": {
+                      "type": "object",
+                      "description": "아이디배열값",
+                      "properties": {
+                        "vl": {
+                          "type": "string",
+                          "description": "부피(m3)",
+                          "properties": {}
+                        },
+                        "id": {
+                          "type": "string",
+                          "description": "아이디",
+                          "properties": {}
+                        },
+                        "dtlclfc": {
+                          "type": "string",
+                          "description": "사업세분류",
+                          "properties": {}
+                        },
+                        "lc": {
+                          "type": "string",
+                          "description": "사업위치",
+                          "properties": {}
+                        },
+                        "totalEt": {
+                          "type": "string",
+                          "description": "총연장(km)",
+                          "properties": {}
+                        },
+                        "dstrcNm": {
+                          "type": "string",
+                          "description": "지구구분",
+                          "properties": {}
+                        },
+                        "gubun1": {
+                          "type": "string",
+                          "description": "사업구분1 (사업내용구분)",
+                          "properties": {}
+                        },
+                        "gubun2": {
+                          "type": "string",
+                          "description": "사업구분2 (사업내용구분)",
+                          "properties": {}
+                        },
+                        "gubun3": {
+                          "type": "string",
+                          "description": "사업구분3 (사업내용구분)",
+                          "properties": {}
+                        },
+                        "co": {
+                          "type": "string",
+                          "description": "개수",
+                          "properties": {}
+                        },
+                        "et": {
+                          "type": "string",
+                          "description": "연장(km)",
+                          "properties": {}
+                        },
+                        "ar": {
+                          "type": "string",
+                          "description": "면적(km2)",
+                          "properties": {}
+                        }
+                      }
+                    },
+                    "mgtno": {
+                      "type": "string",
+                      "description": "환경영향평가 사업코드",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "하천사업속성조회",
+        "description": "환경영향평가 사업구역을 기준으로 하천사업의 속성을 조회",
+        "operationId": "getRiver",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "mgtNo",
+          "description": "환경영향평가 사업코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답받을 xml/json 타입",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getArea_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "ids": {
+              "type": "object",
+              "description": "id배열",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "아이디"
+                },
+                "dgrNm": {
+                  "type": "string",
+                  "description": "소유역"
+                },
+                "ar": {
+                  "type": "string",
+                  "description": "면적(ha)"
+                },
+                "bfeFloodqy": {
+                  "type": "string",
+                  "description": "홍수유출량 개발전(m3/s)"
+                },
+                "midFloodqy": {
+                  "type": "string",
+                  "description": "홍수유출량 개발중(m3/s)"
+                },
+                "aftFloodqy": {
+                  "type": "string",
+                  "description": "홍수유출량 개발후(m3/s)"
+                },
+                "floodqyFq": {
+                  "type": "string",
+                  "description": "홍수유출량 산정빈도(년)"
+                },
+                "nowPktmFloodqy": {
+                  "type": "string",
+                  "description": "영구저류지의 홍수량 저감효과 개발전 첨두홍수량(m3/s)"
+                },
+                "bfefcltyPktmFloodqy": {
+                  "type": "string",
+                  "description": "영구저류지의 홍수량 저감효과 개발후 저류지 설치 전 첨두홍수량(m3/s)"
+                },
+                "aftfcltyPktmFloodqy": {
+                  "type": "string",
+                  "description": "영구저류지의 홍수량 저감효과 개발후 저류지 설치 후 첨두홍수량(m3/s)"
+                },
+                "pktmFloodqyFq": {
+                  "type": "string",
+                  "description": "산정빈도(년)"
+                }
+              }
+            },
+            "mgtno": {
+              "type": "string",
+              "description": "환경영향평가 사업코드"
+            }
+          }
+        }
+      }
+    },
+    "getRiver_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "ids": {
+              "type": "object",
+              "description": "아이디배열값",
+              "properties": {
+                "vl": {
+                  "type": "string",
+                  "description": "부피(m3)"
+                },
+                "id": {
+                  "type": "string",
+                  "description": "아이디"
+                },
+                "dtlclfc": {
+                  "type": "string",
+                  "description": "사업세분류"
+                },
+                "lc": {
+                  "type": "string",
+                  "description": "사업위치"
+                },
+                "totalEt": {
+                  "type": "string",
+                  "description": "총연장(km)"
+                },
+                "dstrcNm": {
+                  "type": "string",
+                  "description": "지구구분"
+                },
+                "gubun1": {
+                  "type": "string",
+                  "description": "사업구분1 (사업내용구분)"
+                },
+                "gubun2": {
+                  "type": "string",
+                  "description": "사업구분2 (사업내용구분)"
+                },
+                "gubun3": {
+                  "type": "string",
+                  "description": "사업구분3 (사업내용구분)"
+                },
+                "co": {
+                  "type": "string",
+                  "description": "개수"
+                },
+                "et": {
+                  "type": "string",
+                  "description": "연장(km)"
+                },
+                "ar": {
+                  "type": "string",
+                  "description": "면적(km2)"
+                }
+              }
+            },
+            "mgtno": {
+              "type": "string",
+              "description": "환경영향평가 사업코드"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://211.114.21.110:8088/rest/HydraulicsService/prop/getRiver",
+      "oprtinNm": "하천사업속성조회",
+      "oprtinDc": "환경영향평가 사업구역을 기준으로 하천사업의 속성을 조회",
+      "gwSvcNm": "getRiver",
+      "operationId": "getRiver",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "ServiceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "mgtNo",
+          "paramtrDc": "환경영향평가 사업코드",
+          "paramtrBassValue": "HG2009I004",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "type",
+          "paramtrDc": "응답받을 xml/json 타입",
+          "paramtrBassValue": "json",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/header",
+          "subDefNm": "header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메시지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/body",
+          "subDefNm": "body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "ids",
+              "paramtrDc": "아이디배열값",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/ids",
+              "subDefNm": "ids",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "vl",
+                  "paramtrDc": "부피(m3)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "id",
+                  "paramtrDc": "아이디",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "필수",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "dtlclfc",
+                  "paramtrDc": "사업세분류",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "lc",
+                  "paramtrDc": "사업위치",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "totalEt",
+                  "paramtrDc": "총연장(km)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "dstrcNm",
+                  "paramtrDc": "지구구분",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "gubun1",
+                  "paramtrDc": "사업구분1 (사업내용구분)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "gubun2",
+                  "paramtrDc": "사업구분2 (사업내용구분)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "gubun3",
+                  "paramtrDc": "사업구분3 (사업내용구분)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "co",
+                  "paramtrDc": "개수",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "et",
+                  "paramtrDc": "연장(km)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                },
+                {
+                  "paramtrNm": "ar",
+                  "paramtrDc": "면적(km2)",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "",
+                  "paramtrTy": "string",
+                  "paramtrDivision": "옵션",
+                  "ck": true
+                }
+              ]
+            },
+            {
+              "paramtrNm": "mgtno",
+              "paramtrDc": "환경영향평가 사업코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

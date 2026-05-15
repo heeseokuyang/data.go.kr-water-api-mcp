@@ -1,0 +1,16 @@
+{
+  "id": "15098373",
+  "title": "세종특별자치시_세종특별자치시 마을상수도및소규모급수시설현황 조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjWatSupFac/sj_00000310",
+    "http://apis.data.go.kr/5690000/sjWatSupFac"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "세종특별자치시 상수도 시설 위치, 소규모 상수도 시설 개소·취수량·배수지·급수 세대·급수 인구, 마을 상수도 시설 개소·취수량·배수지·급수 세대·급수 인구 정보를 제공합니다."
+  ],
+  "attachment_files": []
+}

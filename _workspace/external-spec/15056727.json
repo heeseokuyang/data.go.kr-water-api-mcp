@@ -1,0 +1,34 @@
+{
+  "id": "15056727",
+  "title": "경기도_하수관로 보급률 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056727/openapi.do",
+  "description": "이 데이터는 경기도 내 하수관로의 설치 및 보급 현황을 시군 단위로 집계한 자료로, 각 지역별 하수관로 총계획연장, 총시설연장, 관로유형별(오수관, 우수관, 합류식) 연장길이, 그리고 전체 관로 보급률(%)을 포함하고 있습니다. 하수관로는 생활하수나 우수(빗물) 등을 위생적이고 효율적으로 처리하기 위한 필수 기반시설로, 본 데이터는 지역의 수질관리 정책, 하수처리 기반시설 확충계획 수립, 환경 영향 분석 등에 활용될 수 있습니다. 데이터는 XML 및 JSON 형식으로 제공됩니다.\r\n- 오수관: 생활하수(변기, 세면대 등에서 발생하는",
+  "matched_keywords": [
+    "하수도",
+    "관로",
+    "하수처리",
+    "오수",
+    "지하수",
+    "빗물",
+    "우수관",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4035,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_하수관로 보급률 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

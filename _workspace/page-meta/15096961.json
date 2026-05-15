@@ -1,0 +1,16 @@
+{
+  "id": "15096961",
+  "title": "한국수자원공사_통합 예·경보지수 분석정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtFrcstAnals/analsInfoList",
+    "http://apis.data.go.kr/B500001/drghtFrcstAnals"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "통합예경보지수 분석 정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

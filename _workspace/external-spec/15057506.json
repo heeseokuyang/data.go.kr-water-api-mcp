@@ -1,0 +1,27 @@
+{
+  "id": "15057506",
+  "title": "경기도_하수슬러지 처리 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057506/openapi.do",
+  "description": "이 데이터는 경기도 내 각 시군의 하수처리장에서 발생하는 하수슬러지의 연간 처리 현황을 제공하며, 재활용량, 육상매립, 해양투기, 소각, 연료화, 미처분량(이월량), 기타처분 등 다양한 처리방식별 처리량 정보를 포함하고 있습니다. 주요 항목은 집계년도, 시군명 및 코드, 하수처리장명, 각 처분방식별 연간 처리량(톤 단위) 등으로 구성되어 있습니다. 본 데이터는 경기도청 상하수과에서 관리하며, 공공환경 데이터로서 하수슬러지의 발생량과 처리방식의 변화 추이를 파악하고 지역 간 환경정책 수립의 기초 자료로 활용될 수 있습니다. 데이터는 ",
+  "matched_keywords": [
+    "하수처리"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 12719,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_하수슬러지 처리 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

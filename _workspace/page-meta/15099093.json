@@ -1,0 +1,14 @@
+{
+  "id": "15099093",
+  "title": "한국수자원공사_지방상수도 수질 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/waterinfos/waterquality/watersgcl/watersgclcodelist",
+    "http://apis.data.go.kr/B500001/waterinfos/waterquality"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [],
+  "attachment_files": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "15114511",
+  "title": "한국수자원공사_국가지하수측정자료조회서비스(시간자료)",
+  "org_nm": "한국수자원공사",
+  "source": "gims-external",
+  "external_portal": "https://www.gims.go.kr",
+  "gims_api_code": "APIR14",
+  "data_go_kr_page": "https://www.data.go.kr/data/15114511/openapi.do",
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "국가지하수측정자료조회서비스(시간자료)",
+      "parameters": [
+        {
+          "name": "gennum",
+          "required": "필수",
+          "desc": "측정망번호",
+          "valid": "숫자",
+          "sample": ""
+        },
+        {
+          "name": "begindate",
+          "required": "필수",
+          "desc": "시작날짜",
+          "valid": "YYYYMMDD",
+          "sample": ""
+        },
+        {
+          "name": "enddate",
+          "required": "필수",
+          "desc": "종료날짜",
+          "valid": "YYYYMMDD",
+          "sample": ""
+        },
+        {
+          "name": "datatype",
+          "required": "선택",
+          "desc": "실시간구분 (1=실시간, 5=연보용, 기본값=5)",
+          "valid": "숫자",
+          "sample": ""
+        }
+      ],
+      "response": [
+        {
+          "name": "gennum",
+          "desc": "측정망번호",
+          "sample": "65004"
+        },
+        {
+          "name": "ymd",
+          "desc": "관측날짜",
+          "sample": "20160902"
+        },
+        {
+          "name": "elev",
+          "desc": "수위",
+          "sample": "4.3"
+        },
+        {
+          "name": "wtemp",
+          "desc": "수온",
+          "sample": "16.1"
+        },
+        {
+          "name": "lev(표고-수위)",
+          "desc": "심도",
+          "sample": "13"
+        },
+        {
+          "name": "ec",
+          "desc": "EC",
+          "sample": "334"
+        }
+      ]
+    }
+  ]
+}

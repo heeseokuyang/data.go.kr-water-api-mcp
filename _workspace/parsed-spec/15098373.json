@@ -1,0 +1,250 @@
+{
+  "id": "15098373",
+  "title": "세종특별자치시_세종특별자치시 마을상수도및소규모급수시설현황 조회 서비스",
+  "org_nm": "세종특별자치시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15098373/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjWatSupFac/sj_00000310",
+    "http://apis.data.go.kr/5690000/sjWatSupFac"
+  ],
+  "meta": {
+    "분류체계": "일반공공행정 - 국가통계",
+    "제공기관": "세종특별자치시",
+    "관리부서명": "인공지능디지털담당관",
+    "관리부서 전화번호": "var telNo = \"0443002453\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "15",
+    "키워드": "상수도,마을,급수",
+    "등록일": "2022-01-19",
+    "수정일": "2022-02-14",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 5,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 심의승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "[세종특별자치시]마을상수도 및 소규모급수시설현황 공공데이터 오픈API 활용가이드_31.docx"
+  },
+  "operations": [
+    {
+      "name": "세종특별자치시 상수도 시설 위치, 소규모 상수도 시설 개소·취수량·배수지·급수 세대·급수 인구, 마을 상수도 시설 개소·취수량·배수지·급수 세대·급수 인구 정보를 제공합니다.",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageIndex",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "pageUnit",
+          "size": "4",
+          "required": "optional",
+          "sample": "20",
+          "desc": "한 페이지 결과 수 기본20건"
+        },
+        {
+          "ko": "자료형태",
+          "name": "dataTy",
+          "size": "5",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "자료형태 : xml,json,excel/ 기본값 json"
+        },
+        {
+          "ko": "검색조건",
+          "name": "searchCondition",
+          "size": "20",
+          "required": "optional",
+          "sample": "area",
+          "desc": "값이 없는 경우 모든조건"
+        },
+        {
+          "ko": "검색어",
+          "name": "searchKeyword",
+          "size": "50",
+          "required": "optional",
+          "sample": "연동",
+          "desc": "값이 없는 경우 검색안함"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "4",
+          "required": "optional",
+          "sample": "0",
+          "desc": "성공"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "100",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "성공"
+        },
+        {
+          "ko": "전체건수",
+          "name": "totalCount",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "전체건수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageIndex",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "pageUnit",
+          "size": "4",
+          "required": "optional",
+          "sample": "20",
+          "desc": "한 페이지 결과 수 기본20건"
+        },
+        {
+          "ko": "검색조건",
+          "name": "searchCondition",
+          "size": "20",
+          "required": "optional",
+          "sample": "area",
+          "desc": "값이 없는 경우 모든 조건"
+        },
+        {
+          "ko": "검색어",
+          "name": "searchKeyword",
+          "size": "50",
+          "required": "optional",
+          "sample": "연동",
+          "desc": "값이 없는 경우 검색 안함"
+        },
+        {
+          "ko": "상수도시설 위치 지역",
+          "name": "area",
+          "size": "15",
+          "required": "optional",
+          "sample": "연동",
+          "desc": "상수도시설 위치 지역"
+        },
+        {
+          "ko": "마을 상수도 시설 개소",
+          "name": "fcltyVilage",
+          "size": "10",
+          "required": "optional",
+          "sample": "2",
+          "desc": "마을 상수도 시설 개소"
+        },
+        {
+          "ko": "소규모 상수도 시설 개소",
+          "name": "fcltySmallScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소규모 상수도 시설 개소"
+        },
+        {
+          "ko": "마을 상수도 시설 취수량",
+          "name": "dbdQyVilage",
+          "size": "10",
+          "required": "optional",
+          "sample": "552",
+          "desc": "마을 상수도 시설 취수량"
+        },
+        {
+          "ko": "소규모 상수도 시설 취수량",
+          "name": "dbdQySmallScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소규모 상수도 시설 취수량"
+        },
+        {
+          "ko": "마을 상수도 시설 배수지",
+          "name": "srvrsvVilage",
+          "size": "10",
+          "required": "optional",
+          "sample": "80",
+          "desc": "마을 상수도 시설 배수지"
+        },
+        {
+          "ko": "소규모 상수도 시설 배수지",
+          "name": "srvrsvSmallScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소규모 상수도 시설 배수지"
+        },
+        {
+          "ko": "마을 상수도 시설 급수 세대",
+          "name": "wspHshldVilage",
+          "size": "10",
+          "required": "optional",
+          "sample": "158",
+          "desc": "마을 상수도 시설 급수 세대"
+        },
+        {
+          "ko": "소규모 상수도 시설 급수 세대",
+          "name": "wspHshldSmallScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소규모 상수도 시설 급수 세대"
+        },
+        {
+          "ko": "마을 상수도 시설 급수 인구",
+          "name": "wspPopltnVilage",
+          "size": "10",
+          "required": "optional",
+          "sample": "373",
+          "desc": "마을 상수도 시설 급수 인구"
+        },
+        {
+          "ko": "소규모 상수도 시설 급수 인구",
+          "name": "wspPopltnSmallScale",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "소규모 상수도 시설 급수 인구"
+        },
+        {
+          "ko": "마을 상수도 시설 관로",
+          "name": "plineVilage",
+          "size": "5,3",
+          "required": "optional",
+          "sample": "6.3",
+          "desc": "마을 상수도 시설 관로"
+        },
+        {
+          "ko": "소규모 상수도 시설 관로",
+          "name": "plineSmallScale",
+          "size": "5,3",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "소규모 상수도 시설 관로"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

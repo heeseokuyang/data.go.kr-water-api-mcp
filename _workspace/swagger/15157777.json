@@ -1,0 +1,152 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "위 API는 수력발전소 발전현황 API입니다.\n\n한국수력원자력에서 운영중인 수력발전소(안흥수력발전소, 춘천수력발전소, 의암수력발전소, 화천수력발전소, 청평수력발전소, 섬진강수력발전소, 보성강수력발전소, 팔당수력발전소, 괴산수력발전소)의 실시간 발전량 및 수문자료 조회 API 입니다.\n\n○ genName : AH:안흥 CH:춘천 UA:의암 HC:화천 CP:청평 SJ:섬진강 BS:보성강 PD:팔당 GS:괴산\n○ serviceKey : 공공데이터포털에서 받은 인증키\n○ code : 수력발전소 코드\n○ power: 현재출력(MW)\n○ time : 출력을 측정한 시간",
+    "version": "1.0.0",
+    "title": "한국수력원자력(주)_수력발전소 발전현황"
+  },
+  "host": "apis.data.go.kr/B552041/waterPwr",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getwaterPwr": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "item": {
+                      "type": "object",
+                      "description": "item",
+                      "properties": {
+                        "time": {
+                          "type": "string",
+                          "description": "출력을 측정한 시간",
+                          "properties": {}
+                        },
+                        "code": {
+                          "type": "string",
+                          "description": "수력발전소 코드 AH:안흥 CH:춘천 UA:의암 HC:화천 CP:청평 SJ:섬진강 BS:보성강 PD:팔당 GS:괴산",
+                          "properties": {}
+                        },
+                        "power": {
+                          "type": "string",
+                          "description": "현재출력(MW)",
+                          "properties": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "수력발전소 실시간 발전현황 조회",
+        "description": "발전소 코드명을 이용하여 현재출력(MW), 측정시간을 조회하는 기능",
+        "operationId": "getwaterPwr",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genName",
+          "description": "AH:안흥 CH:춘천 UA:의암 HC:화천 CP:청평 SJ:섬진강 BS:보성강 PD:팔당 GS:괴산",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getwaterPwr_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "item": {
+              "type": "object",
+              "description": "item",
+              "properties": {
+                "time": {
+                  "type": "string",
+                  "description": "출력을 측정한 시간"
+                },
+                "code": {
+                  "type": "string",
+                  "description": "수력발전소 코드 AH:안흥 CH:춘천 UA:의암 HC:화천 CP:청평 SJ:섬진강 BS:보성강 PD:팔당 GS:괴산"
+                },
+                "power": {
+                  "type": "string",
+                  "description": "현재출력(MW)"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "15056758",
+  "title": "경기도_물놀이형 수경시설 관리실태 점검결과",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056758/openapi.do",
+  "description": "물놀이형 수경시설 수질검사 결과 현황 데이터는 경기도 내 분수, 벽천, 물놀이터 등 물놀이형 수경시설의 수질 안전성을 점검한 자료로, 시군명, 시설명, 채수 및 검사일자, 검사기관명, pH, 탁도, 대장균 수치, 유리잔류염소 농도, 초과원인 및 조치사항, 시설 주소, 위도·경도 등의 항목으로 구성되어 있습니다. 해당 데이터는 물놀이 시설의 위생 관리 수준을 파악하고, 법적 수질 기준  준수 여부를 확인하는 데 활용됩니다. 또한 검사 결과와 초과 원인 및 조치사항은 시설별 안전관리의 개선 방향을 제시하며, 시민 안전 확보 및 공중보건",
+  "matched_keywords": [
+    "하수도",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2966,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_물놀이형 수경시설 관리실태 점검결과",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

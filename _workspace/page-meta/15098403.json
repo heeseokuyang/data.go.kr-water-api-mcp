@@ -1,0 +1,16 @@
+{
+  "id": "15098403",
+  "title": "세종특별자치시_세종특별자치시 상수도 기반시설 현황 조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjWaterSup/sj_00000480",
+    "http://apis.data.go.kr/5690000/sjWaterSup"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "세종특별자치시 상수도 기반시설명, 위치, 설치년도, 기반시설의 일간 가압능력, 시설 운영 참고 정보를 제공합니다."
+  ],
+  "attachment_files": []
+}

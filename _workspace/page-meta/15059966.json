@@ -1,0 +1,14 @@
+{
+  "id": "15059966",
+  "title": "해양환경공단_해양환경측정망 정점조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansNemoInfoService1/getOceansNemoInfo1",
+    "http://apis.data.go.kr/B553931/service/OceansNemoInfoService1"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [],
+  "attachment_files": []
+}

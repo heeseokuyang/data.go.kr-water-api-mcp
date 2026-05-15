@@ -1,0 +1,16 @@
+{
+  "id": "15034074",
+  "title": "부산광역시_주요 하천 수위 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanRvrwtLevelInfoService/getRvrwtLevelInfo",
+    "http://apis.data.go.kr/6260000/BusanRvrwtLevelInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "실시간 하천수위의 측정지점별 둔치, 주의, 경계, 위험, 측정값 등을 조회하는 기능"
+  ],
+  "attachment_files": []
+}

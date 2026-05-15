@@ -1,0 +1,221 @@
+{
+  "id": "15153082",
+  "title": "행정안전부_배수펌프장현황",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "3764",
+  "dataset_name": "배수펌프장현황",
+  "interface_id": "DSSP-IF-20607",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "경기도",
+  "department": "회계장비담당관",
+  "telephone": "031-230-1937",
+  "update_interval": "1주",
+  "domain_tags": "가뭄,폭염,일상생활안전",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153082/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3764",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-20607",
+  "operations": [
+    {
+      "name": "배수펌프장현황",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "시군명",
+          "name": "SIGUN_NM",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시군명"
+        },
+        {
+          "ko": "시군코드",
+          "name": "SIGUN_CD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시군코드"
+        },
+        {
+          "ko": "시설명",
+          "name": "FCLT_NM",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "시설명"
+        },
+        {
+          "ko": "소재지우편번호",
+          "name": "LCTN_ZIP",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "소재지우편번호"
+        },
+        {
+          "ko": "소재지도로명주소",
+          "name": "LCTN_RONA_ADDR",
+          "type": "",
+          "size": "1000",
+          "required": "required",
+          "desc": "소재지도로명주소"
+        },
+        {
+          "ko": "소재지지번주소",
+          "name": "LCTN_LOTNO_ADDR",
+          "type": "",
+          "size": "1000",
+          "required": "required",
+          "desc": "소재지지번주소"
+        },
+        {
+          "ko": "WGS84위도",
+          "name": "WGS84_LAT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "WGS84위도"
+        },
+        {
+          "ko": "WGS84경도",
+          "name": "WGS84_LOT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "WGS84경도"
+        },
+        {
+          "ko": "설치일자",
+          "name": "INSTL_YMD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "설치일자"
+        },
+        {
+          "ko": "설치목적",
+          "name": "INSTL_PRPS",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "설치목적"
+        },
+        {
+          "ko": "모터펌프규모",
+          "name": "MTR_PMP_SCL",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "모터펌프규모"
+        },
+        {
+          "ko": "모터펌프대수",
+          "name": "MTR_PMP_CNTOM",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "모터펌프대수"
+        },
+        {
+          "ko": "엔진펌프규모",
+          "name": "ENGN_PMP_SCL",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "엔진펌프규모"
+        },
+        {
+          "ko": "엔진펌프대수",
+          "name": "ENGN_PMP_CNTOM",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "엔진펌프대수"
+        },
+        {
+          "ko": "한전전원공급방식",
+          "name": "KEPCO_POSU_SPLY_RPCL",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "한전전원공급방식"
+        },
+        {
+          "ko": "비상발전기",
+          "name": "EMCY_GNRT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "비상발전기"
+        },
+        {
+          "ko": "비상발전기대수",
+          "name": "EMCY_GNRT_CNTOM",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "비상발전기대수"
+        },
+        {
+          "ko": "한전계약전력",
+          "name": "KEPCO_CTRT_ELPWR",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "한전계약전력"
+        },
+        {
+          "ko": "사용전력량",
+          "name": "USE_ELE",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "사용전력량"
+        },
+        {
+          "ko": "전기요금",
+          "name": "ELECTR_CRG",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "전기요금"
+        }
+      ]
+    }
+  ]
+}

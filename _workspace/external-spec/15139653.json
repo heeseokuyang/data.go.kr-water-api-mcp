@@ -1,0 +1,277 @@
+{
+  "id": "15139653",
+  "title": "행정안전부_공유플랫폼_비상급수",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "742",
+  "dataset_name": "비상급수",
+  "interface_id": "DSSP-IF-10691",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "department": "재난정보통신과",
+  "telephone": "044-205-8461",
+  "update_interval": "1일",
+  "domain_tags": "가뭄,폭염,다중밀집시설대형화재,산불",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139653/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=742",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10691",
+  "operations": [
+    {
+      "name": "비상급수",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "재난연도",
+          "name": "MSTN_YR",
+          "type": "",
+          "size": "4",
+          "required": "required",
+          "desc": "재난연도"
+        },
+        {
+          "ko": "재난유형코드",
+          "name": "MSTN_TYPE_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "재난유형코드"
+        },
+        {
+          "ko": "재난일련번호",
+          "name": "MSTN_SN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "재난일련번호"
+        },
+        {
+          "ko": "지역코드",
+          "name": "RGN_CD",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "지역코드"
+        },
+        {
+          "ko": "이력일련번호",
+          "name": "HSTRY_SN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "이력일련번호"
+        },
+        {
+          "ko": "상수도유형코드",
+          "name": "WTSPL_TYPE_CD",
+          "type": "",
+          "size": "5",
+          "required": "required",
+          "desc": "상수도유형코드"
+        },
+        {
+          "ko": "급수활동유형코드",
+          "name": "WASU_ACTV_TYPE_CD",
+          "type": "",
+          "size": "3",
+          "required": "required",
+          "desc": "급수활동유형코드"
+        },
+        {
+          "ko": "급수유형코드",
+          "name": "WASU_TYPE_CD",
+          "type": "",
+          "size": "3",
+          "required": "required",
+          "desc": "급수유형코드"
+        },
+        {
+          "ko": "비상급수지선정일련번호",
+          "name": "EMCY_RSVR_SLCTN_SN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "비상급수지선정일련번호"
+        },
+        {
+          "ko": "인명피해우려지역관리번호",
+          "name": "HULI_DAM_CNCR_RGN_MNG_NO",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "인명피해우려지역관리번호"
+        },
+        {
+          "ko": "급수지명",
+          "name": "RSVR_NM",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "급수지명"
+        },
+        {
+          "ko": "행정동코드",
+          "name": "DONG_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "행정동코드"
+        },
+        {
+          "ko": "법정동코드",
+          "name": "STDG_CD",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "법정동코드"
+        },
+        {
+          "ko": "산주소여부",
+          "name": "MTN_ADDR_YN",
+          "type": "",
+          "size": "1",
+          "required": "required",
+          "desc": "산주소여부"
+        },
+        {
+          "ko": "주지번",
+          "name": "MNLNO",
+          "type": "",
+          "size": "5",
+          "required": "required",
+          "desc": "주지번"
+        },
+        {
+          "ko": "부지번",
+          "name": "SUBLOTNO",
+          "type": "",
+          "size": "5",
+          "required": "required",
+          "desc": "부지번"
+        },
+        {
+          "ko": "도로명상세주소",
+          "name": "RONA_DADDR",
+          "type": "",
+          "size": "300",
+          "required": "required",
+          "desc": "도로명상세주소"
+        },
+        {
+          "ko": "도로명주소코드",
+          "name": "ROAD_NM_ADDR_CD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "도로명주소코드"
+        },
+        {
+          "ko": "주민수",
+          "name": "CTZN_CNT",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "주민수"
+        },
+        {
+          "ko": "급수용량",
+          "name": "WASU_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "급수용량"
+        },
+        {
+          "ko": "도면번호",
+          "name": "FLRPLN_NO",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "도면번호"
+        },
+        {
+          "ko": "선정일자",
+          "name": "SLCTN_YMD",
+          "type": "",
+          "size": "8",
+          "required": "required",
+          "desc": "선정일자"
+        },
+        {
+          "ko": "X좌표",
+          "name": "XCRD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "X좌표"
+        },
+        {
+          "ko": "Y좌표",
+          "name": "YCRD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "Y좌표"
+        },
+        {
+          "ko": "유효데이터구분자",
+          "name": "VLD_DTIN_SPTR",
+          "type": "",
+          "size": "2",
+          "required": "required",
+          "desc": "유효데이터구분자"
+        },
+        {
+          "ko": "최초등록일시",
+          "name": "FRST_REG_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최초등록일시"
+        },
+        {
+          "ko": "최종수정일시",
+          "name": "LAST_MDFCN_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최종수정일시"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15058887",
+  "title": "한국수자원공사_가뭄 광역정수장 운영정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtWdrFltpltOper/operInfoList",
+    "http://apis.data.go.kr/B500001/drghtWdrFltpltOper"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "가뭄 분석을 위한 광역 정수장의 일일 운영 정보 조회 서비스"
+  ],
+  "attachment_files": []
+}

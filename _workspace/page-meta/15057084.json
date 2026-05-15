@@ -1,0 +1,16 @@
+{
+  "id": "15057084",
+  "title": "기상청_지상(방재, AWS)기상관측자료 조회서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1360000/Aws1miInfoService/getAws1miList",
+    "http://apis.data.go.kr/1360000/Aws1miInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "AWS ID, AWS 시각으로 강수량, 기온, 풍향, 풍속 등의 날씨 데이터를 제공한다."
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "15151913",
+  "title": "행정안전부_농촌용수수질측정망",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "3525",
+  "dataset_name": "농촌용수수질측정망",
+  "interface_id": "DSSP-IF-20292",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "한국농어촌공사",
+  "department": "수자원시설처",
+  "telephone": "061-338-5566",
+  "update_interval": "1시간",
+  "domain_tags": "일상생활안전",
+  "data_go_kr_page": "https://www.data.go.kr/data/15151913/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3525",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-20292",
+  "operations": [
+    {
+      "name": "농촌용수수질측정망",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "저수지코드",
+          "name": "RSRVR_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "저수지코드"
+        },
+        {
+          "ko": "계측일시",
+          "name": "MSRN_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "계측일시"
+        },
+        {
+          "ko": "수질검사항목코드",
+          "name": "LOLE",
+          "type": "",
+          "size": "30",
+          "required": "required",
+          "desc": "수질검사항목코드"
+        },
+        {
+          "ko": "수질측정값",
+          "name": "CNL_WALE",
+          "type": "",
+          "size": "30",
+          "required": "required",
+          "desc": "수질측정값"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "15097649",
+  "title": "충청북도_지역하천 통계정보",
+  "org_nm": "충청북도",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15097649/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/chungBukRiverStatDataService/getChungBukRiverStatData",
+    "http://apis.data.go.kr/6430000/chungBukRiverStatDataService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "충청북도",
+    "관리부서명": "AI전략과",
+    "관리부서 전화번호": "var telNo = \"0432208493\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON",
+    "활용신청": "23",
+    "키워드": "환경,지역하천,수질통계,수질변화추이,전월대비",
+    "등록일": "2021-12-29",
+    "수정일": "2025-12-10",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "충청북도_지역하천통계정보 데이터_공공데이터 오픈API 활용가이드.docx"
+  },
+  "operations": [
+    {
+      "name": "충청북도 지역하천들의 전월 대비 측정값 변화량을 파악할 수 있는 통계 데이터 조회 서비스",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키(URL Encode)",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "번호",
+          "name": "NO",
+          "size": "3",
+          "required": "optional",
+          "sample": "1",
+          "desc": "행 번호"
+        },
+        {
+          "ko": "지역명",
+          "name": "SGNR",
+          "size": "6",
+          "required": "optional",
+          "sample": "단양군",
+          "desc": "지역명"
+        },
+        {
+          "ko": "채수 지점번호",
+          "name": "WSPNT",
+          "size": "11",
+          "required": "optional",
+          "sample": "20",
+          "desc": "채수 지점번호"
+        },
+        {
+          "ko": "하천명",
+          "name": "RIVER",
+          "size": "10",
+          "required": "optional",
+          "sample": "매포천2",
+          "desc": "하천명"
+        },
+        {
+          "ko": "전월대비 PH",
+          "name": "CP-PH",
+          "size": "5",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "전월대비 PH"
+        },
+        {
+          "ko": "전월대비 온도",
+          "name": "CP-TEM",
+          "size": "5",
+          "required": "optional",
+          "sample": "-7.54",
+          "desc": "전월대비 온도"
+        },
+        {
+          "ko": "전월대비 EC",
+          "name": "CP-EC",
+          "size": "5",
+          "required": "optional",
+          "sample": "0.04",
+          "desc": "전월대비 EC"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "0",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메세지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "currentPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "perPage",
+          "size": "8",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalRows",
+          "size": "5",
+          "required": "optional",
+          "sample": "1",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "번호",
+          "name": "NO",
+          "size": "3",
+          "required": "optional",
+          "sample": "1",
+          "desc": "행 번호"
+        },
+        {
+          "ko": "지역명",
+          "name": "SGNR",
+          "size": "6",
+          "required": "optional",
+          "sample": "단양군",
+          "desc": "지역명"
+        },
+        {
+          "ko": "채수 지점번호",
+          "name": "WSPNT",
+          "size": "11",
+          "required": "optional",
+          "sample": "20",
+          "desc": "채수 지점번호"
+        },
+        {
+          "ko": "하천명",
+          "name": "RIVER",
+          "size": "10",
+          "required": "optional",
+          "sample": "매포천2",
+          "desc": "하천명"
+        },
+        {
+          "ko": "전월대비 PH",
+          "name": "CP-PH",
+          "size": "5",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "전월대비 PH"
+        },
+        {
+          "ko": "전월대비 온도",
+          "name": "CP-TEM",
+          "size": "5",
+          "required": "optional",
+          "sample": "-7.54",
+          "desc": "전월대비 온도"
+        },
+        {
+          "ko": "전월대비 EC",
+          "name": "CP-EC",
+          "size": "5",
+          "required": "optional",
+          "sample": "0.04",
+          "desc": "전월대비 EC"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

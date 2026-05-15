@@ -1,0 +1,194 @@
+{
+  "id": "15059971",
+  "title": "해양환경공단_해양수질자동측정망 하구 및 만 정점조회 서비스",
+  "org_nm": "해양환경공단",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15059971/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansWemoReInfoService1/getOceansWemoReInfo1",
+    "http://apis.data.go.kr/B553931/service/OceansWemoReInfoService1"
+  ],
+  "meta": {
+    "분류체계": "환경 - 해양환경",
+    "제공기관": "해양환경공단",
+    "관리부서명": "AI디지털융합처",
+    "관리부서 전화번호": "var telNo = \"0234988552\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "75",
+    "키워드": "하구정점,만지역,위치정보,조사정점,공간데이터,관측망,정점코드,해역구분",
+    "등록일": "2020-05-19",
+    "수정일": "2025-11-13",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 5,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "4. 해양환경관리공단_해양수질자동측정망 하구 및 만 정점조회 서비스_수정.docx"
+  },
+  "operations": [
+    {
+      "name": "operation_1",
+      "parameters": [
+        {
+          "ko": "인증키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키 (URL- Encode)",
+          "desc": "공공데이터포털에서 발급받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "100",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "목록건수",
+          "name": "numOfRows",
+          "size": "100",
+          "required": "optional",
+          "sample": "10",
+          "desc": "목록건수"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식 ( XML/JSON ) 값이 없으면 xml로 자동설정됨."
+        },
+        {
+          "ko": "해역명",
+          "name": "OCEAN_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "남해",
+          "desc": "해역명"
+        },
+        {
+          "ko": "정점명",
+          "name": "STNPNT_KOREAN_NM",
+          "size": "50",
+          "required": "optional",
+          "sample": "낙동",
+          "desc": "정점명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 수",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 수"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "2",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "00:성공"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "10",
+          "required": "optional",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "일련번호",
+          "name": "num",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "일련번호"
+        },
+        {
+          "ko": "정점코드",
+          "name": "stnpntCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "002",
+          "desc": "정점코드"
+        },
+        {
+          "ko": "정점한글명",
+          "name": "stnpntKoreanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "낙동명지",
+          "desc": "정점한글명"
+        },
+        {
+          "ko": "해역코드",
+          "name": "oceanCode",
+          "size": "30",
+          "required": "optional",
+          "sample": "02",
+          "desc": "해역코드"
+        },
+        {
+          "ko": "해역명",
+          "name": "oceanNm",
+          "size": "50",
+          "required": "optional",
+          "sample": "남해",
+          "desc": "해역명"
+        },
+        {
+          "ko": "비고",
+          "name": "rm",
+          "size": "100",
+          "required": "optional",
+          "sample": "부산 강서구 명지동 3221-1",
+          "desc": "비고"
+        },
+        {
+          "ko": "경도",
+          "name": "lon",
+          "size": "30",
+          "required": "optional",
+          "sample": "128.9313889000",
+          "desc": "경도"
+        },
+        {
+          "ko": "위도",
+          "name": "lat",
+          "size": "30",
+          "required": "optional",
+          "sample": "35.1066666700",
+          "desc": "위도"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "15057494",
+  "title": "경기도_상수도요금 총괄 집계 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057494/openapi.do",
+  "description": "이 데이터는 시군별 상수도 요금 총괄 현황을 수록한 자료로, 상수도 운영에 따른 요금 부과 실적과 경제적 지표를 종합적으로 제공합니다. 주요 항목으로는 부과량(LEVY_QTY), 부과액(LEVY_AMT), 판매단가(SALE_UNPC), 생산액(PRODCTN_AMT), 생산원가(PRODCTN_PCOST), 현실화율(ACTULZTN_RT) 등이 포함되며, 각 시군별로 수도요금의 책정 및 운영 성과를 정량적으로 분석할 수 있습니다.\r\n판매단가는 수돗물을 공급할 때의 단위당 판매 가격이며, 생산원가는 물을 생산하는 데 소요되는 비용을 나타",
+  "matched_keywords": [
+    "상수도"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "공공행정",
+  "view_cnt": 3478,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_상수도요금 총괄 집계 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

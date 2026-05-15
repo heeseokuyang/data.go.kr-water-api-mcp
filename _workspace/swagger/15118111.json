@@ -1,0 +1,686 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "전북특별자치도 월별 하천 수질측정 현황 조회 서비스는 전북특별자치도 내 주요 하천의 월별 수질 데이터를 제공하는 서비스입니다. 이 데이터는 하천의 오염 정도를 파악하고, \n수질 보전 및 관리를 위한 정책 수립의 기초 자료로 활용됩니다.\n이 데이터는 연도, 월, 시도명, 측정소명, 수심, 수온, 수소이온농도, 용존산소, 생화학적 산소요구량, 화학적 산소요구량 등 기준으로 전북특별자치도 월별 하천 수질측정 목록을 조회하는 서비스를 제공합니다.\n또한, 하천 생태계 건강성 평가, 수질 오염원 분석, 그리고 환경 교육 자료 등으로 활용될 수도 있습니다. ",
+    "version": "1.0.0",
+    "title": "전북특별자치도_월별 하천 수질측정 현황 조회 서비스"
+  },
+  "host": "apis.data.go.kr/6540000/rfcapiWltts",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getWlttsMonthList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "description": "데이터목록",
+                      "properties": {
+                        "list": {
+                          "type": "object",
+                          "description": "list",
+                          "properties": {
+                            "dataNo": {
+                              "type": "string",
+                              "description": "데이터 번호",
+                              "properties": {}
+                            },
+                            "year": {
+                              "type": "string",
+                              "description": "년도",
+                              "properties": {}
+                            },
+                            "month": {
+                              "type": "string",
+                              "description": "월",
+                              "properties": {}
+                            },
+                            "sidoNm": {
+                              "type": "string",
+                              "description": "시도명",
+                              "properties": {}
+                            },
+                            "sigunNm": {
+                              "type": "string",
+                              "description": "시군구 명",
+                              "properties": {}
+                            },
+                            "dongNm": {
+                              "type": "string",
+                              "description": "읍면동 명",
+                              "properties": {}
+                            },
+                            "riNm": {
+                              "type": "string",
+                              "description": "동리 명",
+                              "properties": {}
+                            },
+                            "msrstnNm": {
+                              "type": "string",
+                              "description": "측정소 명",
+                              "properties": {}
+                            },
+                            "dpwt": {
+                              "type": "string",
+                              "description": "수심",
+                              "properties": {}
+                            },
+                            "tpwt": {
+                              "type": "string",
+                              "description": "수온",
+                              "properties": {}
+                            },
+                            "hdiocnt": {
+                              "type": "string",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "dissAcd": {
+                              "type": "string",
+                              "description": "용존산소",
+                              "properties": {}
+                            },
+                            "biOxyDem": {
+                              "type": "string",
+                              "description": "생화학적 산소요구량",
+                              "properties": {}
+                            },
+                            "cheOxyDem": {
+                              "type": "string",
+                              "description": "화학적 산소요구량",
+                              "properties": {}
+                            },
+                            "fltMatt": {
+                              "type": "string",
+                              "description": "부유물질",
+                              "properties": {}
+                            },
+                            "totn": {
+                              "type": "string",
+                              "description": "총질소",
+                              "properties": {}
+                            },
+                            "totp": {
+                              "type": "string",
+                              "description": "총인",
+                              "properties": {}
+                            },
+                            "totc": {
+                              "type": "string",
+                              "description": "초유기탄소",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageIndex": {
+                      "type": "string",
+                      "description": "페이지 인덱스",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "전북특별자치도 월별 하천 수질측정 현황 목록",
+        "description": "년도,시군구명,읍명동명 통해 측정소명,수심,수온,수소이온농도,용존산소,생화학적 산소요구량,화학적 산소요구량 등 현황을 조회하는 전북특별자치도 연평균 대기질 현황 목록 기능",
+        "operationId": "getWlttsMonthList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "syear",
+          "description": "년도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sigunNm",
+          "description": "시군구명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "dongNm",
+          "description": "읍면동명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getWlttsMonthList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "data": {
+              "type": "object",
+              "description": "데이터목록",
+              "properties": {
+                "list": {
+                  "type": "object",
+                  "description": "list",
+                  "properties": {
+                    "dataNo": {
+                      "type": "string",
+                      "description": "데이터 번호"
+                    },
+                    "year": {
+                      "type": "string",
+                      "description": "년도"
+                    },
+                    "month": {
+                      "type": "string",
+                      "description": "월"
+                    },
+                    "sidoNm": {
+                      "type": "string",
+                      "description": "시도명"
+                    },
+                    "sigunNm": {
+                      "type": "string",
+                      "description": "시군구 명"
+                    },
+                    "dongNm": {
+                      "type": "string",
+                      "description": "읍면동 명"
+                    },
+                    "riNm": {
+                      "type": "string",
+                      "description": "동리 명"
+                    },
+                    "msrstnNm": {
+                      "type": "string",
+                      "description": "측정소 명"
+                    },
+                    "dpwt": {
+                      "type": "string",
+                      "description": "수심"
+                    },
+                    "tpwt": {
+                      "type": "string",
+                      "description": "수온"
+                    },
+                    "hdiocnt": {
+                      "type": "string",
+                      "description": "수소이온농도"
+                    },
+                    "dissAcd": {
+                      "type": "string",
+                      "description": "용존산소"
+                    },
+                    "biOxyDem": {
+                      "type": "string",
+                      "description": "생화학적 산소요구량"
+                    },
+                    "cheOxyDem": {
+                      "type": "string",
+                      "description": "화학적 산소요구량"
+                    },
+                    "fltMatt": {
+                      "type": "string",
+                      "description": "부유물질"
+                    },
+                    "totn": {
+                      "type": "string",
+                      "description": "총질소"
+                    },
+                    "totp": {
+                      "type": "string",
+                      "description": "총인"
+                    },
+                    "totc": {
+                      "type": "string",
+                      "description": "초유기탄소"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageIndex": {
+              "type": "string",
+              "description": "페이지 인덱스"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.bigdatahub.go.kr/rfcapi/rest/wltts/getWlttsMonthList",
+      "oprtinNm": "전북특별자치도 월별 하천 수질측정 현황 목록",
+      "oprtinDc": "년도,시군구명,읍명동명 통해 측정소명,수심,수온,수소이온농도,용존산소,생화학적 산소요구량,화학적 산소요구량 등 현황을 조회하는 전북특별자치도 연평균 대기질 현황 목록 기능",
+      "gwSvcNm": "getWlttsMonthList",
+      "operationId": "getWlttsMonthList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrBassValue": "-",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrBassValue": "1",
+          "paramtrDc": "페이지번호",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrBassValue": "10",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "syear",
+          "paramtrBassValue": "2022",
+          "paramtrDc": "년도",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sigunNm",
+          "paramtrBassValue": "장수군",
+          "paramtrDc": "시군구명",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "dongNm",
+          "paramtrBassValue": "번암면",
+          "paramtrDc": "읍면동명",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "data",
+              "paramtrDc": "데이터목록",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-data",
+              "subDefNm": "oper-1-data",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "list",
+                  "paramtrDc": "list",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-list",
+                  "subDefNm": "oper-1-list",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "dataNo",
+                      "paramtrDc": "데이터 번호",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "year",
+                      "paramtrDc": "년도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "month",
+                      "paramtrDc": "월",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sidoNm",
+                      "paramtrDc": "시도명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "sigunNm",
+                      "paramtrDc": "시군구 명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dongNm",
+                      "paramtrDc": "읍면동 명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "riNm",
+                      "paramtrDc": "동리 명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "msrstnNm",
+                      "paramtrDc": "측정소 명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dpwt",
+                      "paramtrDc": "수심",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tpwt",
+                      "paramtrDc": "수온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "hdiocnt",
+                      "paramtrDc": "수소이온농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dissAcd",
+                      "paramtrDc": "용존산소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "biOxyDem",
+                      "paramtrDc": "생화학적 산소요구량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cheOxyDem",
+                      "paramtrDc": "화학적 산소요구량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "fltMatt",
+                      "paramtrDc": "부유물질",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "totn",
+                      "paramtrDc": "총질소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "totp",
+                      "paramtrDc": "총인",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "totc",
+                      "paramtrDc": "초유기탄소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageIndex",
+              "paramtrDc": "페이지 인덱스",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

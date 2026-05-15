@@ -1,0 +1,16 @@
+{
+  "id": "15099040",
+  "title": "한국수자원공사_하수 처리장 폐기물",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/sewerage/sludge/seweragesludgelist",
+    "http://apis.data.go.kr/B500001/sewerage/sludge"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "한국수자원공사에서 운영정인 하수처리장의 월별 탈수슬러지 처리량 정보를 조회하는 서비스"
+  ],
+  "attachment_files": []
+}

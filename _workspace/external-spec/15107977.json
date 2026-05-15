@@ -1,0 +1,28 @@
+{
+  "id": "15107977",
+  "title": "충청남도_지방하천 정보",
+  "org_nm": "충청남도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(충청남도) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.chungnam.go.kr",
+  "external_portal_name": "충청남도",
+  "data_go_kr_page": "https://www.data.go.kr/data/15107977/openapi.do",
+  "description": "하천코드, 하천 명 등을 기준으로 충청남도 행정구역으로 지정된 지방하천의 지류, 하폭, 홍수량, 홍수위를 조회하는 충청남도 지방하천 계획 제원 조회 서비스",
+  "matched_keywords": [
+    "하천",
+    "홍수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2864,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "충청남도_지방하천 정보",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

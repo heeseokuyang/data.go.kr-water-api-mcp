@@ -1,0 +1,29 @@
+{
+  "id": "15059003",
+  "title": "경기도_개인하수 처리시설 관리업체 현황(사업장)",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15059003/openapi.do",
+  "description": "이 데이터는 경기도 31개 시군에서 개인하수 처리시설의 설치 및 관리를 대행하는 업체(소)에 대한 정보를 제공합니다. 주요 항목에는 사업장명, 시군명, 인허가일자 및 취소일자, 영업상태, 소재지 주소(도로명 및 지번), 면적, 전화번호, 환경업무구분, 업종구분, 종별, 주생산품, 배출 및 방지시설 조업시간과 연간가동일수, 위치좌표(WGS84 위도·경도, X/Y좌표) 등이 포함됩니다. 이 데이터는 비공공 하수처리시설의 위생관리 실태 분석, 환경오염 관리 행정의 기반 자료, 민간 환경서비스 시장 현황 파악 등에 활용될 수 있으며, 특히",
+  "matched_keywords": [
+    "하수도",
+    "하수처리",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4308,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_개인하수 처리시설 관리업체 현황(사업장)",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "15142143",
+  "title": "농림수산식품교육문화정보원_지역강수량저수율",
+  "org_nm": "농림수산식품교육문화정보원",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(농림축산식품데이터) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.mafra.go.kr",
+  "external_portal_name": "농림축산식품데이터",
+  "data_go_kr_page": "https://www.data.go.kr/data/15142143/openapi.do",
+  "description": "농림수산식품교육문화정보원에서 제공하는 본 데이터셋은 지역별로 시도별, 월별 및 연간 누적 강수량과 농업용 저수지 저수율을 평년과 비교하여 나타낸 통합 데이터 셋입니다. 이 데이터는 특히 농업 활동에서 필수적인 수자원 관리와 관련하여 매우 중요한 정보를 제공합니다. 농업 종사자들은 이 데이터를 통해 강수량의 변동성을 이해하고, 이를 기반으로 농작물 재배 계획 및 물 관리에 대한 전략을 수립할 수 있습니다. 또한, 각 지역의 강수량 현황과 저수율 정보를 비교 분석함으로써 지역별 농업용수의 가용성을 평가할 수 있습니다. 본 API의 오퍼",
+  "matched_keywords": [
+    "저수지",
+    "용수",
+    "수자원",
+    "농업용수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "농축수산",
+  "view_cnt": 451,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "농림수산식품교육문화정보원_지역강수량저수율",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

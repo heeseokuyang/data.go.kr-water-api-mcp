@@ -1,0 +1,16 @@
+{
+  "id": "15099021",
+  "title": "한국수자원공사_광역상수도 공급량",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/supply_2022/watersupplylist",
+    "http://apis.data.go.kr/B500001/supply_2022"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "광역상수도 유역본부별 월 용수공급량(㎥) 정보를 조회하는 서비스"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,1045 @@
+{
+  "id": "15153328",
+  "title": "행정안전부_댐제원정보",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "697",
+  "dataset_name": "한국수자원공사_댐제원정보",
+  "interface_id": "DSSP-IF-00736",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "한국수자원공사",
+  "department": "수자원운영처",
+  "telephone": "042-629-3530",
+  "update_interval": "30분",
+  "domain_tags": "산사태,지진,풍수해(태풍,호우,대설),다중밀집건축물붕괴대형사고",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153328/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=697",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-00736",
+  "operations": [
+    {
+      "name": "한국수자원공사_댐제원정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "댐코드",
+          "name": "DAM_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "댐코드"
+        },
+        {
+          "ko": "댐명",
+          "name": "DAM_NM",
+          "type": "",
+          "size": "40",
+          "required": "required",
+          "desc": "댐명"
+        },
+        {
+          "ko": "댐구분코드",
+          "name": "DM_SE_CD",
+          "type": "",
+          "size": "2",
+          "required": "required",
+          "desc": "댐구분코드"
+        },
+        {
+          "ko": "댐형식",
+          "name": "DAM_FRM",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "댐형식"
+        },
+        {
+          "ko": "소유역코드",
+          "name": "SUBBASIN_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "소유역코드"
+        },
+        {
+          "ko": "현황",
+          "name": "PRCON",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "현황"
+        },
+        {
+          "ko": "높이",
+          "name": "HGT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "높이"
+        },
+        {
+          "ko": "길이",
+          "name": "LEN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "길이"
+        },
+        {
+          "ko": "체적",
+          "name": "VOLUME",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "체적"
+        },
+        {
+          "ko": "좌안",
+          "name": "LBANK",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "좌안"
+        },
+        {
+          "ko": "우안",
+          "name": "RIBANK",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "우안"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "PBADMS_ZONE_CD",
+          "type": "",
+          "size": "12",
+          "required": "required",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "나머지주소",
+          "name": "RMNS_ADDR",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "나머지주소"
+        },
+        {
+          "ko": "하천코드",
+          "name": "RVR_CD",
+          "type": "",
+          "size": "7",
+          "required": "required",
+          "desc": "하천코드"
+        },
+        {
+          "ko": "하천명",
+          "name": "RVR_NM",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "하천명"
+        },
+        {
+          "ko": "정상표고",
+          "name": "NML_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "정상표고"
+        },
+        {
+          "ko": "일류문표고",
+          "name": "DGATE_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "일류문표고"
+        },
+        {
+          "ko": "TMX좌표",
+          "name": "TM_XCRD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "TMX좌표"
+        },
+        {
+          "ko": "TMY좌표",
+          "name": "TM_YCRD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "TMY좌표"
+        },
+        {
+          "ko": "댐차수구조",
+          "name": "DAM_CYCL_RSC",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "댐차수구조"
+        },
+        {
+          "ko": "댐차수재료",
+          "name": "DAM_CYCL_MTRL",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "댐차수재료"
+        },
+        {
+          "ko": "유역면적",
+          "name": "DRAR",
+          "type": "",
+          "size": "19",
+          "required": "required",
+          "desc": "유역면적"
+        },
+        {
+          "ko": "유역면적비율",
+          "name": "DRAR_AREA_RT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유역면적비율"
+        },
+        {
+          "ko": "유역면적량",
+          "name": "DRAR_AREA_QTY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유역면적량"
+        },
+        {
+          "ko": "유역평균강우량",
+          "name": "DRARAVG_RNFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유역평균강우량"
+        },
+        {
+          "ko": "유역면적비율",
+          "name": "RSARA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유역면적비율"
+        },
+        {
+          "ko": "계획홍수위",
+          "name": "PLAN_FLLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "계획홍수위"
+        },
+        {
+          "ko": "계획홍수위용량",
+          "name": "PLAN_FLLE_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "계획홍수위용량"
+        },
+        {
+          "ko": "상시만수위",
+          "name": "ODTM_FWLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "상시만수위"
+        },
+        {
+          "ko": "상시만수위용량",
+          "name": "ODTM_FWLE_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "상시만수위용량"
+        },
+        {
+          "ko": "홍수기간제한용량",
+          "name": "FLOD_PRD_LMT_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "홍수기간제한용량"
+        },
+        {
+          "ko": "홍수기간제한수위",
+          "name": "FLOD_PRD_LMT_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "홍수기간제한수위"
+        },
+        {
+          "ko": "홍수조절용량",
+          "name": "FLOD_ADJS_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "홍수조절용량"
+        },
+        {
+          "ko": "저수위",
+          "name": "LOLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "저수위"
+        },
+        {
+          "ko": "저수위용량",
+          "name": "LOLE_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "저수위용량"
+        },
+        {
+          "ko": "공급가능수위",
+          "name": "SPLY_PSBLTY_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "공급가능수위"
+        },
+        {
+          "ko": "총저수용량",
+          "name": "GRS_REWA_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "총저수용량"
+        },
+        {
+          "ko": "유효저수용량",
+          "name": "VLD_REWA_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유효저수용량"
+        },
+        {
+          "ko": "용량",
+          "name": "CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "용량"
+        },
+        {
+          "ko": "비상용수공급설비용량",
+          "name": "EMCY_WTR_SPLY_ACMD_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상용수공급설비용량"
+        },
+        {
+          "ko": "공급불가능용량",
+          "name": "SPLY_IMLE_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "공급불가능용량"
+        },
+        {
+          "ko": "저수지길이",
+          "name": "RSRVR_LEN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "저수지길이"
+        },
+        {
+          "ko": "설계홍수량",
+          "name": "DESIGN_FLOD_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "설계홍수량"
+        },
+        {
+          "ko": "발원지거리",
+          "name": "UORI_DSTNC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발원지거리"
+        },
+        {
+          "ko": "하수길이",
+          "name": "DRNG_LEN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "하수길이"
+        },
+        {
+          "ko": "사수위",
+          "name": "TOPDEADSTOG",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "사수위"
+        },
+        {
+          "ko": "방수위",
+          "name": "TAILWATERELE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "방수위"
+        },
+        {
+          "ko": "발전최고수위",
+          "name": "ELGE_HGHST_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전최고수위"
+        },
+        {
+          "ko": "발전시설용량",
+          "name": "ELGE_FCLT_CPC",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전시설용량"
+        },
+        {
+          "ko": "연간발전량",
+          "name": "ANL_ELGE_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "연간발전량"
+        },
+        {
+          "ko": "정격낙차",
+          "name": "RTD_FALLHD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "정격낙차"
+        },
+        {
+          "ko": "정격사용수량",
+          "name": "RTD_USE_QTY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "정격사용수량"
+        },
+        {
+          "ko": "총발전기수량",
+          "name": "GRS_GNRT_QTY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "총발전기수량"
+        },
+        {
+          "ko": "발전기형식",
+          "name": "GNRT_FRM",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "발전기형식"
+        },
+        {
+          "ko": "전수비",
+          "name": "TRNSRT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "전수비"
+        },
+        {
+          "ko": "발전방류수위",
+          "name": "ELGE_DWSE_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전방류수위"
+        },
+        {
+          "ko": "발전최대사용량",
+          "name": "ELGE_MAX_USQTY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전최대사용량"
+        },
+        {
+          "ko": "수차발전기형식",
+          "name": "WTRWHL_GNRT_FRM",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "수차발전기형식"
+        },
+        {
+          "ko": "계획방류량",
+          "name": "PLAN_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "계획방류량"
+        },
+        {
+          "ko": "최대방류량",
+          "name": "MAX_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "최대방류량"
+        },
+        {
+          "ko": "무피해방류량",
+          "name": "DMGL_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "무피해방류량"
+        },
+        {
+          "ko": "연간용수공급계획량",
+          "name": "ANL_WTR_SPLY_PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "연간용수공급계획량"
+        },
+        {
+          "ko": "계획량",
+          "name": "PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "계획량"
+        },
+        {
+          "ko": "관계용수계획량",
+          "name": "REL_WTR_PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "관계용수계획량"
+        },
+        {
+          "ko": "하천유지용수계획량",
+          "name": "RVR_MNNC_WTR_PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "하천유지용수계획량"
+        },
+        {
+          "ko": "월류점표고",
+          "name": "BWATERPOINT_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "월류점표고"
+        },
+        {
+          "ko": "월류문표고",
+          "name": "BWATERGATE_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "월류문표고"
+        },
+        {
+          "ko": "문비개수",
+          "name": "GATE_CONT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "문비개수"
+        },
+        {
+          "ko": "문비형식",
+          "name": "GATE_FRM",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "문비형식"
+        },
+        {
+          "ko": "문비크기",
+          "name": "GATE_SZ",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "문비크기"
+        },
+        {
+          "ko": "여수로설계빈도",
+          "name": "SPLW_DESIGN_FRCY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "여수로설계빈도"
+        },
+        {
+          "ko": "여수로설계홍수량",
+          "name": "SPLW_DESIGN_FLOD_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "여수로설계홍수량"
+        },
+        {
+          "ko": "여수로설계방류량",
+          "name": "SPLW_DESIGN_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "여수로설계방류량"
+        },
+        {
+          "ko": "비상방류설비표고",
+          "name": "EMCY_DWSE_ACMD_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상방류설비표고"
+        },
+        {
+          "ko": "비상방류설비관로규모",
+          "name": "EMCY_DWSE_ACMD_PILI_SCL",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "비상방류설비관로규모"
+        },
+        {
+          "ko": "비상방류설비최대방류량",
+          "name": "EMCY_DWSE_ACMD_MAX_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상방류설비최대방류량"
+        },
+        {
+          "ko": "비상방류설비유입표고",
+          "name": "EMCY_DWSE_ACMD_INFL_ALTD",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상방류설비유입표고"
+        },
+        {
+          "ko": "비상방류설비방수위",
+          "name": "EMCY_DWSE_ACMD_TAILWATERELE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상방류설비방수위"
+        },
+        {
+          "ko": "상시방류설비관로규모",
+          "name": "ODTM_DWSE_ACMD_PILI_SCL",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "상시방류설비관로규모"
+        },
+        {
+          "ko": "상시방류설비최대방류량",
+          "name": "ODTM_DWSE_ACMD_MAX_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "상시방류설비최대방류량"
+        },
+        {
+          "ko": "보고서명",
+          "name": "RPTP_NM",
+          "type": "",
+          "size": "256",
+          "required": "required",
+          "desc": "보고서명"
+        },
+        {
+          "ko": "관리기관명칭",
+          "name": "MNG_INST_NM",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "관리기관명칭"
+        },
+        {
+          "ko": "수몰면적",
+          "name": "BESUBMERG_AREA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "수몰면적"
+        },
+        {
+          "ko": "수몰인수",
+          "name": "BESUBMERG_ACPTN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "수몰인수"
+        },
+        {
+          "ko": "수몰세대수",
+          "name": "BESUBMERG_NOHO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "수몰세대수"
+        },
+        {
+          "ko": "시작일자",
+          "name": "BGNG_YMD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시작일자"
+        },
+        {
+          "ko": "준공일자",
+          "name": "CMCN_YMD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "준공일자"
+        },
+        {
+          "ko": "사업코드",
+          "name": "BIZ_CD",
+          "type": "",
+          "size": "4",
+          "required": "required",
+          "desc": "사업코드"
+        },
+        {
+          "ko": "총사업비",
+          "name": "TPCO",
+          "type": "",
+          "size": "15",
+          "required": "required",
+          "desc": "총사업비"
+        },
+        {
+          "ko": "국고사업비",
+          "name": "NATR_PJTCO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "국고사업비"
+        },
+        {
+          "ko": "지방사업비",
+          "name": "LCL_PJTCO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "지방사업비"
+        },
+        {
+          "ko": "농민조합자금",
+          "name": "FAAS_FNDS",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "농민조합자금"
+        },
+        {
+          "ko": "금액",
+          "name": "AMT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "금액"
+        },
+        {
+          "ko": "외자금액",
+          "name": "FRCPTL_AMT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "외자금액"
+        },
+        {
+          "ko": "기타자금",
+          "name": "ETC_FNDS",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "기타자금"
+        },
+        {
+          "ko": "비상용수공급설비설치방법",
+          "name": "EMCY_WTR_SPLY_ACMD_INSTL_MTHD_",
+          "type": "",
+          "size": "500",
+          "required": "required",
+          "desc": "비상용수공급설비설치방법"
+        },
+        {
+          "ko": "비상용수공급설비위치",
+          "name": "EMCY_WTR_SPLY_ACMD_PSTN",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "비상용수공급설비위치"
+        },
+        {
+          "ko": "비상용수공급설비",
+          "name": "EMCY_WTR_SPLY_ACMD",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "비상용수공급설비"
+        },
+        {
+          "ko": "비상용수공급설비비고",
+          "name": "EMCY_WTR_SPLY_ACMD_RMRK",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "비상용수공급설비비고"
+        },
+        {
+          "ko": "상당수위",
+          "name": "WRFL_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "상당수위"
+        },
+        {
+          "ko": "유역평균우량",
+          "name": "DRAR_AVG_THEX",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유역평균우량"
+        },
+        {
+          "ko": "유입량",
+          "name": "INFLOW",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유입량"
+        },
+        {
+          "ko": "작성",
+          "name": "WRT",
+          "type": "",
+          "size": "8",
+          "required": "required",
+          "desc": "작성"
+        },
+        {
+          "ko": "비고",
+          "name": "RMRK",
+          "type": "",
+          "size": "2000",
+          "required": "required",
+          "desc": "비고"
+        },
+        {
+          "ko": "기존댐코드",
+          "name": "EXS_DAM_CD",
+          "type": "",
+          "size": "7",
+          "required": "required",
+          "desc": "기존댐코드"
+        },
+        {
+          "ko": "댐순번",
+          "name": "DAM_SENU",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "댐순번"
+        },
+        {
+          "ko": "최고수위",
+          "name": "HGHST_WALE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "최고수위"
+        },
+        {
+          "ko": "수위방류기준",
+          "name": "WALE_DWSE_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "수위방류기준"
+        },
+        {
+          "ko": "제한수위기준",
+          "name": "LMT_WALE_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "제한수위기준"
+        },
+        {
+          "ko": "발전방류가능량",
+          "name": "ELGE_DWSE_PSBLTY_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전방류가능량"
+        },
+        {
+          "ko": "MM유입량",
+          "name": "MMIQTY",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "MM유입량"
+        },
+        {
+          "ko": "계획홍수위기준",
+          "name": "PLAN_FLLE_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "계획홍수위기준"
+        },
+        {
+          "ko": "상시만수위기준",
+          "name": "ODTM_FWLE_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "상시만수위기준"
+        },
+        {
+          "ko": "유효용량기준",
+          "name": "VLD_CPC_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "유효용량기준"
+        },
+        {
+          "ko": "홍수용량기준",
+          "name": "FLOD_CPC_CRTR",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "홍수용량기준"
+        },
+        {
+          "ko": "만수면적",
+          "name": "FILLWATER_AREA",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "만수면적"
+        },
+        {
+          "ko": "비상용수공급량",
+          "name": "EMCY_WTR_SPLY_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "비상용수공급량"
+        },
+        {
+          "ko": "총용수공급계획량",
+          "name": "GRS_WTR_SPLY_PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "총용수공급계획량"
+        },
+        {
+          "ko": "사용여부",
+          "name": "USE_YN",
+          "type": "",
+          "size": "1",
+          "required": "required",
+          "desc": "사용여부"
+        },
+        {
+          "ko": "매핑코드",
+          "name": "MPNG_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "매핑코드"
+        },
+        {
+          "ko": "매핑코드2",
+          "name": "MPNG_CD_2",
+          "type": "",
+          "size": "4",
+          "required": "required",
+          "desc": "매핑코드2"
+        },
+        {
+          "ko": "관리기관",
+          "name": "MNG_INST",
+          "type": "",
+          "size": "5",
+          "required": "required",
+          "desc": "관리기관"
+        },
+        {
+          "ko": "행정안전부입수일시",
+          "name": "MAAS_OBNT_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "행정안전부입수일시"
+        }
+      ]
+    }
+  ]
+}

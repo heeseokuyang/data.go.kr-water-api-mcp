@@ -1,0 +1,13 @@
+{
+  "id": "15153112",
+  "title": "행정안전부_불투수면비율",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "재난안전데이터(safetydata)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

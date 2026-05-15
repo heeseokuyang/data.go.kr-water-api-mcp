@@ -1,0 +1,178 @@
+{
+  "id": "15098662",
+  "title": "한국수자원공사_국민체감형 가뭄메시지 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15098662/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtWaterMsg/infoList",
+    "http://apis.data.go.kr/B500001/drghtWaterMsg"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "47",
+    "키워드": "가뭄,국민체감형가뭄,국민체감형메시지,가뭄메세지,체감형",
+    "등록일": "2022-01-28",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 심의승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "KW-DR-AN-04_기술문서_한국수자원공사_국민체감형가뭄메시지정보.docx"
+  },
+  "operations": [
+    {
+      "name": "국민체감형 가뭄메시지 정보 조회",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "응답 결과 형태",
+          "name": "_type",
+          "size": "5",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "응답 결과 형태 : json,xml"
+        },
+        {
+          "ko": "검색 시작 일자",
+          "name": "stDt",
+          "size": "6",
+          "required": "optional",
+          "sample": "202201",
+          "desc": "검색 시작 일자"
+        },
+        {
+          "ko": "검색 종료 일자",
+          "name": "edDt",
+          "size": "6",
+          "required": "optional",
+          "sample": "202201",
+          "desc": "검색 종료 일자"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "분석일자",
+          "name": "drghtFrcstPresnatnDt",
+          "size": "6",
+          "required": "optional",
+          "sample": "202201",
+          "desc": "분석일자"
+        },
+        {
+          "ko": "시군명",
+          "name": "sigunNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "보령시",
+          "desc": "시군명"
+        },
+        {
+          "ko": "생활 및 공업용수 가뭄 정보",
+          "name": "frcstLiv",
+          "size": "100",
+          "required": "optional",
+          "sample": "경계",
+          "desc": "생활 및 공업용수가뭄 단계 정보"
+        },
+        {
+          "ko": "생활 및 공업용수 체감형 가뭄메시지",
+          "name": "frcstLivMsg",
+          "size": "500",
+          "required": "optional",
+          "sample": "보령시는(은) 현재 심한가뭄으로 보령댐의 물의 양이 평상시의 절반정도로 부족한 상태입니다. 제한 및 운반급수가 예상되어 생활용수 부족 상황이 발생할 수 있으므로 절수형 용품 설치,사용 등을 통해 생활속 물절약 실천이 절실합니다.",
+          "desc": "생활 및 공업용수 체감형 가뭄메시지 정보"
+        },
+        {
+          "ko": "농업용수 가뭄정보",
+          "name": "frcstFarm",
+          "size": "100",
+          "required": "optional",
+          "sample": "정상",
+          "desc": "농업용수 가뭄단계 정보"
+        },
+        {
+          "ko": "농업용수 체감형 가뭄메시지",
+          "name": "frcstFarmMsg",
+          "size": "2000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "농업용수 체감형 가뭄메시지 정보"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

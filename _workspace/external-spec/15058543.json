@@ -1,0 +1,30 @@
+{
+  "id": "15058543",
+  "title": "경기도_먹는물 수질검사기관 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058543/openapi.do",
+  "description": "이 데이터는 경기도 각 시군에 위치한 먹는물 수질검사기관의 현황을 정리한 자료로, 검사기관명, 지정기관명, 소재지, 연락처 등 행정 및 위치 정보를 포함하고 있습니다. 수질검사기관은 먹는물의 안전성과 수질 기준 적합 여부를 확인하기 위한 공인된 기관으로, 각 지역별 상하수도사업소, 민간분석기관 등이 포함됩니다. 이 자료는 먹는물 수질관리 체계 점검, 지역별 검사기관 지정 현황 분석, 지역 간 검사역량 분포 비교, 음용수 안전성 확보 방안 수립 등 다양한 환경 및 공공보건 목적에 활용될 수 있습니다.",
+  "matched_keywords": [
+    "하수도",
+    "수도사업",
+    "용수",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3805,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_먹는물 수질검사기관 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

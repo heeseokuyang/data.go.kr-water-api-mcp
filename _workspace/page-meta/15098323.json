@@ -1,0 +1,16 @@
+{
+  "id": "15098323",
+  "title": "세종특별자치시_세종특별자치시 공공하수처리 시설현황 조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/5690000/sjPubSewage/sj_00000130",
+    "http://apis.data.go.kr/5690000/sjPubSewage"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "세종특별자치시 공공하수처리 시설현황에 대한 정보를 제공합니다."
+  ],
+  "attachment_files": []
+}

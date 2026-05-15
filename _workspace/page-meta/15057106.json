@@ -1,0 +1,16 @@
+{
+  "id": "15057106",
+  "title": "한국수자원공사_생공용수 가뭄 예경보 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtFrcstAlarmLniwtr/frcstInfoList",
+    "http://apis.data.go.kr/B500001/drghtFrcstAlarmLniwtr"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "생공용수 가뭄 예보, 경보 조회 서비스"
+  ],
+  "attachment_files": []
+}

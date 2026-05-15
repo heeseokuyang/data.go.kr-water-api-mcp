@@ -1,0 +1,16 @@
+{
+  "id": "15040628",
+  "title": "부산광역시_하천 수질(자동측정망) 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/RiverQualityService/getRiverQualityStation",
+    "http://apis.data.go.kr/6260000/RiverQualityService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "부산시 하천수질(자동측정망) 측정소별 정보(날짜시간, 측정소명, 수온, 염분 등) 제공"
+  ],
+  "attachment_files": []
+}

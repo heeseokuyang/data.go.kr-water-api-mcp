@@ -1,0 +1,15 @@
+{
+  "id": "15034538",
+  "title": "전국소방용수시설표준데이터",
+  "type": "A_RICH",
+  "endpoints": [
+    "https://api.data.go.kr/openapi/tn_pubr_public_ffus_wtrcns_api"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "미리보기"
+  ],
+  "attachment_files": []
+}

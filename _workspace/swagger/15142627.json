@@ -1,0 +1,1711 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "환경부 국립환경과학원의 환경영향평가 사업의 수질조사 개요, 조사, 예측의 속성정보 제공 및 공간정보(조사지점) 등에 대한 정보를 제공하는 서비스입니다.\n조사속성에는 조사차수, 조사지점, 주소, 좌표와 함께 클로로필-a(㎎/ℓ), 수온(˚C), 수소이온농도, 용존산소량(㎎/ℓ), 부유물질량(㎎/ℓ), 화학적산소요구량(㎎/ℓ)등 다양한 정보를 포함하며, 개요속성조회는 사업시행전 BOD 배출부하량(kg/일), 사업시행전 T-P 배출부하량(kg/일), 사업시행후 BOD 배출부하량(kg/일), 사업시행후 T-P 배출부하량(kg/일), 물재이용여부, 공공처리시설 연계 처리 여부등 다양한 정보를 제공합니다.\n용수량속성조회에서는 시간최대급수(용수)량(m3/일), 계획급수(용수)인구, 단위급수(용수)량(L/인∙일), 일최대급수(용수)량(m3/일)의 정보를 제공합니다.\n조사지점에 대한 공간정보는 WMS 및 WFS 형태로 제공되며, 사용자는 좌표체계, 반환 이미지 타입, 배경 이미지 포함 여부, 이미지 너비/높이 등의 설정을 통해 특정 좌표 기준의 수질 조사지점 포인트 이미지를 조회할 수 있습니다.",
+    "version": "1.0.0",
+    "title": "환경부 국립환경과학원_환경영향평가 수질정보 서비스"
+  },
+  "host": "apis.data.go.kr/1480523/WaterqualityServices",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getIvstgWFS": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "the_geom": {
+                  "type": "string",
+                  "description": "피쳐의 공간 좌표 데이터",
+                  "properties": {}
+                },
+                "OBJECTID": {
+                  "type": "string",
+                  "description": "공간데이터를 구성하는 인덱스값",
+                  "properties": {}
+                },
+                "MGTNO": {
+                  "type": "string",
+                  "description": "환경영향평가 사업코드",
+                  "properties": {}
+                },
+                "IVSTG_GB": {
+                  "type": "string",
+                  "description": "사업내의 연돌명",
+                  "properties": {}
+                },
+                "IVSTG_SPOT": {
+                  "type": "string",
+                  "description": "사업지점명",
+                  "properties": {}
+                },
+                "OPERT_MTH": {
+                  "type": "string",
+                  "description": "해당 공간데이타 구축 방법",
+                  "properties": {}
+                },
+                "USE_YN": {
+                  "type": "string",
+                  "description": "해당 공간데이터 값의 유효여부",
+                  "properties": {}
+                },
+                "SHAPE_Leng": {
+                  "type": "string",
+                  "description": "해당 공간에 대한 길이",
+                  "properties": {}
+                },
+                "SHAPE_Area": {
+                  "type": "string",
+                  "description": "해당 공간에 대한 면적",
+                  "properties": {}
+                },
+                "RGD_DT": {
+                  "type": "string",
+                  "description": "등록일",
+                  "properties": {}
+                },
+                "MODI_DT": {
+                  "type": "string",
+                  "description": "수정일",
+                  "properties": {}
+                },
+                "IVSTG_DT": {
+                  "type": "string",
+                  "description": "조사일",
+                  "properties": {}
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조사지점WFS조회",
+        "description": "공간좌표를 기준으로 수질 조사지점의 피쳐 정보를 조회",
+        "operationId": "getIvstgWFS",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "srsName",
+          "description": "반환되어야 할 피처의 기하에 사용되어야 할 WFS가 지원하는 SRS",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "maxFeatures",
+          "description": "요청에 대한 응답으로 WFS가 반환해야하는 피처의 최대 값",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "요청에 대하여 WFS가 어떻게 응답할 것인지 정의. results 값은 요청된 모든 피처를 포함하는 완전한 응답이 생성되어야 함을 나타내며, hits 값은 피처의 개수만이 반환되어야 함을 의미",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "bbox",
+          "description": "좌표로 이루어진 사각형 안에 담겨 있는 (또는 부분적으로 걸쳐 있는) 피처를 검색. 좌표 순서는 사용되는 좌표 시스템을 따름.",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getInfo": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    },
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "ugrwtrRm": {
+                      "type": "string",
+                      "description": "지하수 비고",
+                      "properties": {}
+                    },
+                    "mgtno": {
+                      "type": "string",
+                      "description": "사업코드",
+                      "properties": {}
+                    },
+                    "bfeBodPlulod": {
+                      "type": "string",
+                      "description": "사업시행전 BOD 배출부하량(kg/일)",
+                      "properties": {}
+                    },
+                    "bfeTpPlulod": {
+                      "type": "string",
+                      "description": "사업시행전 T-P 배출부하량(kg/일)",
+                      "properties": {}
+                    },
+                    "aftBodPlulod": {
+                      "type": "string",
+                      "description": "사업시행후 BOD 배출부하량(kg/일)",
+                      "properties": {}
+                    },
+                    "aftTpPlulod": {
+                      "type": "string",
+                      "description": "사업시행후 T-P 배출부하량(kg/일)",
+                      "properties": {}
+                    },
+                    "wtrReuseYn": {
+                      "type": "string",
+                      "description": "물재이용여부",
+                      "properties": {}
+                    },
+                    "ptfctCntcYn": {
+                      "type": "string",
+                      "description": "공공처리시설 연계 처리 여부",
+                      "properties": {}
+                    },
+                    "itfctBodDnsty": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출농도(BOD) (㎎/ℓ)",
+                      "properties": {}
+                    },
+                    "itfctBodQy": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출량(BOD) (m3/일)",
+                      "properties": {}
+                    },
+                    "itfctCodDnsty": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출농도(COD) (㎎/ℓ)",
+                      "properties": {}
+                    },
+                    "itfctCodQy": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출량(COD) (m3/일)",
+                      "properties": {}
+                    },
+                    "itfctSsDnsty": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출농도(SS) (㎎/ℓ)",
+                      "properties": {}
+                    },
+                    "itfctSsQy": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출량(SS) (m3/일)",
+                      "properties": {}
+                    },
+                    "itfctTnDnsty": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출농도(T-N) (㎎/ℓ)",
+                      "properties": {}
+                    },
+                    "itfctTnQy": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출량(T-N) (m3/일)",
+                      "properties": {}
+                    },
+                    "itfctTpDnsty": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출농도(T-P) (㎎/ℓ)",
+                      "properties": {}
+                    },
+                    "itfctTpQy": {
+                      "type": "string",
+                      "description": "개별처리시설의 오염원 배출량(T-P) (m3/일)",
+                      "properties": {}
+                    },
+                    "jrjYn": {
+                      "type": "string",
+                      "description": "저류지 유무",
+                      "properties": {}
+                    },
+                    "jjrjYn": {
+                      "type": "string",
+                      "description": "지하저류조 유무",
+                      "properties": {}
+                    },
+                    "igsjYn": {
+                      "type": "string",
+                      "description": "인공습지 유무",
+                      "properties": {}
+                    },
+                    "ygpjYn": {
+                      "type": "string",
+                      "description": "유공포장(투수성포장) 유무",
+                      "properties": {}
+                    },
+                    "ctjrjYn": {
+                      "type": "string",
+                      "description": "침투저류지 유무",
+                      "properties": {}
+                    },
+                    "ctdrYn": {
+                      "type": "string",
+                      "description": "침투도랑 유무",
+                      "properties": {}
+                    },
+                    "ssygdYn": {
+                      "type": "string",
+                      "description": "식생여과대 유무",
+                      "properties": {}
+                    },
+                    "sssrYn": {
+                      "type": "string",
+                      "description": "식생수로 유무",
+                      "properties": {}
+                    },
+                    "sscrjYn": {
+                      "type": "string",
+                      "description": "식생체류지 유무",
+                      "properties": {}
+                    },
+                    "smjbhbYn": {
+                      "type": "string",
+                      "description": "식물재배화분 유무",
+                      "properties": {}
+                    },
+                    "nmygsjYn": {
+                      "type": "string",
+                      "description": "나무여과상자 유무",
+                      "properties": {}
+                    },
+                    "yghssYn": {
+                      "type": "string",
+                      "description": "여과형시설 유무",
+                      "properties": {}
+                    },
+                    "yrhssYn": {
+                      "type": "string",
+                      "description": "와류형시설 유무",
+                      "properties": {}
+                    },
+                    "scrhssYn": {
+                      "type": "string",
+                      "description": "스크린형 시설 유무",
+                      "properties": {}
+                    },
+                    "ajcjcrhssYn": {
+                      "type": "string",
+                      "description": "응집 침전 처리형 시설 유무",
+                      "properties": {}
+                    },
+                    "ugrwtrQy": {
+                      "type": "string",
+                      "description": "지하수함양량(m3/일)",
+                      "properties": {}
+                    },
+                    "ugrwtrDevlopqy": {
+                      "type": "string",
+                      "description": "지하수개발가능량(m3/일)",
+                      "properties": {}
+                    },
+                    "ugrwtrWpqy": {
+                      "type": "string",
+                      "description": "지하수 적정채수량(양수량) (m3/일)",
+                      "properties": {}
+                    },
+                    "ugrwtrAffcra": {
+                      "type": "string",
+                      "description": "영향반경(m)",
+                      "properties": {}
+                    },
+                    "ugrwtrAnalsYn": {
+                      "type": "string",
+                      "description": "지하수모델링유무",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "개요속성조회",
+        "description": "환경영향평가 사업구역을 기준으로 수질 개요의 속성을 조회",
+        "operationId": "getInfo",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "mgtNo",
+          "description": "환경영향평가 사업코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답받을 xml/json 타입",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getIvstg": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "ivstgGbs": {
+                      "type": "object",
+                      "description": "조사지점배열",
+                      "properties": {
+                        "ivstgGb": {
+                          "type": "string",
+                          "description": "조사구분",
+                          "properties": {}
+                        },
+                        "ivstgs": {
+                          "type": "object",
+                          "description": "조사지점배열",
+                          "properties": {
+                            "ydnts": {
+                              "type": "string",
+                              "description": "Y좌표(UTM-K GRS80 (EPSG:5179)좌표계)",
+                              "properties": {}
+                            },
+                            "odrs": {
+                              "type": "object",
+                              "description": "조사지점배열",
+                              "properties": {
+                                "cpaVal": {
+                                  "type": "string",
+                                  "description": "클로로필-a(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "ivstgOdr": {
+                                  "type": "string",
+                                  "description": "조사차수",
+                                  "properties": {}
+                                },
+                                "ivstgBgnde": {
+                                  "type": "string",
+                                  "description": "조사시작일",
+                                  "properties": {}
+                                },
+                                "ivstgEndde": {
+                                  "type": "string",
+                                  "description": "조사종료일",
+                                  "properties": {}
+                                },
+                                "waterTp": {
+                                  "type": "string",
+                                  "description": "수온(˚C)",
+                                  "properties": {}
+                                },
+                                "phVal": {
+                                  "type": "string",
+                                  "description": "수소이온농도",
+                                  "properties": {}
+                                },
+                                "doVal": {
+                                  "type": "string",
+                                  "description": "용존산소량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "ssVal": {
+                                  "type": "string",
+                                  "description": "부유물질량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "codVal": {
+                                  "type": "string",
+                                  "description": "화학적산소요구량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "ftcVal": {
+                                  "type": "string",
+                                  "description": "총대장균군(MPN/100㎖)",
+                                  "properties": {}
+                                },
+                                "fcVal": {
+                                  "type": "string",
+                                  "description": "분원성 대장균군(MPN/100㎖)",
+                                  "properties": {}
+                                },
+                                "tnVal": {
+                                  "type": "string",
+                                  "description": "총질소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "tpVal": {
+                                  "type": "string",
+                                  "description": "총인(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "bodVal": {
+                                  "type": "string",
+                                  "description": "생물화학적산소요구량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "tocVal": {
+                                  "type": "string",
+                                  "description": "총유기탄소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "fluxVal": {
+                                  "type": "string",
+                                  "description": "유량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "ugnVal": {
+                                  "type": "string",
+                                  "description": "유기인(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "absVal": {
+                                  "type": "string",
+                                  "description": "음이온계면활성제(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "cdmVal": {
+                                  "type": "string",
+                                  "description": "카드뮴(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "pbVal": {
+                                  "type": "string",
+                                  "description": "납(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "pcbVal": {
+                                  "type": "string",
+                                  "description": "폴리클로리네이티드비페닐(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "cnVal": {
+                                  "type": "string",
+                                  "description": "시안(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "hgVal": {
+                                  "type": "string",
+                                  "description": "수은(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "cr6Val": {
+                                  "type": "string",
+                                  "description": "6가크롬(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "asVal": {
+                                  "type": "string",
+                                  "description": "비소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "ctVal": {
+                                  "type": "string",
+                                  "description": "사염화탄소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "deVal": {
+                                  "type": "string",
+                                  "description": "1,2-디클로로에탄(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "teVal": {
+                                  "type": "string",
+                                  "description": "테트라디크로로에탄(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "dmVal": {
+                                  "type": "string",
+                                  "description": "디클로로메탄(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "bzVal": {
+                                  "type": "string",
+                                  "description": "벤젠(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "cfVal": {
+                                  "type": "string",
+                                  "description": "클로로포름(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "dehfVal": {
+                                  "type": "string",
+                                  "description": "디에틸헥실프탈레이트(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "amVal": {
+                                  "type": "string",
+                                  "description": "안티몬(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "dxVal": {
+                                  "type": "string",
+                                  "description": "1,4-다이옥세인(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "faVal": {
+                                  "type": "string",
+                                  "description": "포름알데히드(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "hbVal": {
+                                  "type": "string",
+                                  "description": "핵사클로로벤젠(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "kmno4Cnsmpqy": {
+                                  "type": "string",
+                                  "description": "KMnO4소비량(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "tssVal": {
+                                  "type": "string",
+                                  "description": "증발잔류물(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "no3Val": {
+                                  "type": "string",
+                                  "description": "질산성질소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "nhVal": {
+                                  "type": "string",
+                                  "description": "암모니아성질소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "soVal": {
+                                  "type": "string",
+                                  "description": "황산이온(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "fVal": {
+                                  "type": "string",
+                                  "description": "불소(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "feVal": {
+                                  "type": "string",
+                                  "description": "철(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "znVal": {
+                                  "type": "string",
+                                  "description": "아연(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "pnVal": {
+                                  "type": "string",
+                                  "description": "페놀(㎎/ℓ)",
+                                  "properties": {}
+                                },
+                                "envrnGrad": {
+                                  "type": "string",
+                                  "description": "환경기준등급",
+                                  "properties": {}
+                                },
+                                "ugrwtrPrpos": {
+                                  "type": "string",
+                                  "description": "지하수용도",
+                                  "properties": {}
+                                },
+                                "ugrwtrDkps": {
+                                  "type": "string",
+                                  "description": "음용여부",
+                                  "properties": {}
+                                }
+                              }
+                            },
+                            "ivstgSpotNm": {
+                              "type": "string",
+                              "description": "조사지점명",
+                              "properties": {}
+                            },
+                            "adres": {
+                              "type": "string",
+                              "description": "주소",
+                              "properties": {}
+                            },
+                            "xcnts": {
+                              "type": "string",
+                              "description": "X좌표(UTM-K GRS80 (EPSG:5179)좌표계)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "mgtno": {
+                      "type": "string",
+                      "description": "환경영향평가 사업코드",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조사속성조회",
+        "description": "환경영향평가 사업구역, 조사지점을 기준으로 조사된 수질 속성을 조회",
+        "operationId": "getIvstg",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "mgtNo",
+          "description": "환경영향평가 사업코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "ivstgSpotNm",
+          "description": "조사지점의 이름",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답받을 xml/json 타입",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getWsp": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    },
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "wspQyTimemxmm": {
+                      "type": "string",
+                      "description": "시간최대급수(용수)량(m3/일)",
+                      "properties": {}
+                    },
+                    "mgtno": {
+                      "type": "string",
+                      "description": "사업코드",
+                      "properties": {}
+                    },
+                    "wspGb": {
+                      "type": "string",
+                      "description": "구분",
+                      "properties": {}
+                    },
+                    "wspPopltn": {
+                      "type": "string",
+                      "description": "계획급수(용수)인구",
+                      "properties": {}
+                    },
+                    "wspQy": {
+                      "type": "string",
+                      "description": "단위급수(용수)량(L/인∙일)",
+                      "properties": {}
+                    },
+                    "wspQyDymxmm": {
+                      "type": "string",
+                      "description": "일최대급수(용수)량(m3/일)",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "용수량속성조회",
+        "description": "환경영향평가 사업구역을 기준으로 조사된 용수량의 속성을 조회",
+        "operationId": "getWsp",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "mgtNo",
+          "description": "환경영향평가 사업코드",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "type",
+          "description": "응답받을 xml/json 타입",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getIvstgWMS": {
+      "get": {
+        "responses": {
+          "10": {
+            "description": "잘못된 요청 파라메터 에러"
+          },
+          "11": {
+            "description": "필수요청 파라메터가 없음"
+          },
+          "99": {
+            "description": "기타에러"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {},
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "정상"
+          },
+          "01": {
+            "description": "어플리케이션 에러"
+          },
+          "02": {
+            "description": "데이터베이스 에러"
+          },
+          "03": {
+            "description": "데이터없음 에러"
+          },
+          "04": {
+            "description": "HTTP 에러"
+          },
+          "05": {
+            "description": "서비스 연결실패 에러"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조사지점WMS조회",
+        "description": "공간좌표를 기준으로 수질 조사지점의 포인트 이미지를 조회",
+        "operationId": "getIvstgWMS",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "srs",
+          "description": "좌표 체계를 나타냅니다. 현재 EPSG:5179 좌표계를 지원합니다.",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "format",
+          "description": "반환 이미지 형식. png나 jpeg(jpg), gif 이미지 포맷을 지원",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "transparent",
+          "description": "반환 이미지 배경의 투명 여부",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "width",
+          "description": "    반환 이미지의 너비(픽셀)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "height",
+          "description": "반환 이미지의 높이(픽셀)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "bbox",
+          "description": "크기(extent)를 정의하는 범위(bounding box). 값은 srs 좌표체계 형식에 맞춰 minx,miny,maxx,maxy 를 입력",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getInfo_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            },
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "ugrwtrRm": {
+              "type": "string",
+              "description": "지하수 비고"
+            },
+            "mgtno": {
+              "type": "string",
+              "description": "사업코드"
+            },
+            "bfeBodPlulod": {
+              "type": "string",
+              "description": "사업시행전 BOD 배출부하량(kg/일)"
+            },
+            "bfeTpPlulod": {
+              "type": "string",
+              "description": "사업시행전 T-P 배출부하량(kg/일)"
+            },
+            "aftBodPlulod": {
+              "type": "string",
+              "description": "사업시행후 BOD 배출부하량(kg/일)"
+            },
+            "aftTpPlulod": {
+              "type": "string",
+              "description": "사업시행후 T-P 배출부하량(kg/일)"
+            },
+            "wtrReuseYn": {
+              "type": "string",
+              "description": "물재이용여부"
+            },
+            "ptfctCntcYn": {
+              "type": "string",
+              "description": "공공처리시설 연계 처리 여부"
+            },
+            "itfctBodDnsty": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출농도(BOD) (㎎/ℓ)"
+            },
+            "itfctBodQy": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출량(BOD) (m3/일)"
+            },
+            "itfctCodDnsty": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출농도(COD) (㎎/ℓ)"
+            },
+            "itfctCodQy": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출량(COD) (m3/일)"
+            },
+            "itfctSsDnsty": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출농도(SS) (㎎/ℓ)"
+            },
+            "itfctSsQy": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출량(SS) (m3/일)"
+            },
+            "itfctTnDnsty": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출농도(T-N) (㎎/ℓ)"
+            },
+            "itfctTnQy": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출량(T-N) (m3/일)"
+            },
+            "itfctTpDnsty": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출농도(T-P) (㎎/ℓ)"
+            },
+            "itfctTpQy": {
+              "type": "string",
+              "description": "개별처리시설의 오염원 배출량(T-P) (m3/일)"
+            },
+            "jrjYn": {
+              "type": "string",
+              "description": "저류지 유무"
+            },
+            "jjrjYn": {
+              "type": "string",
+              "description": "지하저류조 유무"
+            },
+            "igsjYn": {
+              "type": "string",
+              "description": "인공습지 유무"
+            },
+            "ygpjYn": {
+              "type": "string",
+              "description": "유공포장(투수성포장) 유무"
+            },
+            "ctjrjYn": {
+              "type": "string",
+              "description": "침투저류지 유무"
+            },
+            "ctdrYn": {
+              "type": "string",
+              "description": "침투도랑 유무"
+            },
+            "ssygdYn": {
+              "type": "string",
+              "description": "식생여과대 유무"
+            },
+            "sssrYn": {
+              "type": "string",
+              "description": "식생수로 유무"
+            },
+            "sscrjYn": {
+              "type": "string",
+              "description": "식생체류지 유무"
+            },
+            "smjbhbYn": {
+              "type": "string",
+              "description": "식물재배화분 유무"
+            },
+            "nmygsjYn": {
+              "type": "string",
+              "description": "나무여과상자 유무"
+            },
+            "yghssYn": {
+              "type": "string",
+              "description": "여과형시설 유무"
+            },
+            "yrhssYn": {
+              "type": "string",
+              "description": "와류형시설 유무"
+            },
+            "scrhssYn": {
+              "type": "string",
+              "description": "스크린형 시설 유무"
+            },
+            "ajcjcrhssYn": {
+              "type": "string",
+              "description": "응집 침전 처리형 시설 유무"
+            },
+            "ugrwtrQy": {
+              "type": "string",
+              "description": "지하수함양량(m3/일)"
+            },
+            "ugrwtrDevlopqy": {
+              "type": "string",
+              "description": "지하수개발가능량(m3/일)"
+            },
+            "ugrwtrWpqy": {
+              "type": "string",
+              "description": "지하수 적정채수량(양수량) (m3/일)"
+            },
+            "ugrwtrAffcra": {
+              "type": "string",
+              "description": "영향반경(m)"
+            },
+            "ugrwtrAnalsYn": {
+              "type": "string",
+              "description": "지하수모델링유무"
+            }
+          }
+        }
+      }
+    },
+    "getWsp_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            },
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "wspQyTimemxmm": {
+              "type": "string",
+              "description": "시간최대급수(용수)량(m3/일)"
+            },
+            "mgtno": {
+              "type": "string",
+              "description": "사업코드"
+            },
+            "wspGb": {
+              "type": "string",
+              "description": "구분"
+            },
+            "wspPopltn": {
+              "type": "string",
+              "description": "계획급수(용수)인구"
+            },
+            "wspQy": {
+              "type": "string",
+              "description": "단위급수(용수)량(L/인∙일)"
+            },
+            "wspQyDymxmm": {
+              "type": "string",
+              "description": "일최대급수(용수)량(m3/일)"
+            }
+          }
+        }
+      }
+    },
+    "getIvstg_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "ivstgGbs": {
+              "type": "object",
+              "description": "조사지점배열",
+              "properties": {
+                "ivstgGb": {
+                  "type": "string",
+                  "description": "조사구분"
+                },
+                "ivstgs": {
+                  "type": "object",
+                  "description": "조사지점배열",
+                  "properties": {
+                    "ydnts": {
+                      "type": "string",
+                      "description": "Y좌표(UTM-K GRS80 (EPSG:5179)좌표계)"
+                    },
+                    "odrs": {
+                      "type": "object",
+                      "description": "조사지점배열",
+                      "properties": {
+                        "cpaVal": {
+                          "type": "string",
+                          "description": "클로로필-a(㎎/ℓ)"
+                        },
+                        "ivstgOdr": {
+                          "type": "string",
+                          "description": "조사차수"
+                        },
+                        "ivstgBgnde": {
+                          "type": "string",
+                          "description": "조사시작일"
+                        },
+                        "ivstgEndde": {
+                          "type": "string",
+                          "description": "조사종료일"
+                        },
+                        "waterTp": {
+                          "type": "string",
+                          "description": "수온(˚C)"
+                        },
+                        "phVal": {
+                          "type": "string",
+                          "description": "수소이온농도"
+                        },
+                        "doVal": {
+                          "type": "string",
+                          "description": "용존산소량(㎎/ℓ)"
+                        },
+                        "ssVal": {
+                          "type": "string",
+                          "description": "부유물질량(㎎/ℓ)"
+                        },
+                        "codVal": {
+                          "type": "string",
+                          "description": "화학적산소요구량(㎎/ℓ)"
+                        },
+                        "ftcVal": {
+                          "type": "string",
+                          "description": "총대장균군(MPN/100㎖)"
+                        },
+                        "fcVal": {
+                          "type": "string",
+                          "description": "분원성 대장균군(MPN/100㎖)"
+                        },
+                        "tnVal": {
+                          "type": "string",
+                          "description": "총질소(㎎/ℓ)"
+                        },
+                        "tpVal": {
+                          "type": "string",
+                          "description": "총인(㎎/ℓ)"
+                        },
+                        "bodVal": {
+                          "type": "string",
+                          "description": "생물화학적산소요구량(㎎/ℓ)"
+                        },
+                        "tocVal": {
+                          "type": "string",
+                          "description": "총유기탄소(㎎/ℓ)"
+                        },
+                        "fluxVal": {
+                          "type": "string",
+                          "description": "유량(㎎/ℓ)"
+                        },
+                        "ugnVal": {
+                          "type": "string",
+                          "description": "유기인(㎎/ℓ)"
+                        },
+                        "absVal": {
+                          "type": "string",
+                          "description": "음이온계면활성제(㎎/ℓ)"
+                        },
+                        "cdmVal": {
+                          "type": "string",
+                          "description": "카드뮴(㎎/ℓ)"
+                        },
+                        "pbVal": {
+                          "type": "string",
+                          "description": "납(㎎/ℓ)"
+                        },
+                        "pcbVal": {
+                          "type": "string",
+                          "description": "폴리클로리네이티드비페닐(㎎/ℓ)"
+                        },
+                        "cnVal": {
+                          "type": "string",
+                          "description": "시안(㎎/ℓ)"
+                        },
+                        "hgVal": {
+                          "type": "string",
+                          "description": "수은(㎎/ℓ)"
+                        },
+                        "cr6Val": {
+                          "type": "string",
+                          "description": "6가크롬(㎎/ℓ)"
+                        },
+                        "asVal": {
+                          "type": "string",
+                          "description": "비소(㎎/ℓ)"
+                        },
+                        "ctVal": {
+                          "type": "string",
+                          "description": "사염화탄소(㎎/ℓ)"
+                        },
+                        "deVal": {
+                          "type": "string",
+                          "description": "1,2-디클로로에탄(㎎/ℓ)"
+                        },
+                        "teVal": {
+                          "type": "string",
+                          "description": "테트라디크로로에탄(㎎/ℓ)"
+                        },
+                        "dmVal": {
+                          "type": "string",
+                          "description": "디클로로메탄(㎎/ℓ)"
+                        },
+                        "bzVal": {
+                          "type": "string",
+                          "description": "벤젠(㎎/ℓ)"
+                        },
+                        "cfVal": {
+                          "type": "string",
+                          "description": "클로로포름(㎎/ℓ)"
+                        },
+                        "dehfVal": {
+                          "type": "string",
+                          "description": "디에틸헥실프탈레이트(㎎/ℓ)"
+                        },
+                        "amVal": {
+                          "type": "string",
+                          "description": "안티몬(㎎/ℓ)"
+                        },
+                        "dxVal": {
+                          "type": "string",
+                          "description": "1,4-다이옥세인(㎎/ℓ)"
+                        },
+                        "faVal": {
+                          "type": "string",
+                          "description": "포름알데히드(㎎/ℓ)"
+                        },
+                        "hbVal": {
+                          "type": "string",
+                          "description": "핵사클로로벤젠(㎎/ℓ)"
+                        },
+                        "kmno4Cnsmpqy": {
+                          "type": "string",
+                          "description": "KMnO4소비량(㎎/ℓ)"
+                        },
+                        "tssVal": {
+                          "type": "string",
+                          "description": "증발잔류물(㎎/ℓ)"
+                        },
+                        "no3Val": {
+                          "type": "string",
+                          "description": "질산성질소(㎎/ℓ)"
+                        },
+                        "nhVal": {
+                          "type": "string",
+                          "description": "암모니아성질소(㎎/ℓ)"
+                        },
+                        "soVal": {
+                          "type": "string",
+                          "description": "황산이온(㎎/ℓ)"
+                        },
+                        "fVal": {
+                          "type": "string",
+                          "description": "불소(㎎/ℓ)"
+                        },
+                        "feVal": {
+                          "type": "string",
+                          "description": "철(㎎/ℓ)"
+                        },
+                        "znVal": {
+                          "type": "string",
+                          "description": "아연(㎎/ℓ)"
+                        },
+                        "pnVal": {
+                          "type": "string",
+                          "description": "페놀(㎎/ℓ)"
+                        },
+                        "envrnGrad": {
+                          "type": "string",
+                          "description": "환경기준등급"
+                        },
+                        "ugrwtrPrpos": {
+                          "type": "string",
+                          "description": "지하수용도"
+                        },
+                        "ugrwtrDkps": {
+                          "type": "string",
+                          "description": "음용여부"
+                        }
+                      }
+                    },
+                    "ivstgSpotNm": {
+                      "type": "string",
+                      "description": "조사지점명"
+                    },
+                    "adres": {
+                      "type": "string",
+                      "description": "주소"
+                    },
+                    "xcnts": {
+                      "type": "string",
+                      "description": "X좌표(UTM-K GRS80 (EPSG:5179)좌표계)"
+                    }
+                  }
+                }
+              }
+            },
+            "mgtno": {
+              "type": "string",
+              "description": "환경영향평가 사업코드"
+            }
+          }
+        }
+      }
+    },
+    "getIvstgWMS_response": {
+      "type": "object",
+      "properties": {}
+    },
+    "getIvstgWFS_response": {
+      "type": "object",
+      "properties": {
+        "the_geom": {
+          "type": "string",
+          "description": "피쳐의 공간 좌표 데이터"
+        },
+        "OBJECTID": {
+          "type": "string",
+          "description": "공간데이터를 구성하는 인덱스값"
+        },
+        "MGTNO": {
+          "type": "string",
+          "description": "환경영향평가 사업코드"
+        },
+        "IVSTG_GB": {
+          "type": "string",
+          "description": "사업내의 연돌명"
+        },
+        "IVSTG_SPOT": {
+          "type": "string",
+          "description": "사업지점명"
+        },
+        "OPERT_MTH": {
+          "type": "string",
+          "description": "해당 공간데이타 구축 방법"
+        },
+        "USE_YN": {
+          "type": "string",
+          "description": "해당 공간데이터 값의 유효여부"
+        },
+        "SHAPE_Leng": {
+          "type": "string",
+          "description": "해당 공간에 대한 길이"
+        },
+        "SHAPE_Area": {
+          "type": "string",
+          "description": "해당 공간에 대한 면적"
+        },
+        "RGD_DT": {
+          "type": "string",
+          "description": "등록일"
+        },
+        "MODI_DT": {
+          "type": "string",
+          "description": "수정일"
+        },
+        "IVSTG_DT": {
+          "type": "string",
+          "description": "조사일"
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://211.114.21.110:8088/rest/WaterqualityService/wms/getIvstgWMS",
+      "oprtinNm": "조사지점WMS조회",
+      "oprtinDc": "공간좌표를 기준으로 수질 조사지점의 포인트 이미지를 조회",
+      "gwSvcNm": "getIvstgWMS",
+      "operationId": "getIvstgWMS",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "ServiceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "srs",
+          "paramtrDc": "좌표 체계를 나타냅니다. 현재 EPSG:5179 좌표계를 지원합니다.",
+          "paramtrBassValue": "EPSG:5179",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "format",
+          "paramtrDc": "반환 이미지 형식. png나 jpeg(jpg), gif 이미지 포맷을 지원",
+          "paramtrBassValue": "png",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "transparent",
+          "paramtrDc": "반환 이미지 배경의 투명 여부",
+          "paramtrBassValue": "true",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "width",
+          "paramtrDc": "    반환 이미지의 너비(픽셀)",
+          "paramtrBassValue": "915",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "height",
+          "paramtrDc": "반환 이미지의 높이(픽셀)",
+          "paramtrBassValue": "700",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "bbox",
+          "paramtrDc": "크기(extent)를 정의하는 범위(bounding box). 값은 srs 좌표체계 형식에 맞춰 minx,miny,maxx,maxy 를 입력",
+          "paramtrBassValue": "1119338.6628923914,1712725.515275519,1121719.8740798137,1716390.3853996482",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": []
+    }
+  ]
+}

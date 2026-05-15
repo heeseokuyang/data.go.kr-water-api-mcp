@@ -1,0 +1,30 @@
+{
+  "id": "15059103",
+  "title": "경기도_수질 정화 인공습지 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15059103/openapi.do",
+  "description": "「수질 정화 인공습지 현황」 데이터는 경기도 내 수질 정화를 목적으로 조성된 인공습지의 현황을 제공하는 자료입니다. 주요 항목은 습지구분명(SWAMLND_DIV_NM), 소재지위치(LOCPLC_LOC), 소재지면적(LOCPLC_AR), 습지면적(SWAMLND_AR), 지역구분명(REGION_DIV_NM), 유입수 BOD 측정값(INFLWTR_BOD_MESURE_VL), 방류수 BOD 측정값(EFLUNC_BOD_MESURE_VL), 유입수 T-P 측정값(INFLWTR_TP_MESURE_VL), 방류수 T-P 측정값(EFLUNC_TP_",
+  "matched_keywords": [
+    "하수처리",
+    "하천",
+    "수자원",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2910,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_수질 정화 인공습지 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

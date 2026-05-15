@@ -1,0 +1,16 @@
+{
+  "id": "15097643",
+  "title": "충청북도_지역하천 측정정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/getChungBukRiverMeasureDataService/getChungBukRiverMeasureData",
+    "http://apis.data.go.kr/6430000/getChungBukRiverMeasureDataService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "충청북도 지역하천들의 지역명, 채수 지점번호, GPS등의 데이터를 조회할 수 있는 지역하천 측정 조회 서비스"
+  ],
+  "attachment_files": []
+}

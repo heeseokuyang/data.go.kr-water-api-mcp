@@ -1,0 +1,13 @@
+{
+  "id": "15153386",
+  "title": "행정안전부_시설물안전관리현황_댐",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "재난안전데이터(safetydata)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

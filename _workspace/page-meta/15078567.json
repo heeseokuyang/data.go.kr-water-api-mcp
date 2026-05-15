@@ -1,0 +1,16 @@
+{
+  "id": "15078567",
+  "title": "충청북도_수질측정망 운영결과 조사지점현황",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6430000/sttSvPtOpRstWQulMNwService/getSttSvPtOpRstWQulMNw",
+    "http://apis.data.go.kr/6430000/sttSvPtOpRstWQulMNwService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "충청북도 수질측정망 운영결과 조사지점현황을 수계, 명칭, 지점 번호, 조사 지점, 구분으로 데이터 조회"
+  ],
+  "attachment_files": []
+}

@@ -1,0 +1,245 @@
+{
+  "id": "15139714",
+  "title": "행정안전부_공유플랫폼_다목적댐_관리",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "1108",
+  "dataset_name": "다목적댐관리",
+  "interface_id": "DSSP-IF-10281",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "department": "재난정보통신과",
+  "telephone": "044-205-8461",
+  "update_interval": "1일",
+  "domain_tags": "가뭄,조류대발생(녹조),폭염,풍수해(태풍,호우,대설),댐사고,산불,정부중요시설",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139714/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=1108",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10281",
+  "operations": [
+    {
+      "name": "다목적댐관리",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "댐코드",
+          "name": "DAM_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "댐코드"
+        },
+        {
+          "ko": "NDMS계측시간",
+          "name": "NDMS_MSRN_HR",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "NDMS계측시간"
+        },
+        {
+          "ko": "금일강우량",
+          "name": "TODAY_RNFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "금일강우량"
+        },
+        {
+          "ko": "전일강우량",
+          "name": "PRVDY_RNFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "전일강우량"
+        },
+        {
+          "ko": "금년누계",
+          "name": "THYEA_ACTO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "금년누계"
+        },
+        {
+          "ko": "전년누계",
+          "name": "LAYE_ACTO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "전년누계"
+        },
+        {
+          "ko": "예년누계",
+          "name": "PRYR_ACTO",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "예년누계"
+        },
+        {
+          "ko": "일유입량",
+          "name": "DAY_INFLOW",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "일유입량"
+        },
+        {
+          "ko": "본댐전일방류량",
+          "name": "MADA_PRVDY_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "본댐전일방류량"
+        },
+        {
+          "ko": "조정지전일방류량",
+          "name": "TPOOL_PRVDY_OTFL",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "조정지전일방류량"
+        },
+        {
+          "ko": "현재저수위",
+          "name": "NOW_LOLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "현재저수위"
+        },
+        {
+          "ko": "전년저수위",
+          "name": "LAYE_LOLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "전년저수위"
+        },
+        {
+          "ko": "예년저수위",
+          "name": "PRYR_LOLE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "예년저수위"
+        },
+        {
+          "ko": "현재저수량",
+          "name": "NOW_PONDAGE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "현재저수량"
+        },
+        {
+          "ko": "전년저수량",
+          "name": "LAYE_PONDAGE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "전년저수량"
+        },
+        {
+          "ko": "예년저수량",
+          "name": "PRYR_PONDAGE",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "예년저수량"
+        },
+        {
+          "ko": "현재저수율",
+          "name": "NOW_WRERATES",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "현재저수율"
+        },
+        {
+          "ko": "발전실적량",
+          "name": "ELGE_PRFMNC_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전실적량"
+        },
+        {
+          "ko": "발전계획량",
+          "name": "ELGE_PLAN_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전계획량"
+        },
+        {
+          "ko": "발전대비량",
+          "name": "ELGE_CMPRS_AMNT",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "발전대비량"
+        },
+        {
+          "ko": "연간계획",
+          "name": "ANL_PLAN",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "연간계획"
+        },
+        {
+          "ko": "연간대비",
+          "name": "ANL_CMPRS",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "연간대비"
+        },
+        {
+          "ko": "최초등록일시",
+          "name": "FRST_REG_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최초등록일시"
+        }
+      ]
+    }
+  ]
+}

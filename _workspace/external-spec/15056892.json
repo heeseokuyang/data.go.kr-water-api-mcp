@@ -1,0 +1,27 @@
+{
+  "id": "15056892",
+  "title": "경기도_공공폐수 처리 시설 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15056892/openapi.do",
+  "description": "경기도의 공공폐수 처리 시설 현황입니다. 산업단지명, 소재지주소, 시설용량, 평균유입량, 유입율 등의 정보를 제공합니다.\r\n\r\n이 데이터는 경기도 내 산업단지에 설치된 공공폐수처리시설의 운영 현황을 정리한 자료입니다. 주요 항목은 시군명, 산업단지명, 시설용량(㎥/일), 평균유입량, 유입율(%), 준공일, 소재지 주소(지번 및 도로명), 우편번호, WGS84 위도·경도 정보로 구성되어 있습니다. 각 시설의 폐수 처리 능력과 실제 유입량을 비교할 수 있어 환경기초시설의 효율성 분석, 산업단지별 환경부하 관리, 시설 확충 여부 판단 등",
+  "matched_keywords": [
+    "폐수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 5204,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_공공폐수 처리 시설 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

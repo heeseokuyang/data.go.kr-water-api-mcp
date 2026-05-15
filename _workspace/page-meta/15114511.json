@@ -1,0 +1,11 @@
+{
+  "id": "15114511",
+  "title": "한국수자원공사_국가지하수측정자료조회서비스(시간자료)",
+  "type": "D_OPAQUE",
+  "endpoints": [],
+  "externals": [],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

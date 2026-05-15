@@ -1,0 +1,28 @@
+{
+  "id": "15111641",
+  "title": "기후에너지환경부_맞춤형 물환경정보(축산계 오염원 분포현황)",
+  "org_nm": "기후에너지환경부",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털((미식별)) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": null,
+  "external_portal_name": "(미식별)",
+  "data_go_kr_page": "https://www.data.go.kr/data/15111641/openapi.do",
+  "description": "물환경보전법 제23조 및 같은법 시행규칙 제32조에 의해 매년 시도지사는 관할구역의 오염원 종류, 수질오염원 발생량 등을 조사하며, 생활계, 축산계, 산업계, 양식계, 토지계, 매립계, 환경기초시설, 기타수질오염원 등 총 8개 오염원에 대해 자료를 조사합니다. 이 중  축산계 오염원의 배출원별(닭, 돼지, 한우 등) 사육 두수 현황을 전국 지도에 표시한 자료입니다.  (전국을 100m 격자 단위로 시각화하여 나타낸 환경주제도입니다) 어느 지역에 축산계 오염원이 밀집되어 있는지 시각적으로 확인 가능합니다.",
+  "matched_keywords": [
+    "하수도",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 1861,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "기후에너지환경부_맞춤형 물환경정보(축산계 오염원 분포현황)",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

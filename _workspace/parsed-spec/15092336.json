@@ -1,0 +1,98 @@
+{
+  "id": "15092336",
+  "title": "제주특별자치도개발공사_제주표선유역 강수량",
+  "org_nm": "제주특별자치도개발공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15092336/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B551939/precipitationservice/precipitationList/precipitationList",
+    "http://apis.data.go.kr/B551939/precipitationservice/precipitationList"
+  ],
+  "meta": {
+    "분류체계": "환경 - 환경일반",
+    "제공기관": "제주특별자치도개발공사",
+    "관리부서명": "먹는물연구소",
+    "관리부서 전화번호": "var telNo = \"0647803759\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "XML",
+    "활용신청": "78",
+    "키워드": "환경,강수량,유역",
+    "등록일": "2021-10-25",
+    "수정일": "2024-02-01",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": ""
+  },
+  "operations": [
+    {
+      "name": "강수량 정보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "",
+          "name": "serviceKey",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "",
+          "name": "date",
+          "size": "",
+          "required": "optional",
+          "sample": "2023-01-06",
+          "desc": "관측일자"
+        },
+        {
+          "ko": "",
+          "name": "pageSize",
+          "size": "",
+          "required": "optional",
+          "sample": "20",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "",
+          "name": "page",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지"
+        }
+      ],
+      "response": [
+        {
+          "ko": "",
+          "name": "jpdcApi",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "header"
+        },
+        {
+          "ko": "",
+          "name": "items",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "body"
+        },
+        {
+          "ko": "",
+          "name": "query",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "query"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

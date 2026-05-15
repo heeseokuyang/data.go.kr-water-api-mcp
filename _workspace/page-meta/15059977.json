@@ -1,0 +1,14 @@
+{
+  "id": "15059977",
+  "title": "해양환경공단_해양수질자동측정망 특별관리해역 관측서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B553931/service/OceansWemoService1/getOceansWemo1",
+    "http://apis.data.go.kr/B553931/service/OceansWemoService1"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [],
+  "attachment_files": []
+}

@@ -1,0 +1,282 @@
+{
+  "id": "15057106",
+  "title": "한국수자원공사_생공용수 가뭄 예경보 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057106/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtFrcstAlarmLniwtr/frcstInfoList",
+    "http://apis.data.go.kr/B500001/drghtFrcstAlarmLniwtr"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "99",
+    "키워드": "가뭄,가뭄예보,가뭄경보,생공,예경보",
+    "등록일": "2019-12-19",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "KW-DR-FA-03_기술문서_한국수자원공사_생공가뭄예경보정보_v1.0.docx"
+  },
+  "operations": [
+    {
+      "name": "생공용수 가뭄 예보, 경보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "4",
+          "required": "optional",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "분석월",
+          "name": "anlDt",
+          "size": "6",
+          "required": "optional",
+          "sample": "201908",
+          "desc": "분석월"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "분석일자",
+          "name": "anldt",
+          "size": "8",
+          "required": "optional",
+          "sample": "20190810",
+          "desc": "분석일자"
+        },
+        {
+          "ko": "생공_주의 현재",
+          "name": "lniwtratent",
+          "size": "4000",
+          "required": "optional",
+          "sample": "[충남] 홍성군, 예산군, 태안군",
+          "desc": "생공_주의 현재"
+        },
+        {
+          "ko": "생공_경계 현재",
+          "name": "lniwtrbndry",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공_경계 현재"
+        },
+        {
+          "ko": "생공_심각 현재",
+          "name": "lniwtrserius",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공_심각 현재"
+        },
+        {
+          "ko": "생공_관심 현재",
+          "name": "lniwtrintrst",
+          "size": "4000",
+          "required": "optional",
+          "sample": "[광역] 대구시 [충남] 보령시, 서산시, 당진시, 서천군, 청양군, 홍성군, 예산군, 태안군 [전남] 담양군, 함평군, 영광군, 장성군 [경북] 포항시, 영천시, 경산시, 청도군",
+          "desc": "생공_관심 현재"
+        },
+        {
+          "ko": "생공지도 현재",
+          "name": "lniwtrmap",
+          "size": "100",
+          "required": "optional",
+          "sample": "http://drought.go.kr/data/warning/img/dw_s02_20190710.png",
+          "desc": "생공지도 현재"
+        },
+        {
+          "ko": "생공 주의 1개월",
+          "name": "lniwtratent1m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 주의 1개월"
+        },
+        {
+          "ko": "생공 경계 1개월",
+          "name": "lniwtrbndry1m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 경계 1개월"
+        },
+        {
+          "ko": "생공 심각 1개월",
+          "name": "lniwtrserius1m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 심각 1개월"
+        },
+        {
+          "ko": "생공 관심 1개월",
+          "name": "lniwtrintrst1m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "[광역] 서울시, 대구시, 인천시, 강화군, 옹진군 [경기] 수원시, 성남시, 의정부시, 안양시, 부천시, 광명시, 평택시, 동두천시, 안산시, 고양시, 과천시, 구리시, 남양주시, 오산시, 시흥시, 군포시, 의왕시, 하남시, 용인시, 파주시, 이천시, 안성시, 김포시, 화성시, 광주시, 양주시, 포천시, 여주시, 가평군, 양평군 [강원] 춘천시 [충북] 충주시, 증평군, 진천군, 괴산군, 음성군, 단양군 [충남] 보령시, 서산시, 당진시, 서천군, 청양군, 홍성군, 예산군, 태안군 [전남] 담양군, 함평군, 영광군, 장성군 [경북] 영천시, 경산시, 청도군",
+          "desc": "생공 관심 1개월"
+        },
+        {
+          "ko": "생공 지도 1개월",
+          "name": "lniwtrmap1m",
+          "size": "100",
+          "required": "optional",
+          "sample": "http://drought.go.kr/data/warning/img/dw_v02_20190710.png",
+          "desc": "생공 지도 1개월"
+        },
+        {
+          "ko": "생공 주의 2개월",
+          "name": "lniwtratent2m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 주의 2개월"
+        },
+        {
+          "ko": "생공 경계 2개월",
+          "name": "lniwtrbndry2m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 경계 2개월"
+        },
+        {
+          "ko": "생공 심각 2개월",
+          "name": "lniwtrserius2m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 심각 2개월"
+        },
+        {
+          "ko": "생공 관심 2개월",
+          "name": "lniwtrintrst2m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 관심 2개월"
+        },
+        {
+          "ko": "생공 지도 2개월",
+          "name": "lniwtrmap2m",
+          "size": "1000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 지도 2개월"
+        },
+        {
+          "ko": "생공 주의 3개월",
+          "name": "lniwtratent3m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 주의 3개월"
+        },
+        {
+          "ko": "생공 경계 3개월",
+          "name": "lniwtrbndry3m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 경계 3개월"
+        },
+        {
+          "ko": "생공 심각 3개월",
+          "name": "lniwtrserius3m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "-",
+          "desc": "생공 심각 3개월"
+        },
+        {
+          "ko": "생공 관심 3개월",
+          "name": "lniwtrintrst3m",
+          "size": "4000",
+          "required": "optional",
+          "sample": "[광역] 서울시, 대구시, 인천시, 강화군, 옹진군 [경기] 수원시, 성남시, 의정부시, 안양시, 부천시, 광명시, 평택시, 동두천시, 안산시, 고양시, 과천시, 구리시, 남양주시, 오산시, 시흥시, 군포시, 의왕시, 하남시, 용인시, 파주시, 이천시, 안성시, 김포시, 화성시, 광주시, 양주시, 포천시, 여주시, 가평군, 양평군 [강원] 춘천시 [충북] 충주시, 증평군, 진천군, 괴산군, 음성군, 단양군 [충남] 보령시, 서산시, 당진시, 서천군, 청양군, 홍성군, 예산군, 태안군 [전남] 담양군, 함평군, 영광군, 장성군 [경북] 영천시, 경산시, 청도군",
+          "desc": "생공 관심 3개월"
+        },
+        {
+          "ko": "생공 지도 3개월",
+          "name": "lniwtrmap3m",
+          "size": "100",
+          "required": "optional",
+          "sample": "http://drought.go.kr/data/warning/img/dw_v02_20190710.png",
+          "desc": "생공 지도 3개월"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

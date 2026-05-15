@@ -1,0 +1,16 @@
+{
+  "id": "15098662",
+  "title": "한국수자원공사_국민체감형 가뭄메시지 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/drghtWaterMsg/infoList",
+    "http://apis.data.go.kr/B500001/drghtWaterMsg"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "국민체감형 가뭄메시지 정보 조회"
+  ],
+  "attachment_files": []
+}

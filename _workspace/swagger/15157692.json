@@ -1,0 +1,200 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "“양양양수발전소 수문자료” API는 한국수력원자력㈜이 제공하는 공공데이터 서비스입니다. 이 API는 한국수력원자력에서 운영 중인 양양양수발전소 수문자료 현황 정보를 XML 형식으로 제공합니다. 양양양수발전소 코드명(3350)을 이용하여 상부댐 댐수위, 상부댐 저수율, 상부댐 저수량, 하부댐 댐수위, 하부댐 저수율, 하부댐 저수량, 방류량 합계를 조회할 수 있습니다. 개발계정 기준으로 10,000회 호출이 가능합니다. 운영 계정은 활용 사례 등록을 통해 트래픽 증가가 가능합니다.",
+    "version": "1.0.0",
+    "title": "한국수력원자력(주)_양양양수발전소 수문 자료"
+  },
+  "host": "apis.data.go.kr/B552041/psh",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getpsh": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "expl": {
+                              "type": "string",
+                              "description": "발전데이터구분",
+                              "properties": {}
+                            },
+                            "name": {
+                              "type": "string",
+                              "description": "데이터 구분 코드",
+                              "properties": {}
+                            },
+                            "time": {
+                              "type": "string",
+                              "description": "시간",
+                              "properties": {}
+                            },
+                            "value": {
+                              "type": "string",
+                              "description": "값",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "양수발전소 수문자료 현황 조회 서비스",
+        "description": "양수발전소의 수문정보를 조회",
+        "operationId": "getpsh",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genName",
+          "description": "발전소구분 청평:310, 삼량:3320, 무주:3330, 산청:3340, 양양:3350, 청송:3360, 예천:3370",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getpsh_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "expl": {
+                      "type": "string",
+                      "description": "발전데이터구분"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "데이터 구분 코드"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "시간"
+                    },
+                    "value": {
+                      "type": "string",
+                      "description": "값"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

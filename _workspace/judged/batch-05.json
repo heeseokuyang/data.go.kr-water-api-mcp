@@ -1,0 +1,114 @@
+{
+  "batch": 5,
+  "range": "321-400",
+  "judged_at": "2026-05-13",
+  "items": [
+    {"id": "15098373", "org": "세종특별자치시", "title": "마을상수도및소규모급수시설", "judgment": "PICK", "reason": "세종 마을상수도 시설 현황"},
+    {"id": "15098403", "org": "세종특별자치시", "title": "상수도 기반시설 현황", "judgment": "PICK", "reason": "세종 상수도 기반시설"},
+    {"id": "15098404", "org": "세종특별자치시", "title": "상하수도요금표", "judgment": "MAYBE", "reason": "STANDARD 전국상하수도요금에 흡수 가능"},
+    {"id": "15098499", "org": "세종특별자치시", "title": "지방하천 현황", "judgment": "PICK", "reason": "세종 지방하천"},
+    {"id": "15098292", "org": "세종특별자치시", "title": "가압장현황", "judgment": "PICK", "reason": "세종 가압장"},
+    {"id": "15098323", "org": "세종특별자치시", "title": "공공하수처리 시설현황", "judgment": "PICK", "reason": "세종 공공하수처리시설"},
+    {"id": "15098385", "org": "세종특별자치시", "title": "배수펌프장 시설현황", "judgment": "PICK", "reason": "세종 배수펌프장"},
+    {"id": "15098408", "org": "세종특별자치시", "title": "세차장 조회", "judgment": "SKIP", "reason": "세차장 — 도메인 외 fp"},
+    {"id": "15098413", "org": "세종특별자치시", "title": "소방용수시설", "judgment": "MAYBE", "reason": "STANDARD 전국소방용수와 중복"},
+
+    {"id": "15064606", "org": "수도권매립지관리공사", "title": "지자체 차량 반입량", "judgment": "SKIP", "reason": "폐기물 반입량 — 도메인 외"},
+
+    {"id": "15111830", "org": "식품의약품안전처", "title": "지하수 수질측정망", "judgment": "PICK", "reason": "★ 지하수 수질측정 결과"},
+    {"id": "15111822", "org": "식품의약품안전처", "title": "물환경 수질정보", "judgment": "PICK", "reason": "★ 전국 하천·호소 수질"},
+    {"id": "15087239", "org": "식품의약품안전처", "title": "농약 등록정보", "judgment": "SKIP", "reason": "농약 — 도메인 외 fp (용수=사용수량)"},
+    {"id": "15111829", "org": "식품의약품안전처", "title": "토양지하수 토양실태조사", "judgment": "MAYBE", "reason": "토양실태 — 지하수 부분 포함"},
+
+    {"id": "15099529", "org": "외교부", "title": "국가·지역별 의료환경", "judgment": "SKIP", "reason": "fp 용수 — 도메인 외"},
+    {"id": "15099533", "org": "외교부", "title": "국가·지역별 종합환경", "judgment": "SKIP", "reason": "fp 용수 — 도메인 외"},
+
+    {"id": "15097943", "org": "울산광역시", "title": "대기질", "judgment": "SKIP", "reason": "대기 — 도메인 외"},
+
+    {"id": "15157668", "org": "인천항만공사", "title": "갑문 수위관련 정보", "judgment": "PICK", "reason": "갑문 수위 실시간 측정"},
+    {"id": "15157675", "org": "인천항만공사", "title": "갑문운영 보수정보", "judgment": "MAYBE", "reason": "갑문 보수정보(시설 운영)"},
+
+    {"id": "15133142", "org": "전라남도", "title": "환경소음측정망", "judgment": "SKIP", "reason": "소음 — 도메인 외 fp"},
+    {"id": "15074701", "org": "전라남도", "title": "지역별 강우통계", "judgment": "PICK", "reason": "지역별 강우통계 = 홍수 도메인"},
+    {"id": "15074720", "org": "전라남도", "title": "해수욕장정보", "judgment": "MAYBE", "reason": "해수욕장 수질 — 도메인 가장자리"},
+    {"id": "15081382", "org": "전라남도", "title": "전남 약수터", "judgment": "MAYBE", "reason": "약수터 — STANDARD 중복"},
+    {"id": "15143331", "org": "전라남도", "title": "환경방사선안전정보", "judgment": "SKIP", "reason": "방사선 — 도메인 외"},
+    {"id": "15157695", "org": "전라남도", "title": "구호소", "judgment": "SKIP", "reason": "재난 구호소 — 도메인 외 fp"},
+
+    {"id": "15110295", "org": "전라남도 보성군", "title": "한국차박물관 소장자료", "judgment": "SKIP", "reason": "박물관 — 도메인 외 fp"},
+
+    {"id": "15118111", "org": "전북특별자치도", "title": "월별 하천 수질측정", "judgment": "PICK", "reason": "★ 전북 하천 월별 수질"},
+
+    {"id": "15152716", "org": "제주특별자치도", "title": "상하수도본부 단수공사안내", "judgment": "MAYBE", "reason": "공사 안내 게시판"},
+    {"id": "15126203", "org": "제주특별자치도", "title": "환경자원순환센터 지하수수질", "judgment": "MAYBE", "reason": "특정 시설 1곳 지하수"},
+    {"id": "15145193", "org": "제주특별자치도", "title": "상수도 원격 통합검침", "judgment": "PICK", "reason": "★ 제주 행정동별 원격 검침"},
+    {"id": "15056017", "org": "제주특별자치도", "title": "하수처리장 방류수 실시간 수질", "judgment": "PICK", "reason": "★ 제주 하수처리장 실시간 수질"},
+    {"id": "15074271", "org": "제주특별자치도", "title": "기상관측소 정보", "judgment": "SKIP", "reason": "기상 — 도메인 외(관측소 fp)"},
+    {"id": "15074272", "org": "제주특별자치도", "title": "일별 기상 정보", "judgment": "SKIP", "reason": "기상 — 도메인 외"},
+    {"id": "15095718", "org": "제주특별자치도", "title": "해수욕장 수질 조사", "judgment": "MAYBE", "reason": "해수욕장 — 가장자리"},
+    {"id": "15108781", "org": "제주특별자치도 제주시", "title": "하천 감시 CCTV", "judgment": "MAYBE", "reason": "하천 CCTV URL — 영상 메타"},
+    {"id": "15109210", "org": "제주특별자치도 제주시", "title": "클린하우스", "judgment": "SKIP", "reason": "fp 용수=수거함수"},
+
+    {"id": "15092332", "org": "제주특별자치도개발공사", "title": "제주삼다수 감시정 지하수위", "judgment": "PICK", "reason": "삼다수 취수원 지하수위 시계열"},
+    {"id": "15092336", "org": "제주특별자치도개발공사", "title": "표선유역 강수량", "judgment": "PICK", "reason": "표선유역 강수량 시계열"},
+
+    {"id": "15129415", "org": "조달청", "title": "나라장터 가격정보", "judgment": "SKIP", "reason": "조달가격 — 도메인 외 fp(순수자원)"},
+
+    {"id": "15125433", "org": "중앙선거관리위원회", "title": "역대 지방선거 실시상황", "judgment": "SKIP", "reason": "선거 — 도메인 외 fp(의원정수)"},
+
+    {"id": "15107977", "org": "충청남도", "title": "지방하천 정보", "judgment": "PICK", "reason": "충남 지방하천 지류/홍수량"},
+    {"id": "15097300", "org": "충청남도", "title": "소화전정보", "judgment": "MAYBE", "reason": "소화전 — STANDARD 소방용수 중복"},
+
+    {"id": "15096039", "org": "충청남도 계룡시", "title": "마을상수도 및 소규모 수도시설 수질검사", "judgment": "MAYBE", "reason": "시군구 + STANDARD/광역 중복"},
+    {"id": "15096042", "org": "충청남도 계룡시", "title": "상수관로 중점관리지역 수질(2차)", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096043", "org": "충청남도 계룡시", "title": "상수도 수도꼭지 및 중점관리(1차)", "judgment": "MAYBE", "reason": "시군구 시계열"},
+    {"id": "15096064", "org": "충청남도 계룡시", "title": "공공하수처리시설 방류수질 기준", "judgment": "SKIP", "reason": "방류 기준값(법령 부속)"},
+    {"id": "15096066", "org": "충청남도 계룡시", "title": "공공하수처리시설 방류수질 현황", "judgment": "MAYBE", "reason": "시군구 방류수질 시계열"},
+
+    {"id": "15094816", "org": "충청남도 보령시", "title": "공공시설사진", "judgment": "SKIP", "reason": "fp 방조제 — 사진 메타"},
+
+    {"id": "15078567", "org": "충청북도", "title": "수질측정망 운영결과 조사지점현황", "judgment": "PICK", "reason": "★ 충북 수질측정망 지점"},
+    {"id": "15078750", "org": "충청북도", "title": "수질측정망 조사항목", "judgment": "PICK", "reason": "★ 측정 조사항목"},
+    {"id": "15078761", "org": "충청북도", "title": "수질측정망 운영결과", "judgment": "PICK", "reason": "★ 측정 결과값"},
+    {"id": "15078776", "org": "충청북도", "title": "수질측정망 월평균측정결과", "judgment": "PICK", "reason": "★ 월평균"},
+    {"id": "15078968", "org": "충청북도", "title": "물환경 하천수질측정지점", "judgment": "PICK", "reason": "★ 하천수질측정지점"},
+    {"id": "15097642", "org": "충청북도", "title": "지역하천 위치정보", "judgment": "PICK", "reason": "충북 하천 위치"},
+    {"id": "15097643", "org": "충청북도", "title": "지역하천 측정정보", "judgment": "PICK", "reason": "충북 하천 측정지점"},
+    {"id": "15097649", "org": "충청북도", "title": "지역하천 통계정보", "judgment": "PICK", "reason": "충북 하천 월 단위 통계"},
+    {"id": "15078966", "org": "충청북도", "title": "도내주요약수터", "judgment": "MAYBE", "reason": "약수터 — STANDARD 중복"},
+    {"id": "15094455", "org": "충청북도", "title": "환경오염물질 배출업소", "judgment": "MAYBE", "reason": "오염배출업소(폐수 포함)"},
+
+    {"id": "15110726", "org": "충청북도 충주시", "title": "시설피해위험민가", "judgment": "SKIP", "reason": "재난 위험 민가 — 도메인 외 fp(하천)"},
+
+    {"id": "15078112", "org": "한국건강가정진흥원", "title": "아이돌봄 회원현황", "judgment": "SKIP", "reason": "복지 — 도메인 외 fp(정수)"},
+    {"id": "15078124", "org": "한국건강가정진흥원", "title": "아이돌봄 누적가정실적", "judgment": "SKIP", "reason": "복지 — fp"},
+    {"id": "15131934", "org": "한국건강가정진흥원", "title": "아이돌봄 모니터링 기관별", "judgment": "SKIP", "reason": "복지 — fp"},
+    {"id": "15131944", "org": "한국건강가정진흥원", "title": "아이돌봄 모니터링 인력별", "judgment": "SKIP", "reason": "복지 — fp"},
+
+    {"id": "15099955", "org": "한국국제협력단", "title": "파견지 통합 정보", "judgment": "SKIP", "reason": "ODA 파견지 — 도메인 외 fp"},
+
+    {"id": "15119612", "org": "한국남동발전", "title": "일자별 수질오염물질 배출실적", "judgment": "PICK", "reason": "★ 발전소 폐수 배출 일별"},
+    {"id": "15125260", "org": "한국남부발전", "title": "발전소주변 수질정보", "judgment": "PICK", "reason": "★ 남부발전 발전소 주변 수질"},
+    {"id": "15125339", "org": "한국남부발전", "title": "폐수배출 및 수질오염 물질 배출량", "judgment": "PICK", "reason": "★ 남부발전 폐수 배출"},
+
+    {"id": "15141811", "org": "한국농수산식품유통공사", "title": "온라인 도매시장 거래정보", "judgment": "SKIP", "reason": "도매 거래 — 도메인 외 fp(정수=평균가)"},
+
+    {"id": "15099919", "org": "한국농어촌공사", "title": "농촌용수 저수지 수위정보", "judgment": "PICK", "reason": "★★★ 농촌용수 저수지 저수위/저수율"},
+    {"id": "15104291", "org": "한국농어촌공사", "title": "농산어촌지역개발 농촌마을현황", "judgment": "MAYBE", "reason": "농촌마을 — 농업 행정 가까움"},
+
+    {"id": "15119690", "org": "한국동서발전", "title": "온배수 배출 현황", "judgment": "PICK", "reason": "발전소 온배수 측정"},
+
+    {"id": "15119819", "org": "한국마사회", "title": "주차장정보", "judgment": "SKIP", "reason": "fp 제방"},
+    {"id": "15138934", "org": "한국문화정보원", "title": "전통문양조회", "judgment": "SKIP", "reason": "fp 수문=자연산수문양"},
+
+    {"id": "15086584", "org": "한국산업인력공단", "title": "원격훈련모니터링 통계", "judgment": "SKIP", "reason": "교육 — 도메인 외 fp"},
+
+    {"id": "15044426", "org": "한국서부발전", "title": "발전용수 생산 및 사용량", "judgment": "PICK", "reason": "★ 서부발전 용수 생산/사용/재이용"},
+    {"id": "15118326", "org": "한국서부발전", "title": "발전소 배출 수질", "judgment": "PICK", "reason": "★ 서부발전 배출 수질"},
+    {"id": "15118398", "org": "한국서부발전", "title": "발전소 기상정보", "judgment": "MAYBE", "reason": "발전소 주변 기상(빗물 부속)"},
+    {"id": "3076096", "org": "한국서부발전", "title": "서부발전 발전소배출 수질", "judgment": "SKIP", "reason": "15118326과 중복(시리즈)"},
+    {"id": "15003854", "org": "한국서부발전", "title": "발전소 건설 인허가", "judgment": "SKIP", "reason": "건설 인허가 행정"},
+
+    {"id": "15157692", "org": "한국수력원자력", "title": "양양양수발전소 수문 자료", "judgment": "PICK", "reason": "★ 양양양수발전소 수문 시계열"}
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "조류경보제 대상 하천호소 지점 대상으로 수질 및 조류 자료를 제공합니다. \n수질 : 수온, pH, 투명도, 탁도, \n유해 남조류 세포수, 클로로필-a , 우점종",
+    "version": "1.0.0",
+    "title": "환경부 국립환경과학원_조류경보제 조회서비스"
+  },
+  "host": "apis.data.go.kr/1480523/nieragainstalgae",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/algaePreMeasure": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "rowno": {
+                              "type": "string",
+                              "description": "행번호",
+                              "properties": {}
+                            },
+                            "swmnCode": {
+                              "type": "string",
+                              "description": "조사지점코드",
+                              "properties": {}
+                            },
+                            "riverLkmhSe": {
+                              "type": "string",
+                              "description": "하천호소구분",
+                              "properties": {}
+                            },
+                            "swmnNm": {
+                              "type": "string",
+                              "description": "조사지점명",
+                              "properties": {}
+                            },
+                            "swmnDetailNm": {
+                              "type": "string",
+                              "description": "조사위치",
+                              "properties": {}
+                            },
+                            "detailAdres": {
+                              "type": "string",
+                              "description": "주소",
+                              "properties": {}
+                            },
+                            "chckDe": {
+                              "type": "string",
+                              "description": "검사일자",
+                              "properties": {}
+                            },
+                            "iemWtrtp": {
+                              "type": "string",
+                              "description": "측정값(수온)(단위 : ℃)",
+                              "properties": {}
+                            },
+                            "iemPh": {
+                              "type": "string",
+                              "description": "측정값(수소이온농도(pH))(단위 : -)",
+                              "properties": {}
+                            },
+                            "iemDoc": {
+                              "type": "string",
+                              "description": "측정값(용존산소(DO))(단위 : ㎎/L)",
+                              "properties": {}
+                            },
+                            "iemTrp": {
+                              "type": "string",
+                              "description": "측정값(투명도)(단위 : -)",
+                              "properties": {}
+                            },
+                            "iemTur": {
+                              "type": "string",
+                              "description": "측정값(탁도)(단위 : -)",
+                              "properties": {}
+                            },
+                            "iemChla": {
+                              "type": "string",
+                              "description": "측정값(클로로필a(Chl-a))(단위 : ㎎/㎥)",
+                              "properties": {}
+                            },
+                            "iemBgalageCellCo": {
+                              "type": "string",
+                              "description": "측정값(유해남조류 세포수)(단위 : Cells/100㎖)",
+                              "properties": {}
+                            },
+                            "iemBgalageMicrosts": {
+                              "type": "string",
+                              "description": "측정값(유해남조류 우점종 및 세포수(MIcrocystis))(단위 : Cells/100㎖)",
+                              "properties": {}
+                            },
+                            "iemBgalageAnba": {
+                              "type": "string",
+                              "description": "측정값(유해남조류 우점종 및 세포수(Anabaena))(단위 : Cells/100㎖)",
+                              "properties": {}
+                            },
+                            "iemBgalageOsrtria": {
+                              "type": "string",
+                              "description": "측정값(유해남조류 우점종 및 세포수(Oscillatoria))(단위 : Cells/100㎖)",
+                              "properties": {}
+                            },
+                            "iemBgalageApzo": {
+                              "type": "string",
+                              "description": "측정값(유해남조류 우점종 및 세포수(Aphanizomenon))(단위 : Cells/100㎖)",
+                              "properties": {}
+                            },
+                            "iemGeosm": {
+                              "type": "string",
+                              "description": "측정값(냄새물질(지오스민))(단위 : ㎎/L)",
+                              "properties": {}
+                            },
+                            "iemMib2": {
+                              "type": "string",
+                              "description": "측정값(냄새물질(2-MIB))(단위 : ㎎/L)",
+                              "properties": {}
+                            },
+                            "iemMicrostlr": {
+                              "type": "string",
+                              "description": "측정값(Microcystin-LR)(단위 : μg/L)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "-": {
+            "description": "에러코드는 없습니다."
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "조류경보제 측정결과조회",
+        "description": "조류경보제 대상 하천호소 지점 대상으로 수질 및 조류 자료를 제공",
+        "operationId": "algaePreMeasure",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "resultType",
+          "description": "결과형식",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "ptNoList",
+          "description": "검색조건 기관",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "wmyrList",
+          "description": "검색조건 연도( 다중 검색시 2022,2023로 사용)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "wmodList",
+          "description": "검색조건 월( 다중 검색시 01,02,03로 사용)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "algaePreMeasure_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "rowno": {
+                      "type": "string",
+                      "description": "행번호"
+                    },
+                    "swmnCode": {
+                      "type": "string",
+                      "description": "조사지점코드"
+                    },
+                    "riverLkmhSe": {
+                      "type": "string",
+                      "description": "하천호소구분"
+                    },
+                    "swmnNm": {
+                      "type": "string",
+                      "description": "조사지점명"
+                    },
+                    "swmnDetailNm": {
+                      "type": "string",
+                      "description": "조사위치"
+                    },
+                    "detailAdres": {
+                      "type": "string",
+                      "description": "주소"
+                    },
+                    "chckDe": {
+                      "type": "string",
+                      "description": "검사일자"
+                    },
+                    "iemWtrtp": {
+                      "type": "string",
+                      "description": "측정값(수온)(단위 : ℃)"
+                    },
+                    "iemPh": {
+                      "type": "string",
+                      "description": "측정값(수소이온농도(pH))(단위 : -)"
+                    },
+                    "iemDoc": {
+                      "type": "string",
+                      "description": "측정값(용존산소(DO))(단위 : ㎎/L)"
+                    },
+                    "iemTrp": {
+                      "type": "string",
+                      "description": "측정값(투명도)(단위 : -)"
+                    },
+                    "iemTur": {
+                      "type": "string",
+                      "description": "측정값(탁도)(단위 : -)"
+                    },
+                    "iemChla": {
+                      "type": "string",
+                      "description": "측정값(클로로필a(Chl-a))(단위 : ㎎/㎥)"
+                    },
+                    "iemBgalageCellCo": {
+                      "type": "string",
+                      "description": "측정값(유해남조류 세포수)(단위 : Cells/100㎖)"
+                    },
+                    "iemBgalageMicrosts": {
+                      "type": "string",
+                      "description": "측정값(유해남조류 우점종 및 세포수(MIcrocystis))(단위 : Cells/100㎖)"
+                    },
+                    "iemBgalageAnba": {
+                      "type": "string",
+                      "description": "측정값(유해남조류 우점종 및 세포수(Anabaena))(단위 : Cells/100㎖)"
+                    },
+                    "iemBgalageOsrtria": {
+                      "type": "string",
+                      "description": "측정값(유해남조류 우점종 및 세포수(Oscillatoria))(단위 : Cells/100㎖)"
+                    },
+                    "iemBgalageApzo": {
+                      "type": "string",
+                      "description": "측정값(유해남조류 우점종 및 세포수(Aphanizomenon))(단위 : Cells/100㎖)"
+                    },
+                    "iemGeosm": {
+                      "type": "string",
+                      "description": "측정값(냄새물질(지오스민))(단위 : ㎎/L)"
+                    },
+                    "iemMib2": {
+                      "type": "string",
+                      "description": "측정값(냄새물질(2-MIB))(단위 : ㎎/L)"
+                    },
+                    "iemMicrostlr": {
+                      "type": "string",
+                      "description": "측정값(Microcystin-LR)(단위 : μg/L)"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://openapi.nier.go.kr/openapi/service/WaterQualityService/algaePreMeasure",
+      "oprtinNm": "조류경보제 측정결과조회",
+      "oprtinDc": "조류경보제 대상 하천호소 지점 대상으로 수질 및 조류 자료를 제공",
+      "gwSvcNm": "algaePreMeasure",
+      "operationId": "algaePreMeasure",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "resultType",
+          "paramtrDc": "결과형식",
+          "paramtrBassValue": "XML",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "ptNoList",
+          "paramtrDc": "검색조건 기관",
+          "paramtrBassValue": "3012A07",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wmyrList",
+          "paramtrDc": "검색조건 연도( 다중 검색시 2022,2023로 사용)",
+          "paramtrBassValue": "2023",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wmodList",
+          "paramtrDc": "검색조건 월( 다중 검색시 01,02,03로 사용)",
+          "paramtrBassValue": "01",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/algaePreMeasure-header",
+          "subDefNm": "algaePreMeasure-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/algaePreMeasure-body",
+          "subDefNm": "algaePreMeasure-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/algaePreMeasure-items",
+              "subDefNm": "algaePreMeasure-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/algaePreMeasure-item",
+                  "subDefNm": "algaePreMeasure-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "rowno",
+                      "paramtrDc": "행번호",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "swmnCode",
+                      "paramtrDc": "조사지점코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "riverLkmhSe",
+                      "paramtrDc": "하천호소구분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "swmnNm",
+                      "paramtrDc": "조사지점명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "swmnDetailNm",
+                      "paramtrDc": "조사위치",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "detailAdres",
+                      "paramtrDc": "주소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "chckDe",
+                      "paramtrDc": "검사일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemWtrtp",
+                      "paramtrDc": "측정값(수온)(단위 : ℃)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemPh",
+                      "paramtrDc": "측정값(수소이온농도(pH))(단위 : -)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemDoc",
+                      "paramtrDc": "측정값(용존산소(DO))(단위 : ㎎/L)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemTrp",
+                      "paramtrDc": "측정값(투명도)(단위 : -)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemTur",
+                      "paramtrDc": "측정값(탁도)(단위 : -)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemChla",
+                      "paramtrDc": "측정값(클로로필a(Chl-a))(단위 : ㎎/㎥)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemBgalageCellCo",
+                      "paramtrDc": "측정값(유해남조류 세포수)(단위 : Cells/100㎖)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemBgalageMicrosts",
+                      "paramtrDc": "측정값(유해남조류 우점종 및 세포수(MIcrocystis))(단위 : Cells/100㎖)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemBgalageAnba",
+                      "paramtrDc": "측정값(유해남조류 우점종 및 세포수(Anabaena))(단위 : Cells/100㎖)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemBgalageOsrtria",
+                      "paramtrDc": "측정값(유해남조류 우점종 및 세포수(Oscillatoria))(단위 : Cells/100㎖)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemBgalageApzo",
+                      "paramtrDc": "측정값(유해남조류 우점종 및 세포수(Aphanizomenon))(단위 : Cells/100㎖)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemGeosm",
+                      "paramtrDc": "측정값(냄새물질(지오스민))(단위 : ㎎/L)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemMib2",
+                      "paramtrDc": "측정값(냄새물질(2-MIB))(단위 : ㎎/L)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "iemMicrostlr",
+                      "paramtrDc": "측정값(Microcystin-LR)(단위 : μg/L)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

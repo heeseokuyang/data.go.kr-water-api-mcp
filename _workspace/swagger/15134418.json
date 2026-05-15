@@ -1,0 +1,759 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국수자원공사의 지하수 관리측정망 수질정보로 년도, 지점명, 회차, 구분, 수소이온농도, 염소이온, PCE, TCE, 다이아지논, 톨루엔 등의 수질 정보 항목을 제공합니다. 해당 자료는 다양한 기관의 연구와 정책 수립, 산업 발전, 시민 생활 개선 등 여러 분야에서 활용되어, 이용자의 편익 증진과 신산업 창출에 기여합니다.\n\n제공되는 지하수 정보는 지역 간 지하수 현황 비교, 지질 및 환경 여건 파악, 지하수 개발이용을 위한 참고자료로의 활용 등 다양한 분야에서 사용될 수 있습니다. 기타 관련된 지하수 정보는 국가지하수정보센터 홈페이지(https://www.gims.go.kr)에서 확인하실 수 있습니다.",
+    "version": "1.0.0",
+    "title": "한국수자원공사_지하수 관리측정망 수질정보"
+  },
+  "host": "apis.data.go.kr/B500001/ngw/natnobsvWtr",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/wtrList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "parat": {
+                              "type": "string",
+                              "description": "파라티온",
+                              "properties": {}
+                            },
+                            "yyyy": {
+                              "type": "number",
+                              "description": "년도",
+                              "properties": {}
+                            },
+                            "jiguname": {
+                              "type": "string",
+                              "description": "지점명",
+                              "properties": {}
+                            },
+                            "wellnum": {
+                              "type": "string",
+                              "description": "구분",
+                              "properties": {}
+                            },
+                            "testyymmdd": {
+                              "type": "string",
+                              "description": "채수일",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "string",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "cl": {
+                              "type": "string",
+                              "description": "염소이온",
+                              "properties": {}
+                            },
+                            "no3n": {
+                              "type": "string",
+                              "description": "질산성질소",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "string",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "ass": {
+                              "type": "string",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "string",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "string",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "string",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "bac": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "phenol": {
+                              "type": "string",
+                              "description": "페놀",
+                              "properties": {}
+                            },
+                            "benzene": {
+                              "type": "string",
+                              "description": "벤젠",
+                              "properties": {}
+                            },
+                            "toluene": {
+                              "type": "string",
+                              "description": "톨루엔",
+                              "properties": {}
+                            },
+                            "etilben": {
+                              "type": "string",
+                              "description": "에틸벤젠",
+                              "properties": {}
+                            },
+                            "xylene": {
+                              "type": "string",
+                              "description": "크실렌",
+                              "properties": {}
+                            },
+                            "tce": {
+                              "type": "string",
+                              "description": "1_1_1-트리클로로에탄",
+                              "properties": {}
+                            },
+                            "pce": {
+                              "type": "string",
+                              "description": "테트라클로로에틸렌",
+                              "properties": {}
+                            },
+                            "tcet": {
+                              "type": "string",
+                              "description": "트리클로로에틸렌",
+                              "properties": {}
+                            },
+                            "diazn": {
+                              "type": "string",
+                              "description": "다이아지논",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "지하수 관리측정망 수질정보 조회서비스",
+        "description": "지하수 관리측정망 수질정보 조회서비스",
+        "operationId": "wtrList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "yyyy",
+          "description": "년도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "jiguname",
+          "description": "지점명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "wtrList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "parat": {
+                      "type": "string",
+                      "description": "파라티온"
+                    },
+                    "yyyy": {
+                      "type": "number",
+                      "description": "년도"
+                    },
+                    "jiguname": {
+                      "type": "string",
+                      "description": "지점명"
+                    },
+                    "wellnum": {
+                      "type": "string",
+                      "description": "구분"
+                    },
+                    "testyymmdd": {
+                      "type": "string",
+                      "description": "채수일"
+                    },
+                    "ph": {
+                      "type": "string",
+                      "description": "수소이온농도"
+                    },
+                    "cl": {
+                      "type": "string",
+                      "description": "염소이온"
+                    },
+                    "no3n": {
+                      "type": "string",
+                      "description": "질산성질소"
+                    },
+                    "cn": {
+                      "type": "string",
+                      "description": "시안"
+                    },
+                    "ass": {
+                      "type": "string",
+                      "description": "비소"
+                    },
+                    "hg": {
+                      "type": "string",
+                      "description": "수은"
+                    },
+                    "pb": {
+                      "type": "string",
+                      "description": "납"
+                    },
+                    "cr": {
+                      "type": "string",
+                      "description": "크롬"
+                    },
+                    "bac": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "phenol": {
+                      "type": "string",
+                      "description": "페놀"
+                    },
+                    "benzene": {
+                      "type": "string",
+                      "description": "벤젠"
+                    },
+                    "toluene": {
+                      "type": "string",
+                      "description": "톨루엔"
+                    },
+                    "etilben": {
+                      "type": "string",
+                      "description": "에틸벤젠"
+                    },
+                    "xylene": {
+                      "type": "string",
+                      "description": "크실렌"
+                    },
+                    "tce": {
+                      "type": "string",
+                      "description": "1_1_1-트리클로로에탄"
+                    },
+                    "pce": {
+                      "type": "string",
+                      "description": "테트라클로로에틸렌"
+                    },
+                    "tcet": {
+                      "type": "string",
+                      "description": "트리클로로에틸렌"
+                    },
+                    "diazn": {
+                      "type": "string",
+                      "description": "다이아지논"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.kwater.or.kr/openapi-data/service/pubd/ngw/natnobsvWtr/wtrList",
+      "oprtinNm": "지하수 관리측정망 수질정보 조회서비스",
+      "oprtinDc": "지하수 관리측정망 수질정보 조회서비스",
+      "gwSvcNm": "wtrList",
+      "operationId": "wtrList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "xml/json 선택",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "yyyy",
+          "paramtrDc": "년도",
+          "paramtrBassValue": "2022",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "jiguname",
+          "paramtrDc": "지점명",
+          "paramtrBassValue": "대구비산1",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "parat",
+                      "paramtrDc": "파라티온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "yyyy",
+                      "paramtrDc": "년도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "jiguname",
+                      "paramtrDc": "지점명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wellnum",
+                      "paramtrDc": "구분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "testyymmdd",
+                      "paramtrDc": "채수일",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ph",
+                      "paramtrDc": "수소이온농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cl",
+                      "paramtrDc": "염소이온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "no3n",
+                      "paramtrDc": "질산성질소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cn",
+                      "paramtrDc": "시안",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ass",
+                      "paramtrDc": "비소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "hg",
+                      "paramtrDc": "수은",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "pb",
+                      "paramtrDc": "납",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cr",
+                      "paramtrDc": "크롬",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "bac",
+                      "paramtrDc": "총대장균군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "phenol",
+                      "paramtrDc": "페놀",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "benzene",
+                      "paramtrDc": "벤젠",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "toluene",
+                      "paramtrDc": "톨루엔",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "etilben",
+                      "paramtrDc": "에틸벤젠",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "xylene",
+                      "paramtrDc": "크실렌",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tce",
+                      "paramtrDc": "1_1_1-트리클로로에탄",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "pce",
+                      "paramtrDc": "테트라클로로에틸렌",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tcet",
+                      "paramtrDc": "트리클로로에틸렌",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "diazn",
+                      "paramtrDc": "다이아지논",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "water-api-mcp",
+  "version": "0.2.0",
+  "description": "공공데이터포털 물 시설 도메인 OpenAPI MCP 서버 — guide/search/query 3개 도구로 297건 카탈로그 검색·호출. 자동 활용신청 지원.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "water-api-mcp": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.mjs",
+    "dev": "node --env-file=.env src/server.mjs",
+    "login": "node --env-file=.env src/auth-session.mjs --login",
+    "session:check": "node --env-file=.env src/auth-session.mjs --check",
+    "apply": "node --env-file=.env src/auto-apply.mjs --apply",
+    "doctor": "node --env-file=.env src/doctor.mjs",
+    "test:catalog": "node --env-file=.env src/catalog.mjs --self-test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.60.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "author": "KEI연구원",
+  "license": "MIT"
+}

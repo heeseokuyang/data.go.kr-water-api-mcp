@@ -1,0 +1,3009 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "본 서비스는 인천항 갑문시설의 보수 및 보강작업에 대한 정보를 제공하기 위한 것으로, 갑문 수문, 회전문, 차수문 등 주요 구조물의 보수 현황, 작업시기, 대상 시설, 작업 방식 등 유지관리 활동과 관련된 정보를 포함할 수 있습니다. 하지만 현재 문서에는 요청 파라미터나 출력 결과 항목이 정의되어 있지 않아 구체적인 호출 방식 및 반환 항목이 추후 변경 될 수 있습니다. 향후 보수정보 데이터가 등록되면, 항만시설의 안정성 평가, 유지보수 계획 수립, 예산편성 및 시설 진단 자료로 활용될 수 있는 잠재적 가치가 큰 데이터입니다.",
+    "version": "1.0.0",
+    "title": "인천항만공사_갑문운영 보수정보 조회 서비스"
+  },
+  "host": "apis.data.go.kr/B551504/ipaRepairInfo",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getLmReqRepairResult": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "repairStDt": {
+                              "type": "string",
+                              "description": "보수시작일",
+                              "properties": {}
+                            },
+                            "cnstAmt": {
+                              "type": "string",
+                              "description": "공사비",
+                              "properties": {}
+                            },
+                            "cnstSumry": {
+                              "type": "string",
+                              "description": "공사개요",
+                              "properties": {}
+                            },
+                            "delYn": {
+                              "type": "string",
+                              "description": "삭제여부",
+                              "properties": {}
+                            },
+                            "examDt": {
+                              "type": "string",
+                              "description": "검수일",
+                              "properties": {}
+                            },
+                            "frstRegisterId": {
+                              "type": "string",
+                              "description": "최초등록자",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inspPlanNo": {
+                              "type": "string",
+                              "description": "점검계획관리번호",
+                              "properties": {}
+                            },
+                            "inspResultNo": {
+                              "type": "string",
+                              "description": "점검관리결과관리번호",
+                              "properties": {}
+                            },
+                            "lastUpdusrId": {
+                              "type": "string",
+                              "description": "최종수정자",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "plannerCd": {
+                              "type": "string",
+                              "description": "설계자구분코드",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "repairBizNm": {
+                              "type": "string",
+                              "description": "보수업체명",
+                              "properties": {}
+                            },
+                            "repairBizNo": {
+                              "type": "string",
+                              "description": "보수업체사업자등록번호",
+                              "properties": {}
+                            },
+                            "repairEndDt": {
+                              "type": "string",
+                              "description": "보수종료일",
+                              "properties": {}
+                            },
+                            "repairGbnCd": {
+                              "type": "string",
+                              "description": "보수구분코드",
+                              "properties": {}
+                            },
+                            "repairPlanNo": {
+                              "type": "string",
+                              "description": "보수보강계획관리번호",
+                              "properties": {}
+                            },
+                            "repairResultNo": {
+                              "type": "string",
+                              "description": "보수보강결과관리번호",
+                              "properties": {}
+                            },
+                            "repairResultYyyy": {
+                              "type": "string",
+                              "description": "보수보강결과년도",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수보강결과정보",
+        "description": "갑문운영 보수보강결과 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairResult",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYyyy",
+          "description": "조회 보수보강결과년도",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchGbnCd",
+          "description": "조회 보수구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchSumry",
+          "description": "조회 공사개요",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchNm",
+          "description": "조회 보수업체명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairRelPartlist": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "seq": {
+                              "type": "string",
+                              "description": "일련번호",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록자시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정자시점",
+                              "properties": {}
+                            },
+                            "partCd": {
+                              "type": "string",
+                              "description": "부위코드",
+                              "properties": {}
+                            },
+                            "partCCd": {
+                              "type": "string",
+                              "description": "부위하위코드",
+                              "properties": {}
+                            },
+                            "repairResultCsntNo": {
+                              "type": "string",
+                              "description": "보수보강공사정보관리번호",
+                              "properties": {}
+                            },
+                            "repairResultNo": {
+                              "type": "string",
+                              "description": "보수보강결과관리번호",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수계획 보수부위 정보",
+        "description": "갑문운영 보수계획 보수부위 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairRelPartlist",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairRelCtrt": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "workGbnCd": {
+                              "type": "string",
+                              "description": "업무구분코드",
+                              "properties": {}
+                            },
+                            "chasu": {
+                              "type": "string",
+                              "description": "차수",
+                              "properties": {}
+                            },
+                            "cnstEndDt": {
+                              "type": "string",
+                              "description": "공사종료일",
+                              "properties": {}
+                            },
+                            "cnstNm": {
+                              "type": "string",
+                              "description": "공사명",
+                              "properties": {}
+                            },
+                            "cnstStDt": {
+                              "type": "string",
+                              "description": "공사시작일",
+                              "properties": {}
+                            },
+                            "cnstSumry": {
+                              "type": "string",
+                              "description": "공사개요",
+                              "properties": {}
+                            },
+                            "delYn": {
+                              "type": "string",
+                              "description": "삭제여부",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "plannerCd": {
+                              "type": "string",
+                              "description": "설계자번호",
+                              "properties": {}
+                            },
+                            "progCd": {
+                              "type": "string",
+                              "description": "공종코드",
+                              "properties": {}
+                            },
+                            "progCCd": {
+                              "type": "string",
+                              "description": "공종하위코드",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "repairBizNm": {
+                              "type": "string",
+                              "description": "보수업체명",
+                              "properties": {}
+                            },
+                            "repairResultCsntNo": {
+                              "type": "string",
+                              "description": "보수보강공사정보관리번호",
+                              "properties": {}
+                            },
+                            "repairResultNo": {
+                              "type": "string",
+                              "description": "보수보강결과관리번호",
+                              "properties": {}
+                            },
+                            "reqDt": {
+                              "type": "string",
+                              "description": "요청일",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수보강 공사정보",
+        "description": "갑문운영 보수보강 공사정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairRelCtrt",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstStStartDt",
+          "description": "조회 공사시작일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstStEndDt",
+          "description": "조회 공사시작일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstEndStartDt",
+          "description": "조회 공사종료일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstEndEndDt",
+          "description": "조회 공사종료일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstNm",
+          "description": "조회 공사명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchBizNm",
+          "description": "조회 보수업체명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstSumry",
+          "description": "조회 공사개요",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairPlanPartlist": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "seq": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록자시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정자시점",
+                              "properties": {}
+                            },
+                            "partCd": {
+                              "type": "string",
+                              "description": "부위코드",
+                              "properties": {}
+                            },
+                            "partCCd": {
+                              "type": "string",
+                              "description": "부위하위코드",
+                              "properties": {}
+                            },
+                            "repairPlanDetailNo": {
+                              "type": "string",
+                              "description": "보수보강상세관리번호",
+                              "properties": {}
+                            },
+                            "repairPlanNo": {
+                              "type": "string",
+                              "description": "보수보강계획관리번호",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수계획 공사정보",
+        "description": "갑문운영 보수계획 공사정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairPlanPartlist",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchPartCd",
+          "description": "조회 부위코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchPartCCd",
+          "description": "조회 부위하위코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairPlanFacil": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "yarnCCd": {
+                              "type": "string",
+                              "description": "실하위코드",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록자시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정자시점",
+                              "properties": {}
+                            },
+                            "lgDvsnCd": {
+                              "type": "string",
+                              "description": "갑문구분코드",
+                              "properties": {}
+                            },
+                            "pos": {
+                              "type": "string",
+                              "description": "위치",
+                              "properties": {}
+                            },
+                            "repairPlanDetailNo": {
+                              "type": "string",
+                              "description": "보수보강상세관리번호",
+                              "properties": {}
+                            },
+                            "repairPlanNo": {
+                              "type": "string",
+                              "description": "보수보강계획관리번호",
+                              "properties": {}
+                            },
+                            "seq": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "stryCd": {
+                              "type": "string",
+                              "description": "층코드",
+                              "properties": {}
+                            },
+                            "trgtFacilNo": {
+                              "type": "string",
+                              "description": "대상시설물관리번호",
+                              "properties": {}
+                            },
+                            "workGbnCd": {
+                              "type": "string",
+                              "description": "업무구분코드",
+                              "properties": {}
+                            },
+                            "yarnCd": {
+                              "type": "string",
+                              "description": "실코드",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수계획 대상시설물정보",
+        "description": "갑문운영 보수계획 대상시설물정보 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairPlanFacil",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchLgDvsnCd",
+          "description": "조회 갑문구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchFacilNo",
+          "description": "조회 대상시설물관리번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchStryCd",
+          "description": "조회 층코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchYarnCd",
+          "description": "조회 실코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchYarnCCd",
+          "description": "조회 실하위코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairPlanDetail": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "workGbnCd": {
+                              "type": "string",
+                              "description": "업무구분코드",
+                              "properties": {}
+                            },
+                            "asistChargId": {
+                              "type": "string",
+                              "description": "부담당자ID",
+                              "properties": {}
+                            },
+                            "chasu": {
+                              "type": "string",
+                              "description": "차수",
+                              "properties": {}
+                            },
+                            "cnstNm": {
+                              "type": "string",
+                              "description": "공사명",
+                              "properties": {}
+                            },
+                            "cnstSumry": {
+                              "type": "string",
+                              "description": "공사개요",
+                              "properties": {}
+                            },
+                            "ctrtNo": {
+                              "type": "string",
+                              "description": "계약번호",
+                              "properties": {}
+                            },
+                            "delYn": {
+                              "type": "string",
+                              "description": "삭제여부",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "progCd": {
+                              "type": "string",
+                              "description": "공종코드",
+                              "properties": {}
+                            },
+                            "progCCd": {
+                              "type": "string",
+                              "description": "공종하위코드",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "repairBizNm": {
+                              "type": "string",
+                              "description": "보수업체명",
+                              "properties": {}
+                            },
+                            "repairBizNo": {
+                              "type": "string",
+                              "description": "보수업체사업자등록번호",
+                              "properties": {}
+                            },
+                            "repairEndDt": {
+                              "type": "string",
+                              "description": "보수종료일",
+                              "properties": {}
+                            },
+                            "repairPlanDetailNo": {
+                              "type": "string",
+                              "description": "보수보강상세관리번호",
+                              "properties": {}
+                            },
+                            "repairPlanNo": {
+                              "type": "string",
+                              "description": "보수보강계획관리번호",
+                              "properties": {}
+                            },
+                            "repairStDt": {
+                              "type": "string",
+                              "description": "보수시작일",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수보강계획 상세정보",
+        "description": "갑문운영 보수보강계획 상세정보정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairPlanDetail",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStartDt1",
+          "description": "조회 보수시작일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStartDt2",
+          "description": "조회 보수시작일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEndDt1",
+          "description": "조회 보수종료일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEndDt2",
+          "description": "조회 보수종료일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCnstNm",
+          "description": "조회 공사명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchBizNm",
+          "description": "조회 보수업체명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchSumry",
+          "description": "조회 공사개요",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchGbnCd",
+          "description": "조회 업무구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchProgCd",
+          "description": "조회 공종코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchProgCCd",
+          "description": "조회 공종하위코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairPlanBasics": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "repairReqRltNo": {
+                              "type": "string",
+                              "description": "보수요청결과관리번호",
+                              "properties": {}
+                            },
+                            "actCd": {
+                              "type": "string",
+                              "description": "실시현황코드",
+                              "properties": {}
+                            },
+                            "contents": {
+                              "type": "string",
+                              "description": "내용",
+                              "properties": {}
+                            },
+                            "delYn": {
+                              "type": "string",
+                              "description": "삭제여부",
+                              "properties": {}
+                            },
+                            "enforceDt": {
+                              "type": "string",
+                              "description": "시행일",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록자시점",
+                              "properties": {}
+                            },
+                            "FDt": {
+                              "type": "string",
+                              "description": "종료일",
+                              "properties": {}
+                            },
+                            "inspBudg": {
+                              "type": "string",
+                              "description": "계획예산",
+                              "properties": {}
+                            },
+                            "inspPlanNo": {
+                              "type": "string",
+                              "description": "점검계획관리번호",
+                              "properties": {}
+                            },
+                            "inspResultNo": {
+                              "type": "string",
+                              "description": "점검관리결과관리번호",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정자시점",
+                              "properties": {}
+                            },
+                            "plannerCd": {
+                              "type": "string",
+                              "description": "설계자구분코드",
+                              "properties": {}
+                            },
+                            "plannerNm": {
+                              "type": "string",
+                              "description": "설계자",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "repairGbnCd": {
+                              "type": "string",
+                              "description": "보수구분코드",
+                              "properties": {}
+                            },
+                            "repairPlanNm": {
+                              "type": "string",
+                              "description": "보수계획명",
+                              "properties": {}
+                            },
+                            "repairPlanNo": {
+                              "type": "string",
+                              "description": "보수보강계획관리번호",
+                              "properties": {}
+                            },
+                            "repairPlanYyyy": {
+                              "type": "string",
+                              "description": "보수보강계획년도",
+                              "properties": {}
+                            },
+                            "repairReqNo": {
+                              "type": "string",
+                              "description": "보수요청관리번호",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수계획 정보",
+        "description": "갑문운영 보수계획 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairPlanBasics",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStartDt1",
+          "description": "조회 시작 시행일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchStartDt2",
+          "description": "조회 시작 시행일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEndDt1",
+          "description": "조회 보수종료일1",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchEndDt2",
+          "description": "조회 보수종료일2",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchYear",
+          "description": "조회 보수보강계획년도",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchPlanNm",
+          "description": "조회 보수계획명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchContents",
+          "description": "조회 내용",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqRepairFacil": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "yarnCCd": {
+                              "type": "string",
+                              "description": "실하위코드",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "lgDvsnCd": {
+                              "type": "string",
+                              "description": "갑문구분코드",
+                              "properties": {}
+                            },
+                            "pos": {
+                              "type": "string",
+                              "description": "위치",
+                              "properties": {}
+                            },
+                            "repairResultCsntNo": {
+                              "type": "string",
+                              "description": "보수보강공사정보관리번호",
+                              "properties": {}
+                            },
+                            "repairResultNo": {
+                              "type": "string",
+                              "description": "보수보강결과관리번호",
+                              "properties": {}
+                            },
+                            "seq": {
+                              "type": "string",
+                              "description": "일련번호",
+                              "properties": {}
+                            },
+                            "stryCd": {
+                              "type": "string",
+                              "description": "층코드",
+                              "properties": {}
+                            },
+                            "trgtFacilNo": {
+                              "type": "string",
+                              "description": "대상시설물관리번호",
+                              "properties": {}
+                            },
+                            "workGbnCd": {
+                              "type": "string",
+                              "description": "업무구분코드",
+                              "properties": {}
+                            },
+                            "yarnCd": {
+                              "type": "string",
+                              "description": "실코드",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수공사 결과정보",
+        "description": "갑문운영 보수공사 결과정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqRepairFacil",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchLgDvsnCd",
+          "description": "조회 갑문구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "searchStryCd",
+          "description": "조회 업무구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqInspectMngFacilList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "urgency": {
+                              "type": "string",
+                              "description": "시급성",
+                              "properties": {}
+                            },
+                            "facilNo": {
+                              "type": "string",
+                              "description": "시설물관리번호",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inspPlanNo": {
+                              "type": "string",
+                              "description": "점검계획관리번호",
+                              "properties": {}
+                            },
+                            "inspResultChk": {
+                              "type": "string",
+                              "description": "점검결과확인",
+                              "properties": {}
+                            },
+                            "inspResultDetailNo": {
+                              "type": "string",
+                              "description": "점검관리결과상세관리번호",
+                              "properties": {}
+                            },
+                            "inspResultNo": {
+                              "type": "string",
+                              "description": "점검관리결과관리번호",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            },
+                            "lgDvsnCd": {
+                              "type": "string",
+                              "description": "갑문구분코드",
+                              "properties": {}
+                            },
+                            "remark": {
+                              "type": "string",
+                              "description": "비고",
+                              "properties": {}
+                            },
+                            "seq": {
+                              "type": "string",
+                              "description": "일련번호",
+                              "properties": {}
+                            },
+                            "trgtFacilNo": {
+                              "type": "string",
+                              "description": "대상시설물관리번호",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수대상 시설물정보 목록",
+        "description": "갑문운영 보수대상 시설물정보 목록을 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqInspectMngFacilList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchLgDvsnCd",
+          "description": "조회 갑문구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getLmReqInspectMngFacil": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "trgtFacilNo": {
+                              "type": "string",
+                              "description": "대상시설물관리번호",
+                              "properties": {}
+                            },
+                            "delYn": {
+                              "type": "string",
+                              "description": "삭제여부",
+                              "properties": {}
+                            },
+                            "frstRegisterPnttm": {
+                              "type": "string",
+                              "description": "최초등록시점",
+                              "properties": {}
+                            },
+                            "inspGbnCd": {
+                              "type": "string",
+                              "description": "점검진단구분코드",
+                              "properties": {}
+                            },
+                            "inspPlanNo": {
+                              "type": "string",
+                              "description": "점검계획관리번호",
+                              "properties": {}
+                            },
+                            "inspResultDetailNo": {
+                              "type": "string",
+                              "description": "점검관리결과상세관리번호",
+                              "properties": {}
+                            },
+                            "inspResultNo": {
+                              "type": "string",
+                              "description": "점검관리결과관리번호",
+                              "properties": {}
+                            },
+                            "lastUpdusrPnttm": {
+                              "type": "string",
+                              "description": "최종수정시점",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지당 표출 데이터 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "데이터 총 개수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "갑문운영 보수대상 시설물 정보",
+        "description": "갑문운영 보수대상 시설물 정보를 조회하는 기능을 제공한다.",
+        "operationId": "getLmReqInspectMngFacil",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "integer",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "searchCd",
+          "description": "조회 점검진단구분코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getLmReqRepairResult_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "repairStDt": {
+                      "type": "string",
+                      "description": "보수시작일"
+                    },
+                    "cnstAmt": {
+                      "type": "string",
+                      "description": "공사비"
+                    },
+                    "cnstSumry": {
+                      "type": "string",
+                      "description": "공사개요"
+                    },
+                    "delYn": {
+                      "type": "string",
+                      "description": "삭제여부"
+                    },
+                    "examDt": {
+                      "type": "string",
+                      "description": "검수일"
+                    },
+                    "frstRegisterId": {
+                      "type": "string",
+                      "description": "최초등록자"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inspPlanNo": {
+                      "type": "string",
+                      "description": "점검계획관리번호"
+                    },
+                    "inspResultNo": {
+                      "type": "string",
+                      "description": "점검관리결과관리번호"
+                    },
+                    "lastUpdusrId": {
+                      "type": "string",
+                      "description": "최종수정자"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "plannerCd": {
+                      "type": "string",
+                      "description": "설계자구분코드"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "repairBizNm": {
+                      "type": "string",
+                      "description": "보수업체명"
+                    },
+                    "repairBizNo": {
+                      "type": "string",
+                      "description": "보수업체사업자등록번호"
+                    },
+                    "repairEndDt": {
+                      "type": "string",
+                      "description": "보수종료일"
+                    },
+                    "repairGbnCd": {
+                      "type": "string",
+                      "description": "보수구분코드"
+                    },
+                    "repairPlanNo": {
+                      "type": "string",
+                      "description": "보수보강계획관리번호"
+                    },
+                    "repairResultNo": {
+                      "type": "string",
+                      "description": "보수보강결과관리번호"
+                    },
+                    "repairResultYyyy": {
+                      "type": "string",
+                      "description": "보수보강결과년도"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairRelPartlist_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "seq": {
+                      "type": "string",
+                      "description": "일련번호"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록자시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정자시점"
+                    },
+                    "partCd": {
+                      "type": "string",
+                      "description": "부위코드"
+                    },
+                    "partCCd": {
+                      "type": "string",
+                      "description": "부위하위코드"
+                    },
+                    "repairResultCsntNo": {
+                      "type": "string",
+                      "description": "보수보강공사정보관리번호"
+                    },
+                    "repairResultNo": {
+                      "type": "string",
+                      "description": "보수보강결과관리번호"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairRelCtrt_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "workGbnCd": {
+                      "type": "string",
+                      "description": "업무구분코드"
+                    },
+                    "chasu": {
+                      "type": "string",
+                      "description": "차수"
+                    },
+                    "cnstEndDt": {
+                      "type": "string",
+                      "description": "공사종료일"
+                    },
+                    "cnstNm": {
+                      "type": "string",
+                      "description": "공사명"
+                    },
+                    "cnstStDt": {
+                      "type": "string",
+                      "description": "공사시작일"
+                    },
+                    "cnstSumry": {
+                      "type": "string",
+                      "description": "공사개요"
+                    },
+                    "delYn": {
+                      "type": "string",
+                      "description": "삭제여부"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "plannerCd": {
+                      "type": "string",
+                      "description": "설계자번호"
+                    },
+                    "progCd": {
+                      "type": "string",
+                      "description": "공종코드"
+                    },
+                    "progCCd": {
+                      "type": "string",
+                      "description": "공종하위코드"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "repairBizNm": {
+                      "type": "string",
+                      "description": "보수업체명"
+                    },
+                    "repairResultCsntNo": {
+                      "type": "string",
+                      "description": "보수보강공사정보관리번호"
+                    },
+                    "repairResultNo": {
+                      "type": "string",
+                      "description": "보수보강결과관리번호"
+                    },
+                    "reqDt": {
+                      "type": "string",
+                      "description": "요청일"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairPlanPartlist_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "seq": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록자시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정자시점"
+                    },
+                    "partCd": {
+                      "type": "string",
+                      "description": "부위코드"
+                    },
+                    "partCCd": {
+                      "type": "string",
+                      "description": "부위하위코드"
+                    },
+                    "repairPlanDetailNo": {
+                      "type": "string",
+                      "description": "보수보강상세관리번호"
+                    },
+                    "repairPlanNo": {
+                      "type": "string",
+                      "description": "보수보강계획관리번호"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairPlanFacil_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "yarnCCd": {
+                      "type": "string",
+                      "description": "실하위코드"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록자시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정자시점"
+                    },
+                    "lgDvsnCd": {
+                      "type": "string",
+                      "description": "갑문구분코드"
+                    },
+                    "pos": {
+                      "type": "string",
+                      "description": "위치"
+                    },
+                    "repairPlanDetailNo": {
+                      "type": "string",
+                      "description": "보수보강상세관리번호"
+                    },
+                    "repairPlanNo": {
+                      "type": "string",
+                      "description": "보수보강계획관리번호"
+                    },
+                    "seq": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "stryCd": {
+                      "type": "string",
+                      "description": "층코드"
+                    },
+                    "trgtFacilNo": {
+                      "type": "string",
+                      "description": "대상시설물관리번호"
+                    },
+                    "workGbnCd": {
+                      "type": "string",
+                      "description": "업무구분코드"
+                    },
+                    "yarnCd": {
+                      "type": "string",
+                      "description": "실코드"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairPlanDetail_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "workGbnCd": {
+                      "type": "string",
+                      "description": "업무구분코드"
+                    },
+                    "asistChargId": {
+                      "type": "string",
+                      "description": "부담당자ID"
+                    },
+                    "chasu": {
+                      "type": "string",
+                      "description": "차수"
+                    },
+                    "cnstNm": {
+                      "type": "string",
+                      "description": "공사명"
+                    },
+                    "cnstSumry": {
+                      "type": "string",
+                      "description": "공사개요"
+                    },
+                    "ctrtNo": {
+                      "type": "string",
+                      "description": "계약번호"
+                    },
+                    "delYn": {
+                      "type": "string",
+                      "description": "삭제여부"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "progCd": {
+                      "type": "string",
+                      "description": "공종코드"
+                    },
+                    "progCCd": {
+                      "type": "string",
+                      "description": "공종하위코드"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "repairBizNm": {
+                      "type": "string",
+                      "description": "보수업체명"
+                    },
+                    "repairBizNo": {
+                      "type": "string",
+                      "description": "보수업체사업자등록번호"
+                    },
+                    "repairEndDt": {
+                      "type": "string",
+                      "description": "보수종료일"
+                    },
+                    "repairPlanDetailNo": {
+                      "type": "string",
+                      "description": "보수보강상세관리번호"
+                    },
+                    "repairPlanNo": {
+                      "type": "string",
+                      "description": "보수보강계획관리번호"
+                    },
+                    "repairStDt": {
+                      "type": "string",
+                      "description": "보수시작일"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairPlanBasics_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "repairReqRltNo": {
+                      "type": "string",
+                      "description": "보수요청결과관리번호"
+                    },
+                    "actCd": {
+                      "type": "string",
+                      "description": "실시현황코드"
+                    },
+                    "contents": {
+                      "type": "string",
+                      "description": "내용"
+                    },
+                    "delYn": {
+                      "type": "string",
+                      "description": "삭제여부"
+                    },
+                    "enforceDt": {
+                      "type": "string",
+                      "description": "시행일"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록자시점"
+                    },
+                    "FDt": {
+                      "type": "string",
+                      "description": "종료일"
+                    },
+                    "inspBudg": {
+                      "type": "string",
+                      "description": "계획예산"
+                    },
+                    "inspPlanNo": {
+                      "type": "string",
+                      "description": "점검계획관리번호"
+                    },
+                    "inspResultNo": {
+                      "type": "string",
+                      "description": "점검관리결과관리번호"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정자시점"
+                    },
+                    "plannerCd": {
+                      "type": "string",
+                      "description": "설계자구분코드"
+                    },
+                    "plannerNm": {
+                      "type": "string",
+                      "description": "설계자"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "repairGbnCd": {
+                      "type": "string",
+                      "description": "보수구분코드"
+                    },
+                    "repairPlanNm": {
+                      "type": "string",
+                      "description": "보수계획명"
+                    },
+                    "repairPlanNo": {
+                      "type": "string",
+                      "description": "보수보강계획관리번호"
+                    },
+                    "repairPlanYyyy": {
+                      "type": "string",
+                      "description": "보수보강계획년도"
+                    },
+                    "repairReqNo": {
+                      "type": "string",
+                      "description": "보수요청관리번호"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqRepairFacil_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "yarnCCd": {
+                      "type": "string",
+                      "description": "실하위코드"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "lgDvsnCd": {
+                      "type": "string",
+                      "description": "갑문구분코드"
+                    },
+                    "pos": {
+                      "type": "string",
+                      "description": "위치"
+                    },
+                    "repairResultCsntNo": {
+                      "type": "string",
+                      "description": "보수보강공사정보관리번호"
+                    },
+                    "repairResultNo": {
+                      "type": "string",
+                      "description": "보수보강결과관리번호"
+                    },
+                    "seq": {
+                      "type": "string",
+                      "description": "일련번호"
+                    },
+                    "stryCd": {
+                      "type": "string",
+                      "description": "층코드"
+                    },
+                    "trgtFacilNo": {
+                      "type": "string",
+                      "description": "대상시설물관리번호"
+                    },
+                    "workGbnCd": {
+                      "type": "string",
+                      "description": "업무구분코드"
+                    },
+                    "yarnCd": {
+                      "type": "string",
+                      "description": "실코드"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqInspectMngFacilList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "urgency": {
+                      "type": "string",
+                      "description": "시급성"
+                    },
+                    "facilNo": {
+                      "type": "string",
+                      "description": "시설물관리번호"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inspPlanNo": {
+                      "type": "string",
+                      "description": "점검계획관리번호"
+                    },
+                    "inspResultChk": {
+                      "type": "string",
+                      "description": "점검결과확인"
+                    },
+                    "inspResultDetailNo": {
+                      "type": "string",
+                      "description": "점검관리결과상세관리번호"
+                    },
+                    "inspResultNo": {
+                      "type": "string",
+                      "description": "점검관리결과관리번호"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    },
+                    "lgDvsnCd": {
+                      "type": "string",
+                      "description": "갑문구분코드"
+                    },
+                    "remark": {
+                      "type": "string",
+                      "description": "비고"
+                    },
+                    "seq": {
+                      "type": "string",
+                      "description": "일련번호"
+                    },
+                    "trgtFacilNo": {
+                      "type": "string",
+                      "description": "대상시설물관리번호"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    },
+    "getLmReqInspectMngFacil_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "trgtFacilNo": {
+                      "type": "string",
+                      "description": "대상시설물관리번호"
+                    },
+                    "delYn": {
+                      "type": "string",
+                      "description": "삭제여부"
+                    },
+                    "frstRegisterPnttm": {
+                      "type": "string",
+                      "description": "최초등록시점"
+                    },
+                    "inspGbnCd": {
+                      "type": "string",
+                      "description": "점검진단구분코드"
+                    },
+                    "inspPlanNo": {
+                      "type": "string",
+                      "description": "점검계획관리번호"
+                    },
+                    "inspResultDetailNo": {
+                      "type": "string",
+                      "description": "점검관리결과상세관리번호"
+                    },
+                    "inspResultNo": {
+                      "type": "string",
+                      "description": "점검관리결과관리번호"
+                    },
+                    "lastUpdusrPnttm": {
+                      "type": "string",
+                      "description": "최종수정시점"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지당 표출 데이터 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "데이터 총 개수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

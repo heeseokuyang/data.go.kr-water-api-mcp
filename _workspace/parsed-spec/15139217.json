@@ -1,0 +1,222 @@
+{
+  "id": "15139217",
+  "title": "전국상하수도요금표준데이터",
+  "org_nm": "공공데이터활용지원센터(STD)",
+  "list_type": "STANDARD",
+  "page_url": "https://www.data.go.kr/data/15139217/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "https://api.data.go.kr/openapi/tn_pubr_public_water_sewage_fees_api"
+  ],
+  "meta": {},
+  "operations": [
+    {
+      "name": "미리보기",
+      "parameters": [
+        {
+          "ko": "pageNo",
+          "name": "0",
+          "size": null,
+          "required": null,
+          "sample": "0",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "numOfRows",
+          "name": "100",
+          "size": null,
+          "required": null,
+          "sample": "100",
+          "desc": "한 페이지 결과 수 (최대 값 : 1000)"
+        },
+        {
+          "ko": "type",
+          "name": "xml",
+          "size": null,
+          "required": null,
+          "sample": "xml",
+          "desc": "XML/JSON 여부"
+        },
+        {
+          "ko": "MNG_NO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리번호"
+        },
+        {
+          "ko": "TPBIZ_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "업종구분명"
+        },
+        {
+          "ko": "WSDR_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "상하수도구분"
+        },
+        {
+          "ko": "BGNG_USQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시작사용량"
+        },
+        {
+          "ko": "END_USQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종료사용량"
+        },
+        {
+          "ko": "UNTPRC",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "단가"
+        },
+        {
+          "ko": "MNG_INST_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관명"
+        },
+        {
+          "ko": "MNG_INST_TELNO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관전화번호"
+        },
+        {
+          "ko": "DATA_CRTR_YMD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "데이터기준일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "MNG_NO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리번호"
+        },
+        {
+          "ko": "TPBIZ_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "업종구분명"
+        },
+        {
+          "ko": "WSDR_SE_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "상하수도구분"
+        },
+        {
+          "ko": "BGNG_USQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "시작사용량"
+        },
+        {
+          "ko": "END_USQTY",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "종료사용량"
+        },
+        {
+          "ko": "UNTPRC",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "단가"
+        },
+        {
+          "ko": "MNG_INST_NM",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관명"
+        },
+        {
+          "ko": "MNG_INST_TELNO",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "관리기관전화번호"
+        },
+        {
+          "ko": "DATA_CRTR_YMD",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "데이터기준일자"
+        },
+        {
+          "ko": "instt_code",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관코드"
+        },
+        {
+          "ko": "instt_nm",
+          "name": "",
+          "size": null,
+          "required": null,
+          "sample": "",
+          "desc": "제공기관기관명"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

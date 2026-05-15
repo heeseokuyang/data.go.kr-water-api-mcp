@@ -1,0 +1,322 @@
+{
+  "id": "15099049",
+  "title": "한국수자원공사_다목적댐 운영 정보",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099049/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/multipurPoseDam/multipurPoseDamlist",
+    "http://apis.data.go.kr/B500001/dam/multipurPoseDam"
+  ],
+  "meta": {
+    "분류체계": "지역개발 - 수자원",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "164",
+    "키워드": "댐,다목적댐,운영,저수량,저수율",
+    "등록일": "2022-02-17",
+    "수정일": "2025-08-21",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_다목적댐 운영 정보_v1.5.1.docx"
+  },
+  "operations": [
+    {
+      "name": "K-water에서 관리중인 다목적댐 운영정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "전일(선택날짜 기준)",
+          "name": "tdate",
+          "size": "10",
+          "required": "required",
+          "sample": "2018-08-19",
+          "desc": "선택날짜기준 전일날짜"
+        },
+        {
+          "ko": "전년도(선택날짜 기준)",
+          "name": "ldate",
+          "size": "10",
+          "required": "required",
+          "sample": "2017-08-20",
+          "desc": "선택날짜 기준 전년날짜"
+        },
+        {
+          "ko": "선택날짜",
+          "name": "vdate",
+          "size": "10",
+          "required": "required",
+          "sample": "2018-08-20",
+          "desc": "선택날짜"
+        },
+        {
+          "ko": "조회시간",
+          "name": "vtime",
+          "size": "4",
+          "required": "required",
+          "sample": "07",
+          "desc": "조회시간"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "21",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "발전량(계획)",
+          "name": "dvlpqyacmtlplan",
+          "size": "30",
+          "required": "optional",
+          "sample": "55,725",
+          "desc": "발전량(계획) (MWh)"
+        },
+        {
+          "ko": "발전량(계획대비)",
+          "name": "dvlpqyacmtlversus",
+          "size": "30",
+          "required": "optional",
+          "sample": "166.4",
+          "desc": "발전량(계획대비) (%)"
+        },
+        {
+          "ko": "연간발전계획",
+          "name": "dvlpqyfyerplan",
+          "size": "30",
+          "required": "optional",
+          "sample": "80,998",
+          "desc": "연간발전계획 (MWh)"
+        },
+        {
+          "ko": "연간계획대비",
+          "name": "dvlpqyfyerversus",
+          "size": "30",
+          "required": "optional",
+          "sample": "114.5",
+          "desc": "연간계획대비 (%)"
+        },
+        {
+          "ko": "수계",
+          "name": "suge",
+          "size": "30",
+          "required": "required",
+          "sample": "금강",
+          "desc": "수계"
+        },
+        {
+          "ko": "댐이름",
+          "name": "damnm",
+          "size": "30",
+          "required": "required",
+          "sample": "대청",
+          "desc": "댐이름"
+        },
+        {
+          "ko": "강우량(금일)",
+          "name": "zerosevenhourprcptqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "강우량(금일) (㎜)"
+        },
+        {
+          "ko": "강우량(전일)",
+          "name": "prcptqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "강우량(전일) (㎜)"
+        },
+        {
+          "ko": "금년 누계강우량",
+          "name": "pyacurf",
+          "size": "30",
+          "required": "optional",
+          "sample": "645.3",
+          "desc": "금년 누계강우량 (㎜)"
+        },
+        {
+          "ko": "전년 누계강우량",
+          "name": "vyacurf",
+          "size": "30",
+          "required": "optional",
+          "sample": "699.6",
+          "desc": "전년 누계강우량 (㎜)"
+        },
+        {
+          "ko": "예년 누계강우량",
+          "name": "oyaacurf",
+          "size": "30",
+          "required": "optional",
+          "sample": "829.7",
+          "desc": "예년 누계강우량 (㎜)"
+        },
+        {
+          "ko": "전일 유입량",
+          "name": "inflowqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "6.5",
+          "desc": "전일 유입량 (㎥/sec)"
+        },
+        {
+          "ko": "전일 방류량(본댐)",
+          "name": "totdcwtrqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "54.3",
+          "desc": "전일 방류량(본댐) (㎥/sec)"
+        },
+        {
+          "ko": "전일 방류량(조정지)",
+          "name": "totdcwtrqyjo",
+          "size": "30",
+          "required": "optional",
+          "sample": "34.7",
+          "desc": "전일 방류량(조정지) (㎥/sec)"
+        },
+        {
+          "ko": "저수위(현재)",
+          "name": "nowlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "70.2",
+          "desc": "저수위(현재) (EL.m)"
+        },
+        {
+          "ko": "저수위(전년)",
+          "name": "lastlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "75.01",
+          "desc": "저수위(전년) (EL.m)"
+        },
+        {
+          "ko": "저수위(예년)",
+          "name": "nyearlowlevel",
+          "size": "30",
+          "required": "optional",
+          "sample": "70.92",
+          "desc": "저수위(예년) (EL.m)"
+        },
+        {
+          "ko": "저수량(현재)",
+          "name": "nowrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "806.0",
+          "desc": "저수량(현재) (백만㎥)"
+        },
+        {
+          "ko": "저수량(전년)",
+          "name": "lastrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "1076.9",
+          "desc": "저수량(전년) (백만㎥)"
+        },
+        {
+          "ko": "저수량(예년)",
+          "name": "nyearrsvwtqy",
+          "size": "30",
+          "required": "optional",
+          "sample": "843.6",
+          "desc": "저수량(예년) (백만㎥)"
+        },
+        {
+          "ko": "현재저수율",
+          "name": "rsvwtrt",
+          "size": "30",
+          "required": "optional",
+          "sample": "54.1",
+          "desc": "현재저수율 (%)"
+        },
+        {
+          "ko": "발전량(실적)",
+          "name": "dvlpqyacmtlacmslt",
+          "size": "30",
+          "required": "optional",
+          "sample": "92711",
+          "desc": "발전량(실적) (MWh)"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

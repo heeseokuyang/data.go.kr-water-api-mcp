@@ -1,0 +1,33 @@
+{
+  "id": "15059221",
+  "title": "경기도_상수원수 수질 검사결과 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15059221/openapi.do",
+  "description": "이 데이터는 상수원수의 수질 안전을 확보하기 위해 수행된 정기 수질검사 결과를 집계한 자료로, 경기도 시군의 정수장 및 취수장에서 채수된 원수를 대상으로 다양한 유해물질과 수질 항목을 측정한 결과를 제공합니다. 카드뮴, 납, 수은, 페놀류, 암모니아성질소, 질산성질소 등 건강에 영향을 미칠 수 있는 항목들이 포함되며, 수자원 오염 여부 및 음용 가능성을 과학적으로 판단하는 데 기여합니다. 이 데이터는 상수도 운영기관의 안전관리, 환경보건 정책 수립, 수질 이상 감지 및 대응체계 구축, 시민 건강 보호 등 다양한 공공정책 및 연구 분",
+  "matched_keywords": [
+    "상수도",
+    "하수도",
+    "정수장",
+    "정수",
+    "취수",
+    "수자원",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 2747,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_상수원수 수질 검사결과 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "15057773",
+  "title": "국토교통부_수질측정망도시관류지점",
+  "org_nm": "국토교통부",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(국토공간정보플랫폼(VWORLD)) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://www.vworld.kr",
+  "external_portal_name": "국토공간정보플랫폼(VWORLD)",
+  "data_go_kr_page": "https://www.data.go.kr/data/15057773/openapi.do",
+  "description": "국립환경과학원의 물환경정보 \r\n물환경정보도(수생태계조사지점,수질자동측정망측정지점,수질측정망하천수지점,수질측정망호소수지점,수질측정망농업용수지점,수질측정망공단배수지점,수질측정망도시관류지점,농공단지처리시설,축산폐수공공처리시설,매립장침출수처리시설,하수종말처리시설,기타공동처리시설,마을하수도,상수원보호) 도형, 속성 정보를 제공합니다.",
+  "matched_keywords": [
+    "하수도",
+    "폐수",
+    "하천",
+    "용수",
+    "배수지",
+    "수질",
+    "측정망",
+    "농업용수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4774,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "국토교통부_수질측정망도시관류지점",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

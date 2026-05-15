@@ -1,0 +1,26 @@
+{
+  "id": "15114448",
+  "title": "한국수자원공사_개발이용관정조회서비스",
+  "org_nm": "한국수자원공사",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "GIMS — WMS/WFS 지리정보 API 전용 (REST 없음). 지도 레이어용.",
+  "external_portal": "https://www.gims.go.kr",
+  "data_go_kr_page": "https://www.data.go.kr/data/15114448/openapi.do",
+  "description": "지하수 개발이용시설의 지역별 현황, 지하수용도, 제원정보 등을 조회할 수 있도록 한국수자원공사에서 제공중인 API 서비스 입니다.\r\n입력값 : 지역코드 출력값 : 종류, 주소, 허가신고형태, 지하수용도, 지하수세부용도, 지하수음용여부, 굴착심도, 굴착직경, 설치심도, 소요수량, 취수계획량, 양수능력, 동력장치마력, 토출관 직경\r\n\r\n 제공되는 지하수 정보는 지역 간 지하수 현황 비교, 지질 및 환경 여건 파악, 지하수 개발이용을 위한 참고자료로의 활용 등 다양한 분야에서 사용될 수 있습니다. 기타 관련된 지하수 정보는 국가지하수정보",
+  "matched_keywords": [
+    "취수",
+    "지하수",
+    "수자원"
+  ],
+  "view_cnt": 2704,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "한국수자원공사_개발이용관정조회서비스",
+      "parameters": [],
+      "response": [],
+      "pending": "활용가이드 PDF에서 추출 필요 — v2 보강 대상"
+    }
+  ]
+}

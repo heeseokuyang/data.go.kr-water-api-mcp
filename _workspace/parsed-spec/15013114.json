@@ -1,0 +1,690 @@
+{
+  "id": "15013114",
+  "title": "전국상수도수질검사표준데이터",
+  "org_nm": "공공데이터활용지원센터(STD)",
+  "list_type": "STANDARD",
+  "page_url": "https://www.data.go.kr/data/15013114/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/qltWtrSvc/MonPurification",
+    "http://apis.data.go.kr/B500001/qltWtrSvc"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "211",
+    "키워드": "상수도,수질정보,상수도법정수질,미생물,무기물질,유기물질",
+    "등록일": "2021-09-28",
+    "수정일": "2025-08-27",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "국가상수도정보_기술문서_v1.2_(법정수질자료)-수정 (2).docx"
+  },
+  "operations": [
+    {
+      "name": "수도사업자가 운영 중인 상수도 정수시설에 대한 법정월수질검사정보를 제공하는 서비스",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "서비스키(URL-Encode)",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입",
+          "name": "viewType",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "응답타입구분(xml or json)"
+        },
+        {
+          "ko": "검사년도",
+          "name": "year",
+          "size": "4",
+          "required": "optional",
+          "sample": "2018",
+          "desc": "검사년도 ex)2019"
+        },
+        {
+          "ko": "검사월",
+          "name": "month",
+          "size": "2",
+          "required": "optional",
+          "sample": "01",
+          "desc": "검사월 ex)01"
+        },
+        {
+          "ko": "수도사업자 광역시도",
+          "name": "BSI",
+          "size": "20",
+          "required": "optional",
+          "sample": "경기도",
+          "desc": "수도사업자 광역시도 검색어"
+        },
+        {
+          "ko": "수도사업자 시군",
+          "name": "SIGUN",
+          "size": "20",
+          "required": "optional",
+          "sample": "의정부시",
+          "desc": "수도사업자 시군 검색어 ex)청주시"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numberOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "순번",
+          "name": "RNUM",
+          "size": "5",
+          "required": "optional",
+          "sample": "1",
+          "desc": "데이터 순번"
+        },
+        {
+          "ko": "정수장명",
+          "name": "FCLT_NAM",
+          "size": "30",
+          "required": "optional",
+          "sample": "고양",
+          "desc": "정수장명"
+        },
+        {
+          "ko": "관리기관명",
+          "name": "REGN_CTY",
+          "size": "30",
+          "required": "optional",
+          "sample": "경기도 의정부시",
+          "desc": "수도사업자"
+        },
+        {
+          "ko": "시도명",
+          "name": "BRTC_NM",
+          "size": "10",
+          "required": "optional",
+          "sample": "경기도",
+          "desc": "시도명"
+        },
+        {
+          "ko": "시군구명",
+          "name": "SIGNGU_NM",
+          "size": "10",
+          "required": "optional",
+          "sample": "의정부시",
+          "desc": "시군구명"
+        },
+        {
+          "ko": "관리기관전화번호",
+          "name": "TELNO",
+          "size": "12",
+          "required": "optional",
+          "sample": "031-828-4433",
+          "desc": "관리기관전화번호"
+        },
+        {
+          "ko": "채수일자",
+          "name": "COLL_DAT",
+          "size": "8",
+          "required": "optional",
+          "sample": "20180122",
+          "desc": "채수일자"
+        },
+        {
+          "ko": "검사기관명",
+          "name": "INORG_NAM",
+          "size": "30",
+          "required": "optional",
+          "sample": "경기-보건환경연구원",
+          "desc": "검사기관명"
+        },
+        {
+          "ko": "일반세균",
+          "name": "TCC",
+          "size": "10",
+          "required": "optional",
+          "sample": "일반세균",
+          "desc": "일반세균"
+        },
+        {
+          "ko": "총대장균군",
+          "name": "TC",
+          "size": "10",
+          "required": "optional",
+          "sample": "불검출",
+          "desc": "총대장균군(검출/불검출)"
+        },
+        {
+          "ko": "대장균/분원성대장균군",
+          "name": "EFC",
+          "size": "10",
+          "required": "optional",
+          "sample": "불검출",
+          "desc": "대장균/분원성대장균군(검출/불검출)"
+        },
+        {
+          "ko": "납",
+          "name": "PB",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "납"
+        },
+        {
+          "ko": "불소",
+          "name": "FL",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "불소"
+        },
+        {
+          "ko": "비소",
+          "name": "AS",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "비소"
+        },
+        {
+          "ko": "셀레늄",
+          "name": "SE",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "셀레늄"
+        },
+        {
+          "ko": "수은",
+          "name": "HG",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "수은"
+        },
+        {
+          "ko": "시안",
+          "name": "CN",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "시안"
+        },
+        {
+          "ko": "크롬",
+          "name": "CR",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "크롬"
+        },
+        {
+          "ko": "암모니아성질소",
+          "name": "NHN",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "암모니아성질소"
+        },
+        {
+          "ko": "질산성질소",
+          "name": "NON",
+          "size": "10",
+          "required": "optional",
+          "sample": "1.6",
+          "desc": "질산성질소"
+        },
+        {
+          "ko": "카드뮴",
+          "name": "CD",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "카드뮴"
+        },
+        {
+          "ko": "붕소",
+          "name": "BOR",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "붕소"
+        },
+        {
+          "ko": "브롬산염",
+          "name": "BRO",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0000",
+          "desc": "브롬산염"
+        },
+        {
+          "ko": "우라늄",
+          "name": "D-URNM",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "우라늄"
+        },
+        {
+          "ko": "페놀",
+          "name": "PHEN",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "페놀"
+        },
+        {
+          "ko": "다이아지논",
+          "name": "DIA",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0000",
+          "desc": "다이아지논"
+        },
+        {
+          "ko": "파라티온",
+          "name": "PARA",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0000",
+          "desc": "파라티온"
+        },
+        {
+          "ko": "페니트로티온",
+          "name": "PENI",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0000",
+          "desc": "페니트로티온"
+        },
+        {
+          "ko": "카바릴",
+          "name": "CBR",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "카바릴"
+        },
+        {
+          "ko": "1_1_1-트리클로로에탄",
+          "name": "TCE",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "1_1_1-트리클로로에탄"
+        },
+        {
+          "ko": "테트라클로로에틸렌",
+          "name": "TTCE",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "테트라클로로에틸렌"
+        },
+        {
+          "ko": "트리클로로에틸렌",
+          "name": "TCF",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "프리클로로에틸렌"
+        },
+        {
+          "ko": "사염화탄소",
+          "name": "CC",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "사염화탄소"
+        },
+        {
+          "ko": "1_1-디클로로에틸렌",
+          "name": "DDE",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "1_1-디클로로에틸렌"
+        },
+        {
+          "ko": "디클로로메탄",
+          "name": "DCM",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "디클로로메탄"
+        },
+        {
+          "ko": "벤젠",
+          "name": "BZ",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "벤젠"
+        },
+        {
+          "ko": "톨루엔",
+          "name": "TOL",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "톨루엔"
+        },
+        {
+          "ko": "에틸벤젠",
+          "name": "EB",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "에틸벤젠"
+        },
+        {
+          "ko": "크실렌",
+          "name": "XYL",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "크실렌"
+        },
+        {
+          "ko": "1_2-디브로모-3-클로로프로판",
+          "name": "DBCP",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "1_2-디브로모-3-클로로프로판"
+        },
+        {
+          "ko": "1_4-다이옥산",
+          "name": "DIOX",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "1_4-다이옥산"
+        },
+        {
+          "ko": "잔류염소",
+          "name": "RC",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.68",
+          "desc": "잔류염소"
+        },
+        {
+          "ko": "총트리할로메탄",
+          "name": "THMS",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0111",
+          "desc": "총트리할로메탄"
+        },
+        {
+          "ko": "클로로포름",
+          "name": "CF",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.006",
+          "desc": "클로로포름"
+        },
+        {
+          "ko": "브로모디클로로메탄",
+          "name": "BDCM",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.004",
+          "desc": "브로모디클로로메탄"
+        },
+        {
+          "ko": "디브로모클로로메탄",
+          "name": "DBCM",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.001",
+          "desc": "디브로모클로로메탄"
+        },
+        {
+          "ko": "클로랄하이드레이트",
+          "name": "CH",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0083",
+          "desc": "클로랄하이드레이트"
+        },
+        {
+          "ko": "디브로모아세토니트릴",
+          "name": "DIT",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0006",
+          "desc": "디브로모아세토니트릴"
+        },
+        {
+          "ko": "디클로로아세토니트릴",
+          "name": "TRT",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0019",
+          "desc": "디클로로아세토니트릴"
+        },
+        {
+          "ko": "트리클로로아세토니트릴",
+          "name": "TRL",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0000",
+          "desc": "트리클로로아세토니트릴"
+        },
+        {
+          "ko": "할로아세틱에시드",
+          "name": "HAS",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.021",
+          "desc": "할로아세틱에시드"
+        },
+        {
+          "ko": "포름알데히드",
+          "name": "FOAH",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "포름알데히드"
+        },
+        {
+          "ko": "경도",
+          "name": "HR",
+          "size": "10",
+          "required": "optional",
+          "sample": "38",
+          "desc": "경도"
+        },
+        {
+          "ko": "과망간산칼륨소비량",
+          "name": "KMN",
+          "size": "10",
+          "required": "optional",
+          "sample": "1.2",
+          "desc": "과망간산칼륨소비량"
+        },
+        {
+          "ko": "냄새",
+          "name": "ODOR",
+          "size": "10",
+          "required": "optional",
+          "sample": "적합",
+          "desc": "냄새(적합/부적합)"
+        },
+        {
+          "ko": "맛",
+          "name": "TW",
+          "size": "10",
+          "required": "optional",
+          "sample": "적합",
+          "desc": "맛(적합/부적합)"
+        },
+        {
+          "ko": "동",
+          "name": "CU",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "동"
+        },
+        {
+          "ko": "색도",
+          "name": "CW",
+          "size": "10",
+          "required": "optional",
+          "sample": "0",
+          "desc": "색도"
+        },
+        {
+          "ko": "세제",
+          "name": "DTG",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.0",
+          "desc": "세제"
+        },
+        {
+          "ko": "수소이온농도",
+          "name": "PH",
+          "size": "10",
+          "required": "optional",
+          "sample": "7.11",
+          "desc": "수소이온농도"
+        },
+        {
+          "ko": "아연",
+          "name": "ZN",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.011",
+          "desc": "아연"
+        },
+        {
+          "ko": "염소이온",
+          "name": "CL",
+          "size": "10",
+          "required": "optional",
+          "sample": "9.0",
+          "desc": "염소이온"
+        },
+        {
+          "ko": "증발잔류물",
+          "name": "RE",
+          "size": "10",
+          "required": "optional",
+          "sample": "144",
+          "desc": "증발잔류물"
+        },
+        {
+          "ko": "철",
+          "name": "FE",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.00",
+          "desc": "철"
+        },
+        {
+          "ko": "망간",
+          "name": "MN",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.000",
+          "desc": "망간"
+        },
+        {
+          "ko": "탁도",
+          "name": "TU",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.15",
+          "desc": "탁도"
+        },
+        {
+          "ko": "황산이온",
+          "name": "SO",
+          "size": "10",
+          "required": "optional",
+          "sample": "6",
+          "desc": "황산이온"
+        },
+        {
+          "ko": "알루미늄",
+          "name": "AL",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.03",
+          "desc": "알루미늄"
+        },
+        {
+          "ko": "데이터기준일자",
+          "name": "UPDATE_DAT",
+          "size": "10",
+          "required": "optional",
+          "sample": "2018-02-09",
+          "desc": "데이터기준일자"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

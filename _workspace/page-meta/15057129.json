@@ -1,0 +1,16 @@
+{
+  "id": "15057129",
+  "title": "기후에너지환경부 국립환경과학원_산업계 정보제공서비스",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/IndryService/getIndryInfo",
+    "http://apis.data.go.kr/1480523/IndryService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "산업계 수질오염원 정보를 제공"
+  ],
+  "attachment_files": []
+}

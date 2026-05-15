@@ -1,0 +1,13 @@
+{
+  "id": "15139754",
+  "title": "행정안전부_공유플랫폼_수위측정관측소제원정보",
+  "type": "B_EXTERNAL",
+  "endpoints": [],
+  "externals": [
+    "재난안전데이터(safetydata)"
+  ],
+  "has_request_table": false,
+  "has_response_table": false,
+  "operations": [],
+  "attachment_files": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "15057385",
+  "title": "부산광역시_오늘의 수질 정보 조회",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/DailyWaterQualityService/industrialWaterLivingWaterOutput",
+    "http://apis.data.go.kr/6260000/DailyWaterQualityService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "부산시 생활용수 및 공업용수 생산량 현황 정보(생산일자, 생산량 합계, 생산량 합계비율 등)를 제공"
+  ],
+  "attachment_files": []
+}

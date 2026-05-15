@@ -1,0 +1,14 @@
+{
+  "id": "15017324",
+  "title": "전국먹는물공동시설(약수터)표준데이터",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/WaterQualityService/getRadioActiveMaterList",
+    "http://apis.data.go.kr/1480523/WaterQualityService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [],
+  "attachment_files": []
+}

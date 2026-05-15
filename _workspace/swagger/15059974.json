@@ -1,0 +1,621 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "이 데이터는 해양환경공단이 운영하는 해양환경측정망을 기반으로 CTD(Conductivity·Temperature·Depth) 장비를 활용하여 수행한 관측 정보를 제공하는 공공데이터 API 서비스이다. CTD 장비를 통해 수심별 전기전도도, 수온, 깊이 정보를 측정하며, 이를 바탕으로 염분, 수질 구조, 수층 안정도 등 주요 해양환경 특성을 정밀하게 분석할 수 있도록 수직 프로파일 자료를 제공한다. 또한 조사정점의 코드, 위치, 관측일시 등 기본 공간·시간 정보를 함께 제시하여 특정 해역의 수층 변화와 환경 특성을 종합적으로 파악할 수 있도록 지원한다. 아울러 연속적 수심 자료와 배경 환경요소를 포함한 표준화된 데이터 구조를 제공함으로써 해양 생태환경 연구, 수질 변화 감시, 정책 의사결정 등 다양한 활용 목적에 적합하도록 구성된 서비스이다.",
+    "version": "1.0.0",
+    "title": "해양환경공단_해양환경측정망CTD 관측서비스"
+  },
+  "host": "apis.data.go.kr/B553931/OceansNemoCtdService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getOceansNemoCtd": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "num": {
+                              "type": "string",
+                              "description": "순번",
+                              "properties": {}
+                            },
+                            "oceanCode": {
+                              "type": "string",
+                              "description": "해역코드",
+                              "properties": {}
+                            },
+                            "oceanNm": {
+                              "type": "string",
+                              "description": "해역명",
+                              "properties": {}
+                            },
+                            "eclgyZoneAreaCode": {
+                              "type": "string",
+                              "description": "생태구지역코드",
+                              "properties": {}
+                            },
+                            "eclgyZoneAreaNm": {
+                              "type": "string",
+                              "description": "생태구지역명",
+                              "properties": {}
+                            },
+                            "stnpntCode": {
+                              "type": "string",
+                              "description": "정점코드",
+                              "properties": {}
+                            },
+                            "stnpntKoreanNm": {
+                              "type": "string",
+                              "description": "정점명",
+                              "properties": {}
+                            },
+                            "obsrYear": {
+                              "type": "string",
+                              "description": "관측년도",
+                              "properties": {}
+                            },
+                            "obsrMt": {
+                              "type": "string",
+                              "description": "관측월",
+                              "properties": {}
+                            },
+                            "dpwt": {
+                              "type": "string",
+                              "description": "수심",
+                              "properties": {}
+                            },
+                            "wtrtmp": {
+                              "type": "string",
+                              "description": "수온",
+                              "properties": {}
+                            },
+                            "salnt": {
+                              "type": "string",
+                              "description": "염분",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "페이지 크기",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "전체 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "해양환경측정망CTD 관측서비스",
+        "description": "해역명, 생태구명, 정점명, 조사시작일, 조사종료일, 정점코드를 이용해 해역코드, 해역명, 생태구지역코드, 생태구지역명, 정점코드, 정점명, 관측년도, 관측월, 수심, 수온, 염분을 조회하는 공공데이터 API서비스 입니다.",
+        "operationId": "getOceansNemoCtd",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "OCEAN_NM",
+          "description": "해역명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "ECLGY_ZONE_AREA_NM",
+          "description": "생태구명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "STNPNT_KOREAN_NM",
+          "description": "정점명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "sdate",
+          "description": "조사시작일",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "edate",
+          "description": "조사종료일",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "STNPNT_CD",
+          "description": "정점코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "페이지 문서 형태",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "페이지 크기",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지 번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 발급받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getOceansNemoCtd_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "num": {
+                      "type": "string",
+                      "description": "순번"
+                    },
+                    "oceanCode": {
+                      "type": "string",
+                      "description": "해역코드"
+                    },
+                    "oceanNm": {
+                      "type": "string",
+                      "description": "해역명"
+                    },
+                    "eclgyZoneAreaCode": {
+                      "type": "string",
+                      "description": "생태구지역코드"
+                    },
+                    "eclgyZoneAreaNm": {
+                      "type": "string",
+                      "description": "생태구지역명"
+                    },
+                    "stnpntCode": {
+                      "type": "string",
+                      "description": "정점코드"
+                    },
+                    "stnpntKoreanNm": {
+                      "type": "string",
+                      "description": "정점명"
+                    },
+                    "obsrYear": {
+                      "type": "string",
+                      "description": "관측년도"
+                    },
+                    "obsrMt": {
+                      "type": "string",
+                      "description": "관측월"
+                    },
+                    "dpwt": {
+                      "type": "string",
+                      "description": "수심"
+                    },
+                    "wtrtmp": {
+                      "type": "string",
+                      "description": "수온"
+                    },
+                    "salnt": {
+                      "type": "string",
+                      "description": "염분"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "페이지 크기"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "전체 결과수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.meis.go.kr/service/OceansNemoCtdService/getOceansNemoCtd",
+      "oprtinNm": "해양환경측정망CTD 관측서비스",
+      "oprtinDc": "해역명, 생태구명, 정점명, 조사시작일, 조사종료일, 정점코드를 이용해 해역코드, 해역명, 생태구지역코드, 생태구지역명, 정점코드, 정점명, 관측년도, 관측월, 수심, 수온, 염분을 조회하는 공공데이터 API서비스 입니다.",
+      "gwSvcNm": "getOceansNemoCtd",
+      "operationId": "getOceansNemoCtd",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "OCEAN_NM",
+          "paramtrDc": "해역명",
+          "paramtrBassValue": "동해",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "ECLGY_ZONE_AREA_NM",
+          "paramtrDc": "생태구명",
+          "paramtrBassValue": "동해",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "STNPNT_KOREAN_NM",
+          "paramtrDc": "정점명",
+          "paramtrBassValue": "영일",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "sdate",
+          "paramtrDc": "조사시작일",
+          "paramtrBassValue": "20180101",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "edate",
+          "paramtrDc": "조사종료일",
+          "paramtrBassValue": "20190101",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "STNPNT_CD",
+          "paramtrDc": "정점코드",
+          "paramtrBassValue": "0302H1",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "페이지 문서 형태",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "페이지 크기",
+          "paramtrBassValue": "10",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지 번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 발급받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "num",
+                      "paramtrDc": "순번",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "oceanCode",
+                      "paramtrDc": "해역코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "oceanNm",
+                      "paramtrDc": "해역명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "eclgyZoneAreaCode",
+                      "paramtrDc": "생태구지역코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "eclgyZoneAreaNm",
+                      "paramtrDc": "생태구지역명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "stnpntCode",
+                      "paramtrDc": "정점코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "stnpntKoreanNm",
+                      "paramtrDc": "정점명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrYear",
+                      "paramtrDc": "관측년도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "obsrMt",
+                      "paramtrDc": "관측월",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dpwt",
+                      "paramtrDc": "수심",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtrtmp",
+                      "paramtrDc": "수온",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "salnt",
+                      "paramtrDc": "염분",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "페이지 크기",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

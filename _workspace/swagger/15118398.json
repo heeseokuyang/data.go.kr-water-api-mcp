@@ -1,0 +1,546 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "한국서부발전 발전소(태안, 평택, 서인천) 기상정보 입니다. 한국서부발전 발전소 주변 기상정보 데이터는 발전소 운영 및 환경 관리에 직접적인 영향을 미치는 지역 기상 조건을 종합적으로 기록한 자료입니다. 이 데이터에는 일자별 단위로 수집된 기온, 상대습도, 기압, 풍향, 풍속, 강수량 등의 항목이 포함되어 있습니다. 기온과 습도는 발전설비의 효율과 냉각수 사용량에 영향을 주며, 기압변화는 대기 확산 조건을 분석하는데 활용됩니다. 풍향 및 풍속 데이터는 대기오염물질의 이동경로 및 확산 범위를 예측하는데 중요한 기준이 되며, 강수량 정보는 수질관리 및 빗물 유입에 따른 설비 안전성 평가에 기여합니다.\n제공데이터는 측정일시별 온도(섭씨), 습도(퍼센트), 기압(hPa), 풍향값(MW), 풍항명, 강수량(mm) 정보입니다.",
+    "version": "1.0.0",
+    "title": "한국서부발전(주)_발전소 기상정보"
+  },
+  "host": "apis.data.go.kr/B552522/tms/weather",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getWeather": {
+      "get": {
+        "responses": {
+          "97": {
+            "description": "CLIENT_ERROR"
+          },
+          "99": {
+            "description": "UNKNOWN_ERROR"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메시지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "아이템 리스트",
+                      "properties": {
+                        "item": {
+                          "type": "array",
+                          "description": "아이템",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "date": {
+                                "type": "string",
+                                "description": "일자",
+                                "properties": {}
+                              },
+                              "qtep": {
+                                "type": "string",
+                                "description": "일자",
+                                "properties": {}
+                              },
+                              "qhmd": {
+                                "type": "string",
+                                "description": "습도",
+                                "properties": {}
+                              },
+                              "qapr": {
+                                "type": "string",
+                                "description": "기압",
+                                "properties": {}
+                              },
+                              "qdwd": {
+                                "type": "string",
+                                "description": "풍향",
+                                "properties": {}
+                              },
+                              "qdwdnm": {
+                                "type": "string",
+                                "description": "풍향명",
+                                "properties": {}
+                              },
+                              "qvwd": {
+                                "type": "string",
+                                "description": "풍속",
+                                "properties": {}
+                              },
+                              "qarf": {
+                                "type": "string",
+                                "description": "강수량",
+                                "properties": {}
+                              },
+                              "genNm": {
+                                "type": "string",
+                                "description": "발전소명",
+                                "properties": {}
+                              },
+                              "hoki": {
+                                "type": "string",
+                                "description": "호기정보",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "페이지당 건수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "총 건수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "00": {
+            "description": "NORMAL_CODE"
+          },
+          "01": {
+            "description": "APPLICATION_ERROR"
+          },
+          "03": {
+            "description": "NODATA_ERROR"
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "getWeather",
+        "description": "발전소 기상정보",
+        "operationId": "getWeather",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "startDate",
+          "description": "조회시작일자(YYYYMMDD)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "endDate",
+          "description": "조회종료일자(YYYYMMDD)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genNm",
+          "description": "태안=ta, 서인천=wi, 평택=py",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getWeather_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메시지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "아이템 리스트",
+              "properties": {
+                "item": {
+                  "type": "array",
+                  "description": "아이템",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "description": "일자"
+                      },
+                      "qtep": {
+                        "type": "string",
+                        "description": "일자"
+                      },
+                      "qhmd": {
+                        "type": "string",
+                        "description": "습도"
+                      },
+                      "qapr": {
+                        "type": "string",
+                        "description": "기압"
+                      },
+                      "qdwd": {
+                        "type": "string",
+                        "description": "풍향"
+                      },
+                      "qdwdnm": {
+                        "type": "string",
+                        "description": "풍향명"
+                      },
+                      "qvwd": {
+                        "type": "string",
+                        "description": "풍속"
+                      },
+                      "qarf": {
+                        "type": "string",
+                        "description": "강수량"
+                      },
+                      "genNm": {
+                        "type": "string",
+                        "description": "발전소명"
+                      },
+                      "hoki": {
+                        "type": "string",
+                        "description": "호기정보"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "페이지당 건수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "총 건수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://121.142.167.156:443/api/tms/weather",
+      "oprtinNm": "getWeather",
+      "oprtinDc": "발전소 기상정보",
+      "gwSvcNm": "getWeather",
+      "operationId": "getWeather",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "startDate",
+          "paramtrDc": "조회시작일자(YYYYMMDD)",
+          "paramtrBassValue": "20230101",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "endDate",
+          "paramtrDc": "조회종료일자(YYYYMMDD)",
+          "paramtrBassValue": "20230101",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "genNm",
+          "paramtrDc": "태안=ta, 서인천=wi, 평택=py",
+          "paramtrBassValue": "ta",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-header",
+          "subDefNm": "oper-1-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메시지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-1-body",
+          "subDefNm": "oper-1-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "아이템 리스트",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-1-items",
+              "subDefNm": "oper-1-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "아이템",
+                  "arrayYn": "Y",
+                  "paramtrDefNm": "#/definitions/oper-1-item",
+                  "subDefNm": "oper-1-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "옵션",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "date",
+                      "paramtrDc": "일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qtep",
+                      "paramtrDc": "일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qhmd",
+                      "paramtrDc": "습도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qapr",
+                      "paramtrDc": "기압",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qdwd",
+                      "paramtrDc": "풍향",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qdwdnm",
+                      "paramtrDc": "풍향명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qvwd",
+                      "paramtrDc": "풍속",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "qarf",
+                      "paramtrDc": "강수량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "genNm",
+                      "paramtrDc": "발전소명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "hoki",
+                      "paramtrDc": "호기정보",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "페이지당 건수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "총 건수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

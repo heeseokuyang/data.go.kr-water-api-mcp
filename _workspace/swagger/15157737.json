@@ -1,0 +1,200 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "위 자료는 한국수력원자력(주)_양수발전소 수문 자료 현황 API입니다.\n\n한국수력원자력에서 운영중인 양수발전소(청평양수발전소, 삼랑진양수발전소, 무주양수발전소, 산청양수발전소, 양양양수발전소, 청송양수발전소, 예천양수발전소)의 실시간 발전소 수문자료 현황(상,하부댐 수위, 수문개도, 강수량 등) 조회가 됩니다.\n\n○ serviceKey : 공공데이터포털에서 받은 인증키\n○ genName : 발전소 구분 코드 CP:청평 SR:삼랑진 MJ:무주 SC:산청 YY:양양 CS:청송 YC:예천\n○ expl : 설명, name : 항목코드, time: 측정시간, value: 값",
+    "version": "1.0.0",
+    "title": "한국수력원자력(주)_양수발전소 수문 자료 현황"
+  },
+  "host": "apis.data.go.kr/B552041/pumped",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getpumped": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "expl": {
+                              "type": "string",
+                              "description": "설명",
+                              "properties": {}
+                            },
+                            "name": {
+                              "type": "string",
+                              "description": "항목코드",
+                              "properties": {}
+                            },
+                            "time": {
+                              "type": "string",
+                              "description": "측정시간",
+                              "properties": {}
+                            },
+                            "value": {
+                              "type": "string",
+                              "description": "값",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          },
+          "": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "양수발전소 수문자료 현황 조회",
+        "description": "발전소 코드명을 이용하여 댐수위, 댐 수문개도, 강수량 등을 조회",
+        "operationId": "getpumped",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "genName",
+          "description": "발전소 구분 코드 CP:청평 SR:삼랑진 MJ:무주 SC:산청 YY:양양 CS:청송 YC:예천",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getpumped_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "expl": {
+                      "type": "string",
+                      "description": "설명"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "항목코드"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "측정시간"
+                    },
+                    "value": {
+                      "type": "string",
+                      "description": "값"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "15001015",
+  "title": "대구광역시_시설정보 조회 서비스",
+  "type": "A_RICH",
+  "endpoints": [],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "일반공사 정보를 제공하는 서비스"
+  ],
+  "attachment_files": []
+}

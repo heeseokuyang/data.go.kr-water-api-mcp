@@ -1,0 +1,322 @@
+{
+  "id": "15057699",
+  "title": "기후에너지환경부 국립환경과학원_축산계 정보제공서비스",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057699/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/StobrService/getStobrInfo",
+    "http://apis.data.go.kr/1480523/StobrService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물환경연구부 유역총량연구과",
+    "관리부서 전화번호": "var telNo = \"0325607487\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "135",
+    "키워드": "전국오염원조사,축산계,사육두수,농가수",
+    "등록일": "2017-01-03",
+    "수정일": "2025-05-26",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "NIA-API-OpenAPI활용가이드-06.국립환경과학원_전국수질오염원조사정보_-V3.0.hwp"
+  },
+  "operations": [
+    {
+      "name": "축산계 수질오염원 정보를 제공한다.",
+      "parameters": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식"
+        },
+        {
+          "ko": "검색시작년도",
+          "name": "startYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "검색시작년도"
+        },
+        {
+          "ko": "검색종료년도",
+          "name": "endYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2014",
+          "desc": "검색종료년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adivi_cd",
+          "size": "",
+          "required": "optional",
+          "sample": "3017011700",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "시도 명",
+          "name": "city_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "대전광역시",
+          "desc": "시도 명"
+        },
+        {
+          "ko": "시군구 명",
+          "name": "citicoungu_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "서구",
+          "desc": "시군구 명"
+        },
+        {
+          "ko": "읍면동 명",
+          "name": "adivi_doung_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "흑석동",
+          "desc": "읍면동 명"
+        },
+        {
+          "ko": "리 명",
+          "name": "adivi_ni_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "리 명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "순번",
+          "name": "num",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "순번"
+        },
+        {
+          "ko": "년도",
+          "name": "year",
+          "size": "4",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "년도"
+        },
+        {
+          "ko": "시도",
+          "name": "cityNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "대전광역시",
+          "desc": "시도"
+        },
+        {
+          "ko": "시군구",
+          "name": "citicounguNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "달성군",
+          "desc": "시군구"
+        },
+        {
+          "ko": "읍면동",
+          "name": "adiviDoungNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "하빈면",
+          "desc": "읍면동"
+        },
+        {
+          "ko": "리",
+          "name": "adiviNiNm",
+          "size": "10",
+          "required": "optional",
+          "sample": "동곡리",
+          "desc": "리"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adiviCd",
+          "size": "100",
+          "required": "optional",
+          "sample": "2726011500",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "축종",
+          "name": "lstockKindNm",
+          "size": "",
+          "required": "optional",
+          "sample": "한우(소)",
+          "desc": "축종"
+        },
+        {
+          "ko": "사육두수",
+          "name": "breeCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "69",
+          "desc": "사육두수"
+        },
+        {
+          "ko": "농가수",
+          "name": "farmFamyCnt",
+          "size": "100",
+          "required": "optional",
+          "sample": "2",
+          "desc": "농가수"
+        },
+        {
+          "ko": "법적규제",
+          "name": "courtRuleDiv",
+          "size": "100",
+          "required": "optional",
+          "sample": "신고",
+          "desc": "법적규제"
+        },
+        {
+          "ko": "가축분뇨 처리방법폐수처리방법",
+          "name": "personProcWaste",
+          "size": "100",
+          "required": "optional",
+          "sample": "개별_퇴비화",
+          "desc": "가축분뇨 처리방법폐수처리방법"
+        },
+        {
+          "ko": "가축분뇨 처리방법고형물 처리방법",
+          "name": "personProcSoomatt",
+          "size": "100",
+          "required": "optional",
+          "sample": "개별_퇴비화",
+          "desc": "가축분뇨 처리방법고형물 처리방법"
+        },
+        {
+          "ko": "가축분뇨 처리방법가축분뇨공공처리시설차집유형",
+          "name": "personPubProcTp",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "가축분뇨 처리방법가축분뇨공공처리시설차집유형"
+        },
+        {
+          "ko": "가축분뇨 처리방법가축분뇨공공처리시설처리시설명",
+          "name": "personPubProcNm",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "가축분뇨 처리방법가축분뇨공공처리시설처리시설명"
+        },
+        {
+          "ko": "가축분뇨 처리방법가축분뇨공공처리시설처리량",
+          "name": "personPubProcCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "가축분뇨 처리방법가축분뇨공공처리시설처리량"
+        },
+        {
+          "ko": "가축분뇨 처리방법위탁처리량재활용",
+          "name": "personConsgtTreatRuse",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "가축분뇨 처리방법위탁처리량재활용"
+        },
+        {
+          "ko": "가축분뇨 처리방법위탁처리량가축분뇨처리업",
+          "name": "personConsgtTreatCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "가축분뇨 처리방법위탁처리량가축분뇨처리업"
+        },
+        {
+          "ko": "가축분뇨발생량폐수",
+          "name": "personGenerWaste",
+          "size": "",
+          "required": "optional",
+          "sample": "0.234",
+          "desc": "가축분뇨발생량폐수"
+        },
+        {
+          "ko": "가축분뇨발생량고형물",
+          "name": "personGenerSoomatt",
+          "size": "",
+          "required": "optional",
+          "sample": "0.2916",
+          "desc": "가축분뇨발생량고형물"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

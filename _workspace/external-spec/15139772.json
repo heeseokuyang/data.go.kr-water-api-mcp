@@ -1,0 +1,267 @@
+{
+  "id": "15139772",
+  "title": "행정안전부_공유플랫폼_하수처리시설",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "1329",
+  "dataset_name": "하수처리시설",
+  "interface_id": "DSSP-IF-10929",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "update_interval": "1일",
+  "domain_tags": "기타,지진,풍수해(태풍,호우,대설),가축질병,보건의료 사고,유해화학물질유출사고",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139772/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=1329",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10929",
+  "operations": [
+    {
+      "name": "하수처리시설",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "시설물번호",
+          "name": "FCLTY_NO",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "시설물번호"
+        },
+        {
+          "ko": "처리방식1차",
+          "name": "PRCS_RPCL_1_NXT",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "처리방식1차"
+        },
+        {
+          "ko": "처리방식2차",
+          "name": "PRCS_RPCL_2_NXT",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "처리방식2차"
+        },
+        {
+          "ko": "처리방식3차",
+          "name": "PRCS_RPCL_3_NXT",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "처리방식3차"
+        },
+        {
+          "ko": "처리용량일평균",
+          "name": "PRCS_CPC_DAY_AVG",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "처리용량일평균"
+        },
+        {
+          "ko": "처리용량일최대",
+          "name": "PRCS_CPC_DAY_MAX",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "처리용량일최대"
+        },
+        {
+          "ko": "처리용량시간최대",
+          "name": "PRCS_CPC_HR_MAX",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "처리용량시간최대"
+        },
+        {
+          "ko": "하수관거시설관종목",
+          "name": "SWR_FCLT_KWN_CLS",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "하수관거시설관종목"
+        },
+        {
+          "ko": "최종수정일시",
+          "name": "LAST_MDFCN_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "최종수정일시"
+        },
+        {
+          "ko": "하수관거시설관경",
+          "name": "SWR_FCLT_DMPP",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "하수관거시설관경"
+        },
+        {
+          "ko": "하수관거시설연장",
+          "name": "SWR_FCLT_PRLG",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "하수관거시설연장"
+        },
+        {
+          "ko": "하수관거시설기타",
+          "name": "SWR_FCLT_ETC",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "하수관거시설기타"
+        },
+        {
+          "ko": "수처리시설",
+          "name": "CNT_PRCS_FCLT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설"
+        },
+        {
+          "ko": "수처리시설유입펌프량",
+          "name": "CNT_PRCS_FCLT_INFL_PMP_AMNT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설유입펌프량"
+        },
+        {
+          "ko": "수처리시설최초침전지",
+          "name": "CNT_PRCS_FCLT_FRST_STPND",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설최초침전지"
+        },
+        {
+          "ko": "수처리시설포기조",
+          "name": "CNT_PRCS_FCLT_ARTNK",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설포기조"
+        },
+        {
+          "ko": "수처리시설최종침전지",
+          "name": "CNT_PRCS_FCLT_LAST_STPND",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설최종침전지"
+        },
+        {
+          "ko": "수처리시설고도처리시설",
+          "name": "CNT_PRCS_FCLT_ALTD_PRCS_FCLT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설고도처리시설"
+        },
+        {
+          "ko": "수처리시설기타시설",
+          "name": "CNT_PRCS_FCLT_ETC_FCLT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "수처리시설기타시설"
+        },
+        {
+          "ko": "슬러지처리시설농축조",
+          "name": "SLGE_PRCS_FCLT_SGTKR",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "슬러지처리시설농축조"
+        },
+        {
+          "ko": "슬러지처리시설소화조",
+          "name": "SLGE_PRCS_FCLT_DGSTR",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "슬러지처리시설소화조"
+        },
+        {
+          "ko": "슬러지처리시설탈수시설방법",
+          "name": "SLGE_PRCS_FCLT_DYDTN_FCLT_MTHD",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "슬러지처리시설탈수시설방법"
+        },
+        {
+          "ko": "슬러지처리시설탈수시설대수",
+          "name": "SLGE_PRCS_FCLT_DYDTN_FCLT_CNTOM",
+          "type": "",
+          "size": "22",
+          "required": "required",
+          "desc": "슬러지처리시설탈수시설대수"
+        },
+        {
+          "ko": "슬러지처리시설최종처분방법",
+          "name": "SLGE_PRCS_FCLT_LAST_DSPS_MTHD",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "슬러지처리시설최종처분방법"
+        },
+        {
+          "ko": "슬러지처리시설기타시설",
+          "name": "SLGE_PRCS_FCLT_ETC_FCLT",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "슬러지처리시설기타시설"
+        },
+        {
+          "ko": "행정안전부입수일시",
+          "name": "MAAS_OBNT_DT",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "행정안전부입수일시"
+        }
+      ]
+    }
+  ]
+}

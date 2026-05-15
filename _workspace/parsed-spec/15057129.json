@@ -1,0 +1,642 @@
+{
+  "id": "15057129",
+  "title": "기후에너지환경부 국립환경과학원_산업계 정보제공서비스",
+  "org_nm": "국립환경과학원",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057129/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/1480523/IndryService/getIndryInfo",
+    "http://apis.data.go.kr/1480523/IndryService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "기후에너지환경부 국립환경과학원",
+    "관리부서명": "물환경연구부 유역총량연구과",
+    "관리부서 전화번호": "var telNo = \"0325607487\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "102",
+    "키워드": "전국오염원조사,폐수배출업소,폐수발생량,폐수방류량",
+    "등록일": "2017-01-03",
+    "수정일": "2025-05-26",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "NIA-API-OpenAPI활용가이드-06.국립환경과학원_전국수질오염원조사정보_-V3.0.hwp"
+  },
+  "operations": [
+    {
+      "name": "산업계 수질오염원 정보를 제공",
+      "parameters": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "결과형식",
+          "name": "resultType",
+          "size": "",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "결과형식"
+        },
+        {
+          "ko": "검색시작년도",
+          "name": "startYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "검색시작년도"
+        },
+        {
+          "ko": "검색종료년도",
+          "name": "endYear",
+          "size": "",
+          "required": "optional",
+          "sample": "2014",
+          "desc": "검색종료년도"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adivi_cd",
+          "size": "",
+          "required": "optional",
+          "sample": "3014011600",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "시도 명",
+          "name": "city_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "대전광역시",
+          "desc": "시도 명"
+        },
+        {
+          "ko": "시군구 명",
+          "name": "citicoungu_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "서구",
+          "desc": "시군구 명"
+        },
+        {
+          "ko": "읍면동 명",
+          "name": "adivi_doung_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "복수동",
+          "desc": "읍면동 명"
+        },
+        {
+          "ko": "리 명",
+          "name": "adivi_ni_nm",
+          "size": "",
+          "required": "optional",
+          "sample": "",
+          "desc": "리 명"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "OK",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "순번",
+          "name": "num",
+          "size": "",
+          "required": "optional",
+          "sample": "1",
+          "desc": "순번"
+        },
+        {
+          "ko": "년도",
+          "name": "year",
+          "size": "4",
+          "required": "optional",
+          "sample": "2012",
+          "desc": "년도"
+        },
+        {
+          "ko": "시도",
+          "name": "cityNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "대구광역시",
+          "desc": "시도"
+        },
+        {
+          "ko": "시군구",
+          "name": "citicounguNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "성동구",
+          "desc": "시군구"
+        },
+        {
+          "ko": "읍면동",
+          "name": "adiviDoungNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "옥수동",
+          "desc": "읍면동"
+        },
+        {
+          "ko": "리",
+          "name": "adiviNiNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "리"
+        },
+        {
+          "ko": "행정구역코드",
+          "name": "adiviCd",
+          "size": "",
+          "required": "optional",
+          "sample": "1120011300",
+          "desc": "행정구역코드"
+        },
+        {
+          "ko": "종말처리시설명",
+          "name": "cloproceFacilNm",
+          "size": "",
+          "required": "optional",
+          "sample": "중랑물재생센터",
+          "desc": "종말처리시설명"
+        },
+        {
+          "ko": "총계_업소수",
+          "name": "totalBizCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "3",
+          "desc": "총계_업소수"
+        },
+        {
+          "ko": "총계_폐수발생량",
+          "name": "totalWasteGener",
+          "size": "",
+          "required": "optional",
+          "sample": "11",
+          "desc": "총계_폐수발생량"
+        },
+        {
+          "ko": "총계_폐수방류량",
+          "name": "totalWasteDisch",
+          "size": "",
+          "required": "optional",
+          "sample": "10.8",
+          "desc": "총계_폐수방류량"
+        },
+        {
+          "ko": "총계_BOD발생부하량(kg/일)",
+          "name": "totalBodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0.83",
+          "desc": "총계_BOD발생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_COD발생부하량(kg/일)",
+          "name": "totalCodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_COD발생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_SS발생부하량(kg/일)",
+          "name": "totalSsGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_SS발생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_TN발생부하량(kg/일)",
+          "name": "totalTnGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_TN발생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_TP생부하량(kg/일)",
+          "name": "totalTpGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0.04",
+          "desc": "총계_TP생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_BOD생부하량(kg/일)",
+          "name": "totalBodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0.26",
+          "desc": "총계_BOD생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_COD생부하량(kg/일)",
+          "name": "totalCodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_COD생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_SS생부하량(kg/일)",
+          "name": "totalSsEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_SS생부하량(kg/일)"
+        },
+        {
+          "ko": "총계_TN배출부하량(kg/일)",
+          "name": "totalTnEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_TN배출부하량(kg/일)"
+        },
+        {
+          "ko": "총계_TP배출부하량(kg/일)",
+          "name": "totalTpEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "총계_TP배출부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_업소수",
+          "name": "cloproceBizCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_업소수"
+        },
+        {
+          "ko": "종말처리장연계_폐수발생량(m3/일)",
+          "name": "cloproceWasteGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_폐수발생량(m3/일)"
+        },
+        {
+          "ko": "종말처리장연계_폐수방류량(m3/일)",
+          "name": "cloproceWasteDisch",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_폐수방류량(m3/일)"
+        },
+        {
+          "ko": "종말처리장연계_BOD발생부하량(kg/일)",
+          "name": "cloproceBodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0.83",
+          "desc": "종말처리장연계_BOD발생부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_COD발생부하량(kg/일)",
+          "name": "cloproceCodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_COD발생부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_SS발생부하량(kg/일)",
+          "name": "cloproceSsGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_SS발생부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_TN발생부하량(kg/일)",
+          "name": "cloproceTnGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0.22",
+          "desc": "종말처리장연계_TN발생부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_TP발생부하량(kg/일)",
+          "name": "cloproceTpGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "0.04"
+        },
+        {
+          "ko": "종말처리장연계_BOD배출부하량(kg/일)",
+          "name": "cloproceBodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_BOD배출부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_COD배출부하량(kg/일)",
+          "name": "cloproceCodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_COD배출부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_SS배출부하량(kg/일)",
+          "name": "cloproceSsEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_SS배출부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_TN배출부하량(kg/일)",
+          "name": "cloproceTnEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "종말처리장연계_TN배출부하량(kg/일)"
+        },
+        {
+          "ko": "종말처리장연계_TP배출부하량(kg/일)",
+          "name": "cloproceTpEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0.03",
+          "desc": "종말처리장연계_TP배출부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_업소수",
+          "name": "dirDischBizCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_업소수"
+        },
+        {
+          "ko": "직접방류_폐수발생량(m3/일)",
+          "name": "dirDischWasteGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_폐수발생량(m3/일)"
+        },
+        {
+          "ko": "직접방류_폐수방류량(m3/일)",
+          "name": "dirDischWasteDisch",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_폐수방류량(m3/일)"
+        },
+        {
+          "ko": "직접방류_BOD발생부하량(kg/일)",
+          "name": "dirDischBodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_BOD발생부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_COD발생부하량(kg/일)",
+          "name": "dirDischCodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_COD발생부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_SS발생부하량(kg/일)",
+          "name": "dirDischSsGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_SS발생부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_TN발생부하량(kg/일)",
+          "name": "dirDischTnGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_TN발생부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_TP발생부하량(kg/일)",
+          "name": "dirDischTpGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_TP발생부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_BOD배출부하량(kg/일)",
+          "name": "dirDischBodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_BOD배출부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_COD배출부하량(kg/일)",
+          "name": "dirDischCodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_COD배출부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_SS배출부하량(kg/일)",
+          "name": "dirDischSsEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_SS배출부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_TN배출부하량(kg/일)",
+          "name": "dirDischTnEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_TN배출부하량(kg/일)"
+        },
+        {
+          "ko": "직접방류_TP배출부하량(kg/일)",
+          "name": "dirDischTpEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "직접방류_TP배출부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_업소수",
+          "name": "pubProcBizCnt",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_업소수"
+        },
+        {
+          "ko": "위탁처리_폐수발생량",
+          "name": "pubProcWasteGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_폐수발생량"
+        },
+        {
+          "ko": "위탁처리_폐수방류량",
+          "name": "pubProcWasteDisch",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_폐수방류량"
+        },
+        {
+          "ko": "위탁처리_BOD발생부하량(m3/일)",
+          "name": "pubProcBodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_BOD발생부하량(m3/일)"
+        },
+        {
+          "ko": "위탁처리_COD발생부하량(m3/일)",
+          "name": "pubProcCodGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_COD발생부하량(m3/일)"
+        },
+        {
+          "ko": "위탁처리_SS발생부하량(m3/일)",
+          "name": "pubProcSsGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_SS발생부하량(m3/일)"
+        },
+        {
+          "ko": "위탁처리_TN발생부하량(m3/일)",
+          "name": "pubProcTnGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_TN발생부하량(m3/일)"
+        },
+        {
+          "ko": "위탁처리_TP발생부하량(kg/일)",
+          "name": "pubProcTpGener",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_TP발생부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_BOD배출부하량(kg/일)",
+          "name": "pubProcBodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_BOD배출부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_COD배출부하량(kg/일)",
+          "name": "pubProcCodEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_COD배출부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_SS배출부하량(kg/일)",
+          "name": "pubProcSsEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_SS배출부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_TN배출부하량(kg/일)",
+          "name": "pubProcTnEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_TN배출부하량(kg/일)"
+        },
+        {
+          "ko": "위탁처리_TP배출부하량(kg/일)",
+          "name": "pubProcTpEmis",
+          "size": "",
+          "required": "optional",
+          "sample": "0",
+          "desc": "위탁처리_TP배출부하량(kg/일)"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "3",
+          "desc": "전체 결과 수"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

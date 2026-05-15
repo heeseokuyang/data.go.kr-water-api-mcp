@@ -1,0 +1,173 @@
+{
+  "id": "15153199",
+  "title": "행정안전부_수질통계정보",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "3795",
+  "dataset_name": "수질통계정보",
+  "interface_id": "DSSP-IF-20647",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "대구광역시",
+  "department": "상수도사업본부",
+  "telephone": "053-670-2168",
+  "update_interval": "1일",
+  "domain_tags": "수질분야 대규모환경오염사고,식용수",
+  "data_go_kr_page": "https://www.data.go.kr/data/15153199/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3795",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-20647",
+  "operations": [
+    {
+      "name": "수질통계정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "11월데이터",
+          "name": "NOV_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "11월데이터"
+        },
+        {
+          "ko": "12월데이터",
+          "name": "DEC_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "12월데이터"
+        },
+        {
+          "ko": "2월데이터",
+          "name": "FEB_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "2월데이터"
+        },
+        {
+          "ko": "3월데이터",
+          "name": "MAR_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "3월데이터"
+        },
+        {
+          "ko": "4월데이터",
+          "name": "APR_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "4월데이터"
+        },
+        {
+          "ko": "5월데이터",
+          "name": "MAY_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "5월데이터"
+        },
+        {
+          "ko": "6월데이터",
+          "name": "JUN_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "6월데이터"
+        },
+        {
+          "ko": "7월데이터",
+          "name": "JUL_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "7월데이터"
+        },
+        {
+          "ko": "8월데이터",
+          "name": "AUG_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "8월데이터"
+        },
+        {
+          "ko": "9월데이터",
+          "name": "SEPT_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "9월데이터"
+        },
+        {
+          "ko": "년도",
+          "name": "YR",
+          "type": "",
+          "size": "4",
+          "required": "required",
+          "desc": "년도"
+        },
+        {
+          "ko": "정수장및항목",
+          "name": "FLTPL_ARTCL",
+          "type": "",
+          "size": "50",
+          "required": "required",
+          "desc": "정수장및항목"
+        },
+        {
+          "ko": "1월데이터",
+          "name": "JAN_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "1월데이터"
+        },
+        {
+          "ko": "10월데이터",
+          "name": "OCT_DTIN",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "10월데이터"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "15057371",
+  "title": "한국수자원공사_실시간 수도정보 수위(시간) 조회 서비스(GW)",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15057371/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/rwis/waterLevel/list",
+    "http://apis.data.go.kr/B500001/rwis/waterLevel"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "302",
+    "키워드": "정수장,수돗물,수위,수도정보,배수지",
+    "등록일": "2016-01-05",
+    "수정일": "2025-08-22",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "OpenAPI활용가이드_수자원공사_실시간_수도정보_수위(시간)_v1.2.docx"
+  },
+  "operations": [
+    {
+      "name": "1시간 수위정보 조회 서비스",
+      "parameters": [
+        {
+          "ko": "조회시작시간",
+          "name": "stTm",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "조회시작시간"
+        },
+        {
+          "ko": "조회시작일자",
+          "name": "stDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "20151119",
+          "desc": "조회시작일자"
+        },
+        {
+          "ko": "조회종료일자",
+          "name": "edDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "20151119",
+          "desc": "조회종료일자"
+        },
+        {
+          "ko": "조회종료시간",
+          "name": "edTm",
+          "size": "2",
+          "required": "optional",
+          "sample": "24",
+          "desc": "조회종료시간"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4831012331",
+          "desc": "시설관리번호"
+        },
+        {
+          "ko": "정수장코드",
+          "name": "sujCode",
+          "size": "3",
+          "required": "optional",
+          "sample": "331",
+          "desc": "정수장코드"
+        },
+        {
+          "ko": "줄수",
+          "name": "numOfRows",
+          "size": "10",
+          "required": "optional",
+          "sample": "10",
+          "desc": "줄수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지번호"
+        }
+      ],
+      "response": [
+        {
+          "ko": "발생일시",
+          "name": "occrrncDt",
+          "size": "10",
+          "required": "optional",
+          "sample": "2015111924",
+          "desc": "수위정보가 측정된 발생일시"
+        },
+        {
+          "ko": "번호",
+          "name": "no",
+          "size": "10",
+          "required": "optional",
+          "sample": "48",
+          "desc": "데이터 출력 번호"
+        },
+        {
+          "ko": "시설관리명",
+          "name": "fcltyNm",
+          "size": "100",
+          "required": "optional",
+          "sample": "연초정수장",
+          "desc": "실시간수도정보시스템에서 관리 하는 시설관리명"
+        },
+        {
+          "ko": "시설관리번호",
+          "name": "fcltyMngNo",
+          "size": "10",
+          "required": "optional",
+          "sample": "4831012331",
+          "desc": "실시간수도정보시스템에서 관리 하는 시설관리번호"
+        },
+        {
+          "ko": "수위",
+          "name": "dataVal",
+          "size": "16.4",
+          "required": "optional",
+          "sample": "2.9603",
+          "desc": "수위"
+        },
+        {
+          "ko": "측정단위",
+          "name": "itemUnit",
+          "size": "10",
+          "required": "optional",
+          "sample": "m",
+          "desc": "측정단위"
+        },
+        {
+          "ko": "자료 수집 TAG 설명",
+          "name": "dataItemDesc",
+          "size": "70",
+          "required": "optional",
+          "sample": "거제 연초(정) 정수지A 수위",
+          "desc": "실시간수도 시스템에서 관리하는 태그 설명"
+        },
+        {
+          "ko": "태그SN",
+          "name": "dataItemTagsn",
+          "size": "6",
+          "required": "optional",
+          "sample": "261",
+          "desc": "실시간수도 시스템에서 관리하는 태그 고유번호"
+        },
+        {
+          "ko": "데이터항목구분",
+          "name": "dataItemDiv",
+          "size": "1",
+          "required": "optional",
+          "sample": "M",
+          "desc": "M: 순시, A:적산차"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

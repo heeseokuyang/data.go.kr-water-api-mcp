@@ -1,0 +1,28 @@
+{
+  "id": "3040409",
+  "title": "기후에너지환경부 한강홍수통제소_표준수문DB",
+  "org_nm": "한강홍수통제소",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "HRFCO openapiPage 카탈로그 안내. 진짜 명세는 활용가이드 PDF 신청 필요.",
+  "external_portal": "https://www.hrfco.go.kr / http://www.wamis.go.kr",
+  "data_go_kr_page": "https://www.data.go.kr/data/3040409/openapi.do",
+  "description": "한강홍수통제소 수문정보에 대한 데이터로 지점별 강수량자료, 수위자료, 유량자료, 댐자료, 보자료 등 실시간 수문자료 및 홍수예보 정보, 강우레이더 영상 제공 등을 제공합니다.\r\n\r\n강수량자료 : 강수량 관측소 제원 및 실시간 강수량 자료(강수량 관측소 코드, 연월일시분, 강수량)\r\n수위자료 : 수위 관측소 제원 및 실시간 수위 자료(수위 관측소 코드, 연월일시분, 수위, 유량)\r\n댐자료 : 댐 관측소 제원 및 실시간 댐 자료\r\n보자료 : 보 관측소 제원 및 실시간 보 자료\r\n홍수예보정보 : 홍수특보(홍수주의보, 홍수경보) 발령일시,",
+  "matched_keywords": [
+    "댐",
+    "하천",
+    "관측소",
+    "홍수",
+    "수문"
+  ],
+  "view_cnt": 11284,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "기후에너지환경부 한강홍수통제소_표준수문DB",
+      "parameters": [],
+      "response": [],
+      "pending": "활용가이드 PDF에서 추출 필요 — v2 보강 대상"
+    }
+  ]
+}

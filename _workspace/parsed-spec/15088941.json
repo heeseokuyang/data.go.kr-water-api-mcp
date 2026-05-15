@@ -1,0 +1,178 @@
+{
+  "id": "15088941",
+  "title": "부산광역시_환경오염 배출시설",
+  "org_nm": "부산광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15088941/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanDrainInfoService/getDrainInfo",
+    "http://apis.data.go.kr/6260000/BusanDrainInfoService"
+  ],
+  "meta": {
+    "분류체계": "환경 - 폐기물",
+    "제공기관": "부산광역시",
+    "관리부서명": "빅데이터과",
+    "관리부서 전화번호": "var telNo = \"0518882361\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "66",
+    "키워드": "수질,대기,소음,정화,방지,환경보호",
+    "등록일": "2021-09-17",
+    "수정일": "2025-05-28",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "부산광역시_환경오염 배출시설.docx"
+  },
+  "operations": [
+    {
+      "name": "부산광역시 환경오염 배출 시설 현황 정보(구군명, 업체 명, 도로명주소, 업종, 전화번호, 위도, 경도 등)를 제공하는 서비스입니다.",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "ServiceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "인증키 (URL Encode)",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 번호"
+        },
+        {
+          "ko": "JSON방식 호출",
+          "name": "resultType",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "JSON방식으로 호출 시 파라미터 resultType=json 입력"
+        }
+      ],
+      "response": [
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "optional",
+          "sample": "10",
+          "desc": "한 페이지당 표출"
+        },
+        {
+          "ko": "페이지 수",
+          "name": "pageNo",
+          "size": "4",
+          "required": "optional",
+          "sample": "1",
+          "desc": "페이지 수"
+        },
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "optional",
+          "sample": "NORMAL_CODE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "데이터 총 개수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "optional",
+          "sample": "1793",
+          "desc": "데이터 총 개수"
+        },
+        {
+          "ko": "구군명",
+          "name": "gugun",
+          "size": "50",
+          "required": "optional",
+          "sample": "수영구",
+          "desc": "구군명"
+        },
+        {
+          "ko": "업체명",
+          "name": "office_nm",
+          "size": "100",
+          "required": "optional",
+          "sample": "의법선우의료재단 비에이치에스한서병원",
+          "desc": "업체명"
+        },
+        {
+          "ko": "도로명주소",
+          "name": "road_nm",
+          "size": "200",
+          "required": "optional",
+          "sample": "부산광역시 수영구 수영로 615 (광안동)",
+          "desc": "도로명주소"
+        },
+        {
+          "ko": "업종",
+          "name": "office_type",
+          "size": "100",
+          "required": "optional",
+          "sample": "병원",
+          "desc": "업종"
+        },
+        {
+          "ko": "전화번호",
+          "name": "tel",
+          "size": "50",
+          "required": "optional",
+          "sample": "051-756-0081",
+          "desc": "전화번호"
+        },
+        {
+          "ko": "위도",
+          "name": "lat",
+          "size": "100",
+          "required": "optional",
+          "sample": "35.16104695",
+          "desc": "위도"
+        },
+        {
+          "ko": "경도",
+          "name": "lng",
+          "size": "100",
+          "required": "optional",
+          "sample": "129.1128819",
+          "desc": "경도"
+        },
+        {
+          "ko": "데이터기준일자",
+          "name": "date_day",
+          "size": "100",
+          "required": "optional",
+          "sample": "2021-07-02",
+          "desc": "데이터기준일자"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

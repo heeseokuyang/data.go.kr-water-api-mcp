@@ -1,0 +1,16 @@
+{
+  "id": "15099115",
+  "title": "한국수자원공사_우량수위 관측소 운영 정보",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/dam/excllncobsrvt/mntrf/mntrflist",
+    "http://apis.data.go.kr/B500001/dam/excllncobsrvt"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "K-water에서 관리중인 분단위의 우량국의 관측정보"
+  ],
+  "attachment_files": []
+}

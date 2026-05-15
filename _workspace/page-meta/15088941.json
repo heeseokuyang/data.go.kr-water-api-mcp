@@ -1,0 +1,16 @@
+{
+  "id": "15088941",
+  "title": "부산광역시_환경오염 배출시설",
+  "type": "A_RICH",
+  "endpoints": [
+    "http://apis.data.go.kr/6260000/BusanDrainInfoService/getDrainInfo",
+    "http://apis.data.go.kr/6260000/BusanDrainInfoService"
+  ],
+  "externals": [],
+  "has_request_table": true,
+  "has_response_table": true,
+  "operations": [
+    "부산광역시 환경오염 배출 시설 현황 정보(구군명, 업체 명, 도로명주소, 업종, 전화번호, 위도, 경도 등)를 제공하는 서비스입니다."
+  ],
+  "attachment_files": []
+}

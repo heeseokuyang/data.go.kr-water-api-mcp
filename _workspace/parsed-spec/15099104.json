@@ -1,0 +1,138 @@
+{
+  "id": "15099104",
+  "title": "한국수자원공사_다목적댐 발전소 운영현황",
+  "org_nm": "한국수자원공사",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15099104/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://apis.data.go.kr/B500001/electric/elcpReport/elcpReportcodelist",
+    "http://apis.data.go.kr/B500001/electric"
+  ],
+  "meta": {
+    "분류체계": "산업·통상·중소기업 - 에너지및자원개발",
+    "제공기관": "한국수자원공사",
+    "관리부서명": "디지털전환추진단",
+    "관리부서 전화번호": "var telNo = \"0426293807\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON+XML",
+    "활용신청": "36",
+    "키워드": "한국수자원공사 발전계획,한국수자원공사 발전실적,한국수자원공사 발전달성율,전력공급,전력생산현황,수문운영,발전소관리,댐운영",
+    "등록일": "2022-02-22",
+    "수정일": "2025-08-22",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 100 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "이용허락범위 제한 없음",
+    "참고문서": "기술문서_한국수자원공사_다목적댐 발전소 운영현황_v1.5.1.docx"
+  },
+  "operations": [
+    {
+      "name": "operation_1",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "required",
+          "sample": "-",
+          "desc": "공공데이터포털에서 받은 인증키"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "발전소 검색 단어",
+          "name": "searchNm",
+          "size": "20",
+          "required": "optional",
+          "sample": "감포",
+          "desc": "검색 발전소명"
+        },
+        {
+          "ko": "출력형식",
+          "name": "_type",
+          "size": "4",
+          "required": "optional",
+          "sample": "xml",
+          "desc": "xml/json 선택"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과코드",
+          "name": "resultCode",
+          "size": "2",
+          "required": "required",
+          "sample": "00",
+          "desc": "결과코드"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "resultMsg",
+          "size": "50",
+          "required": "required",
+          "sample": "NORMAL SERVICE",
+          "desc": "결과메시지"
+        },
+        {
+          "ko": "한 페이지 결과 수",
+          "name": "numOfRows",
+          "size": "4",
+          "required": "required",
+          "sample": "10",
+          "desc": "한 페이지 결과 수"
+        },
+        {
+          "ko": "페이지 번호",
+          "name": "pageNo",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "전체 결과 수",
+          "name": "totalCount",
+          "size": "4",
+          "required": "required",
+          "sample": "1",
+          "desc": "전체 결과 수"
+        },
+        {
+          "ko": "발전소코드",
+          "name": "elcpwstnCd",
+          "size": "50",
+          "required": "required",
+          "sample": "4483",
+          "desc": "발전소코드"
+        },
+        {
+          "ko": "발전소명",
+          "name": "elcpwstnNm",
+          "size": "50",
+          "required": "required",
+          "sample": "감포댐풍력",
+          "desc": "발전소명"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}

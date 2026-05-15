@@ -1,0 +1,269 @@
+{
+  "id": "15139672",
+  "title": "행정안전부_공유플랫폼_하천정보",
+  "org_nm": "행정안전부",
+  "source": "safetydata-external",
+  "external_portal": "https://www.safetydata.go.kr",
+  "data_sn": "752",
+  "dataset_name": "하천정보",
+  "interface_id": "DSSP-IF-10720",
+  "api_type": "REST",
+  "data_format": "JSON",
+  "provider": "행정안전부",
+  "department": "재난정보통신과",
+  "telephone": "044-205-8461",
+  "update_interval": "1일",
+  "domain_tags": "가뭄,조류대발생(녹조),풍수해(태풍,호우,대설),한파,가축질병,댐사고,유해화학물질유출사고",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139672/openapi.do",
+  "external_page": "https://www.safetydata.go.kr/disaster-data/view?dataSn=752",
+  "endpoint": "https://www.safetydata.go.kr/V2/api/DSSP-IF-10720",
+  "operations": [
+    {
+      "name": "하천정보",
+      "parameters": [
+        {
+          "ko": "서비스키",
+          "name": "serviceKey",
+          "type": "STRING",
+          "size": "50",
+          "required": "required",
+          "desc": "서비스키"
+        },
+        {
+          "ko": "페이지당개수",
+          "name": "numOfRows",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지당개수"
+        },
+        {
+          "ko": "페이지번호",
+          "name": "pageNo",
+          "type": "NUMBER",
+          "size": "30",
+          "required": "optional",
+          "desc": "페이지번호"
+        },
+        {
+          "ko": "응답타입(json,xml)",
+          "name": "returnType",
+          "type": "VARCHAR",
+          "size": "30",
+          "required": "optional",
+          "desc": "응답타입(json,xml)"
+        }
+      ],
+      "response": [
+        {
+          "ko": "하천관리번호",
+          "name": "RVR_MNG_NO",
+          "type": "",
+          "size": "24",
+          "required": "required",
+          "desc": "하천관리번호"
+        },
+        {
+          "ko": "하천명",
+          "name": "RVR_NM",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "하천명"
+        },
+        {
+          "ko": "본류",
+          "name": "MAST",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "본류"
+        },
+        {
+          "ko": "1지류",
+          "name": "TRBTRY_1",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "1지류"
+        },
+        {
+          "ko": "2지류",
+          "name": "TRBTRY_2",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "2지류"
+        },
+        {
+          "ko": "3지류",
+          "name": "TRBTRY_3",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "3지류"
+        },
+        {
+          "ko": "4지류",
+          "name": "TRBTRY_4",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "4지류"
+        },
+        {
+          "ko": "5지류",
+          "name": "TRBTRY_5",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "5지류"
+        },
+        {
+          "ko": "6지류",
+          "name": "TRBTRY_6",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "6지류"
+        },
+        {
+          "ko": "수계코드",
+          "name": "WASY_CD",
+          "type": "",
+          "size": "6",
+          "required": "required",
+          "desc": "수계코드"
+        },
+        {
+          "ko": "하천등급코드",
+          "name": "RVR_GRD_CD",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "하천등급코드"
+        },
+        {
+          "ko": "하천기점값1",
+          "name": "RVR_CAPO_VL_1",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천기점값1"
+        },
+        {
+          "ko": "하천기점값2",
+          "name": "RVR_CAPO_VL_2",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천기점값2"
+        },
+        {
+          "ko": "하천기점값3",
+          "name": "RVR_CAPO_VL_3",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천기점값3"
+        },
+        {
+          "ko": "하천기점경계내용",
+          "name": "RVR_CAPO_BNRY_CN",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "하천기점경계내용"
+        },
+        {
+          "ko": "하천종점명1",
+          "name": "RVR_FNLST_NM_1",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천종점명1"
+        },
+        {
+          "ko": "하천종점명2",
+          "name": "RVR_FNLST_NM_2",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천종점명2"
+        },
+        {
+          "ko": "하천종점명3",
+          "name": "RVR_FNLST_NM_3",
+          "type": "",
+          "size": "20",
+          "required": "required",
+          "desc": "하천종점명3"
+        },
+        {
+          "ko": "하천종점경계내용",
+          "name": "RVR_FNLST_BNRY_CN",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "하천종점경계내용"
+        },
+        {
+          "ko": "홍수용량",
+          "name": "FLOD_CPC",
+          "type": "",
+          "size": "8",
+          "required": "required",
+          "desc": "홍수용량"
+        },
+        {
+          "ko": "하천너비",
+          "name": "RVR_BRDTH",
+          "type": "",
+          "size": "19",
+          "required": "required",
+          "desc": "하천너비"
+        },
+        {
+          "ko": "하천연장길이",
+          "name": "RVR_PRLG_LEN",
+          "type": "",
+          "size": "7",
+          "required": "required",
+          "desc": "하천연장길이"
+        },
+        {
+          "ko": "유로연장내용",
+          "name": "EURO_PRLG_CN",
+          "type": "",
+          "size": "100",
+          "required": "required",
+          "desc": "유로연장내용"
+        },
+        {
+          "ko": "유역면적",
+          "name": "DRAR",
+          "type": "",
+          "size": "19",
+          "required": "required",
+          "desc": "유역면적"
+        },
+        {
+          "ko": "하천번호",
+          "name": "RVR_NO",
+          "type": "",
+          "size": "10",
+          "required": "required",
+          "desc": "하천번호"
+        },
+        {
+          "ko": "모식도코드",
+          "name": "SCHMTCDGRM_CD",
+          "type": "",
+          "size": "200",
+          "required": "required",
+          "desc": "모식도코드"
+        }
+      ]
+    }
+  ]
+}

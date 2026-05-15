@@ -1,0 +1,384 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "ㅁ 개요 : 한국수자원공사 국가가뭄정보센터에서 제공하는 시설별 운영정보 조회에 필요한 코드정보를 제공합니다.\n\n* 제공목록 : 용수댐, 다목적댐, 수위관측소, 강우관측소, 취수장, 정수장, 지하수관측소, 행정동, 공업단지, 북한 GTS 관측소, 국외GTS 관측소, 기상관측소 등 16종\n\n- 시설 코드(cd)\n- 시설 명칭(cdnm)\n- 시설분류코드(dv)\n (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)",
+    "version": "1.0.0",
+    "title": "한국수자원공사_가뭄 시설물 코드 정보"
+  },
+  "host": "apis.data.go.kr/B500001/drought/drghtFcltyCode",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/fcltyList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "cd": {
+                              "type": "string",
+                              "description": "시설 코드",
+                              "properties": {}
+                            },
+                            "cdnm": {
+                              "type": "string",
+                              "description": "시설 명칭",
+                              "properties": {}
+                            },
+                            "dv": {
+                              "type": "string",
+                              "description": "시설분류코드 (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "시설 코드 조회",
+        "description": "국가가뭄센터에서 관리 중인 시설 관리 코드 조회",
+        "operationId": "fcltyList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "ServiceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "출력형식(xml/json) 기본값 : xml",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "fcltyDivCode",
+          "description": "시설분류코드 (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "fcltyList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "cd": {
+                      "type": "string",
+                      "description": "시설 코드"
+                    },
+                    "cdnm": {
+                      "type": "string",
+                      "description": "시설 명칭"
+                    },
+                    "dv": {
+                      "type": "string",
+                      "description": "시설분류코드 (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)"
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.kwater.or.kr/openapi-data/service/pubd/drought/drghtFcltyCode/fcltyList",
+      "oprtinNm": "시설 코드 조회",
+      "oprtinDc": "국가가뭄센터에서 관리 중인 시설 관리 코드 조회",
+      "gwSvcNm": "fcltyList",
+      "operationId": "fcltyList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "ServiceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "출력형식(xml/json) 기본값 : xml",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "fcltyDivCode",
+          "paramtrDc": "시설분류코드 (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)",
+          "paramtrBassValue": "1001",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/header",
+          "subDefNm": "header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/body",
+          "subDefNm": "body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/items",
+              "subDefNm": "items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/item",
+                  "subDefNm": "item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "cd",
+                      "paramtrDc": "시설 코드",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "cdnm",
+                      "paramtrDc": "시설 명칭",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "dv",
+                      "paramtrDc": "시설분류코드 (1001:용수댐, 1002:다목적댐, 1003:수위관측소, 1004:강우관측소. 1005:취수장, 1006:정수장, 1007:지하수관측소, 1008:행정동, 1009:공업단지, 1010:읍면동, 1011:북한행정동, 1012:북한발전소, 1013:북한댐, 1014:북한GTS관측소, 1015:국외GTS관측소, 1016:기상관측소)",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

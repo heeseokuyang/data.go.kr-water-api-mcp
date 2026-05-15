@@ -1,0 +1,30 @@
+{
+  "id": "15058842",
+  "title": "경기도_하수 처리시설 수질검사 결과 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15058842/openapi.do",
+  "description": "이 데이터는 경기도 내 하수처리시설에서 처리된 방류수의 수질 상태를 평가하기 위해 수행된 수질검사 결과를 정리한 자료입니다. 각 시군의 하수처리시설별로 생물화학적산소요구량(BOD), 총유기탄소(TOC), 부유물질(SS), 총질소(T-N), 총인(T-P), 총대장균군 등의 수질 항목이 포함되어 있으며, 연도별 평균 측정값을 통해 시설의 수처리 성능과 방류수의 환경 적합성을 평가할 수 있습니다. 이 데이터는 수질오염 방지, 하천 수질 보호, 공공수역 관리, 하수처리 효율 개선 등의 환경 정책 수립과 관리에 유용하게 활용됩니다.",
+  "matched_keywords": [
+    "하수도",
+    "하수처리",
+    "하천",
+    "수질"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 3736,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도_하수 처리시설 수질검사 결과 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

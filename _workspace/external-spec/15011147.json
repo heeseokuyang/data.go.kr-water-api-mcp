@@ -1,0 +1,29 @@
+{
+  "id": "15011147",
+  "title": "경기도 비점오염 저감시설 현황",
+  "org_nm": "경기도",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(경기데이터드림) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://data.gg.go.kr",
+  "external_portal_name": "경기데이터드림",
+  "data_go_kr_page": "https://www.data.go.kr/data/15011147/openapi.do",
+  "description": "이 데이터는 경기도 지역의 비점오염원 저감을 위한 환경시설 현황을 정리한 자료로, 시군별로 설치된 저감시설의 위치, 시설유형, 사업기간, 주요 오염원, 처리용량, 예산(국비·도비·시비) 및 위치정보(WGS84 좌표) 등이 포함되어 있습니다. 데이터는 장치형, 저류형, 인공습지, LID 등 다양한 비점오염 저감시설 유형을 포괄하고 있으며, 수질개선 및 하천환경 보호를 위한 지역별 투자 및 실행 현황을 분석할 수 있습니다. 이 데이터는 도시개발에 따른 환경영향 평가, 하천 수질관리 정책 수립, 환경예산 배분의 정당성 검토, 친환경 인프",
+  "matched_keywords": [
+    "하천",
+    "수질",
+    "비점오염"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4882,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "경기도 비점오염 저감시설 현황",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

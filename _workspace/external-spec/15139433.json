@@ -1,0 +1,27 @@
+{
+  "id": "15139433",
+  "title": "기상청_자동기상관측 조회서비스",
+  "org_nm": "기상청",
+  "source": "meta-only",
+  "completion_status": "metadata-only",
+  "note": "외부 포털(기상청 API허브) 점프형. 명세는 외부 사이트 활용가이드 필요 — v2 보강 대상.",
+  "external_portal": "https://apihub.kma.go.kr",
+  "external_portal_name": "기상청 API허브",
+  "data_go_kr_page": "https://www.data.go.kr/data/15139433/openapi.do",
+  "description": "방재기상관측은 태풍·홍수·가뭄 등 기상현상에 따른 자연재해를 막기 위해 실시하는 지상관측입니다. 관측 공백 해소 및 국지적인 기상 현상을 파악하기 위하여 전국 500여개 지점에 자동기상관측장비(AWS, Automatic Weather System)를 설치하여 자동으로 관측합니다.\r\n관측요소는 기온, 강수량, 습도, 기압, 풍향, 풍속 등이 있으며, 관측주기는 1분으로 매분자료와 함께 시간자료, 일자료를 제공하고 있습니다.\r\n- 동일한 지점번호라도 기간별 위치가 다를 수 있으니, 해당 지점의 위경도 변경 이력 확인 바랍니다.\r\n\r\n보",
+  "matched_keywords": [
+    "홍수"
+  ],
+  "list_type": "OPEN API",
+  "category_nm": "환경기상",
+  "view_cnt": 4141,
+  "endpoint": null,
+  "operations": [
+    {
+      "name": "기상청_자동기상관측 조회서비스",
+      "parameters": [],
+      "response": [],
+      "pending": "외부 포털 활용가이드에서 추출 필요 — v2 보강"
+    }
+  ]
+}

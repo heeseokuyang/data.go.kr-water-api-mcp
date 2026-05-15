@@ -1,0 +1,2542 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "본 데이터는 전국 160개 지자체 상수도 시설에서 채취한 원수(마을 및 전용상수도 소규모 수도시설) 수질검사 정보입니다. 대상은 지역 소규모 취수원으로 먹는 물 안전성을 확보하기 위해 정기적으로 실시된 검사 결과를 공개합니다. 본 자료는 소규모 시설 관리 취약성을 보완하기 위한 정책 수립, 안전한 음용수 공급 체계 마련, 주민 신뢰 확보에 활용됩니다.\n\n(제공정보) 검사월, 수도사업자, 취수장명, 측정지점명, 측정지점주소,  채수지점구분, 정수장명, 수원, 채수일자, 미생물, 무기물질, 유기물질, 소독제 등",
+    "version": "1.0.0",
+    "title": "한국수자원공사_상수도 원수(소규모) 수질검사 정보"
+  },
+  "host": "apis.data.go.kr/B500001/waternow/twdOrgwtSmscl",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/river2YList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "number",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "op": {
+                              "type": "number",
+                              "description": "유기인",
+                              "properties": {}
+                            },
+                            "pcbs": {
+                              "type": "number",
+                              "description": "폴리클로리네이티드비페닐",
+                              "properties": {}
+                            },
+                            "ass": {
+                              "type": "number",
+                              "description": "음이온 계면활성제",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 하천복류수(2년) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 하천복류수(2년) 수질검사 조회서비스",
+        "operationId": "river2YList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/ugrwtr2YList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "number",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "fl": {
+                              "type": "number",
+                              "description": "불소",
+                              "properties": {}
+                            },
+                            "dia": {
+                              "type": "number",
+                              "description": "다이아지논",
+                              "properties": {}
+                            },
+                            "para": {
+                              "type": "number",
+                              "description": "파라티온",
+                              "properties": {}
+                            },
+                            "peni": {
+                              "type": "number",
+                              "description": "페니트로티온",
+                              "properties": {}
+                            },
+                            "ass": {
+                              "type": "number",
+                              "description": "음이온 계면활성제",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 지하수(2년) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 지하수(2년) 수질검사 조회서비스",
+        "operationId": "ugrwtr2YList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/seaw2YList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "collDiv": {
+                              "type": "string",
+                              "description": "채수지점구분",
+                              "properties": {}
+                            },
+                            "clwrNm": {
+                              "type": "string",
+                              "description": "정수장명",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "bor": {
+                              "type": "number",
+                              "description": "붕소",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 해수(2년) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 해수(2년) 수질검사 조회서비스",
+        "operationId": "seaw2YList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/hoso2YList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "ass": {
+                              "type": "number",
+                              "description": "음이온 계면활성제",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "cd": {
+                              "type": "number",
+                              "description": "카드뮴",
+                              "properties": {}
+                            },
+                            "as": {
+                              "type": "number",
+                              "description": "비소",
+                              "properties": {}
+                            },
+                            "cn": {
+                              "type": "number",
+                              "description": "시안",
+                              "properties": {}
+                            },
+                            "hg": {
+                              "type": "number",
+                              "description": "수은",
+                              "properties": {}
+                            },
+                            "pb": {
+                              "type": "number",
+                              "description": "납",
+                              "properties": {}
+                            },
+                            "cr": {
+                              "type": "number",
+                              "description": "크롬",
+                              "properties": {}
+                            },
+                            "op": {
+                              "type": "number",
+                              "description": "유기인",
+                              "properties": {}
+                            },
+                            "pcbs": {
+                              "type": "number",
+                              "description": "폴리클로리네이티드비페닐",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 호소수(2년) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 호소수(2년) 수질검사 조회서비스",
+        "operationId": "hoso2YList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/riverHtList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "inspctHt": {
+                              "type": "string",
+                              "description": "검사반기",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "bod": {
+                              "type": "number",
+                              "description": "생물화학적 산소요구량",
+                              "properties": {}
+                            },
+                            "toc": {
+                              "type": "number",
+                              "description": "총유기탄소",
+                              "properties": {}
+                            },
+                            "ss": {
+                              "type": "number",
+                              "description": "부유물질량",
+                              "properties": {}
+                            },
+                            "doo": {
+                              "type": "number",
+                              "description": "용존산소량",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 하천복류수(반기) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 하천복류수(반기) 수질검사 조회서비스",
+        "operationId": "riverHtList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "inspctHt",
+          "description": "검사반기",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/hosoHtList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "inspctHt": {
+                              "type": "string",
+                              "description": "검사반기",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "toc": {
+                              "type": "number",
+                              "description": "총유기탄소",
+                              "properties": {}
+                            },
+                            "ss": {
+                              "type": "number",
+                              "description": "부유물질량",
+                              "properties": {}
+                            },
+                            "doo": {
+                              "type": "number",
+                              "description": "용존산소량",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 호소수(반기) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 호소수(반기) 수질검사 조회서비스",
+        "operationId": "hosoHtList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "inspctHt",
+          "description": "검사반기",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/seawHtList": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "결과코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "결과메세지",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "object",
+                      "description": "items",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "item",
+                          "properties": {
+                            "nhexane": {
+                              "type": "number",
+                              "description": "노말헥산추출물질(동식물유지류)함유량",
+                              "properties": {}
+                            },
+                            "inspctYear": {
+                              "type": "string",
+                              "description": "검사년도",
+                              "properties": {}
+                            },
+                            "inspctHt": {
+                              "type": "string",
+                              "description": "검사반기",
+                              "properties": {}
+                            },
+                            "wtwkBsnm": {
+                              "type": "string",
+                              "description": "수도사업자",
+                              "properties": {}
+                            },
+                            "itkplNm": {
+                              "type": "string",
+                              "description": "취수장명",
+                              "properties": {}
+                            },
+                            "mesureNm": {
+                              "type": "string",
+                              "description": "측정지점명",
+                              "properties": {}
+                            },
+                            "mesureAddr": {
+                              "type": "string",
+                              "description": "측정지점주소",
+                              "properties": {}
+                            },
+                            "wtwkScale": {
+                              "type": "string",
+                              "description": "수도규모",
+                              "properties": {}
+                            },
+                            "watsrc": {
+                              "type": "string",
+                              "description": "수원",
+                              "properties": {}
+                            },
+                            "collDt": {
+                              "type": "string",
+                              "description": "채수일자",
+                              "properties": {}
+                            },
+                            "ph": {
+                              "type": "number",
+                              "description": "수소이온농도",
+                              "properties": {}
+                            },
+                            "toc": {
+                              "type": "number",
+                              "description": "총유기탄소",
+                              "properties": {}
+                            },
+                            "tc": {
+                              "type": "string",
+                              "description": "총대장균군",
+                              "properties": {}
+                            },
+                            "efc": {
+                              "type": "string",
+                              "description": "대장균/분원성대장균군",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "pageNo": {
+                      "type": "string",
+                      "description": "페이지번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "string",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "totalCount": {
+                      "type": "string",
+                      "description": "전체 결과 수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "원수 소규모 수도시설 해수(반기) 수질검사 조회서비스",
+        "description": "원수 소규모 수도시설 해수(반기) 수질검사 조회서비스",
+        "operationId": "seawHtList",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "공공데이터포털에서 받은 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "_type",
+          "description": "xml/json 선택",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "inspctHt",
+          "description": "검사반기",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "itkplNm",
+          "description": "취수장명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtwkBsnm",
+          "description": "수도사업자",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "riverHtList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "inspctHt": {
+                      "type": "string",
+                      "description": "검사반기"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "bod": {
+                      "type": "number",
+                      "description": "생물화학적 산소요구량"
+                    },
+                    "toc": {
+                      "type": "number",
+                      "description": "총유기탄소"
+                    },
+                    "ss": {
+                      "type": "number",
+                      "description": "부유물질량"
+                    },
+                    "doo": {
+                      "type": "number",
+                      "description": "용존산소량"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "river2YList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "cn": {
+                      "type": "number",
+                      "description": "시안"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    },
+                    "op": {
+                      "type": "number",
+                      "description": "유기인"
+                    },
+                    "pcbs": {
+                      "type": "number",
+                      "description": "폴리클로리네이티드비페닐"
+                    },
+                    "ass": {
+                      "type": "number",
+                      "description": "음이온 계면활성제"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "hosoHtList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "inspctHt": {
+                      "type": "string",
+                      "description": "검사반기"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "toc": {
+                      "type": "number",
+                      "description": "총유기탄소"
+                    },
+                    "ss": {
+                      "type": "number",
+                      "description": "부유물질량"
+                    },
+                    "doo": {
+                      "type": "number",
+                      "description": "용존산소량"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "hoso2YList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "ass": {
+                      "type": "number",
+                      "description": "음이온 계면활성제"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "cn": {
+                      "type": "number",
+                      "description": "시안"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    },
+                    "op": {
+                      "type": "number",
+                      "description": "유기인"
+                    },
+                    "pcbs": {
+                      "type": "number",
+                      "description": "폴리클로리네이티드비페닐"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "ugrwtr2YList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "cn": {
+                      "type": "number",
+                      "description": "시안"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    },
+                    "fl": {
+                      "type": "number",
+                      "description": "불소"
+                    },
+                    "dia": {
+                      "type": "number",
+                      "description": "다이아지논"
+                    },
+                    "para": {
+                      "type": "number",
+                      "description": "파라티온"
+                    },
+                    "peni": {
+                      "type": "number",
+                      "description": "페니트로티온"
+                    },
+                    "ass": {
+                      "type": "number",
+                      "description": "음이온 계면활성제"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "seawHtList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "nhexane": {
+                      "type": "number",
+                      "description": "노말헥산추출물질(동식물유지류)함유량"
+                    },
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "inspctHt": {
+                      "type": "string",
+                      "description": "검사반기"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "wtwkScale": {
+                      "type": "string",
+                      "description": "수도규모"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "ph": {
+                      "type": "number",
+                      "description": "수소이온농도"
+                    },
+                    "toc": {
+                      "type": "number",
+                      "description": "총유기탄소"
+                    },
+                    "tc": {
+                      "type": "string",
+                      "description": "총대장균군"
+                    },
+                    "efc": {
+                      "type": "string",
+                      "description": "대장균/분원성대장균군"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    },
+    "seaw2YList_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "결과코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "결과메세지"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "object",
+              "description": "items",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "item",
+                  "properties": {
+                    "inspctYear": {
+                      "type": "string",
+                      "description": "검사년도"
+                    },
+                    "wtwkBsnm": {
+                      "type": "string",
+                      "description": "수도사업자"
+                    },
+                    "itkplNm": {
+                      "type": "string",
+                      "description": "취수장명"
+                    },
+                    "mesureNm": {
+                      "type": "string",
+                      "description": "측정지점명"
+                    },
+                    "mesureAddr": {
+                      "type": "string",
+                      "description": "측정지점주소"
+                    },
+                    "collDiv": {
+                      "type": "string",
+                      "description": "채수지점구분"
+                    },
+                    "clwrNm": {
+                      "type": "string",
+                      "description": "정수장명"
+                    },
+                    "watsrc": {
+                      "type": "string",
+                      "description": "수원"
+                    },
+                    "collDt": {
+                      "type": "string",
+                      "description": "채수일자"
+                    },
+                    "bor": {
+                      "type": "number",
+                      "description": "붕소"
+                    },
+                    "cd": {
+                      "type": "number",
+                      "description": "카드뮴"
+                    },
+                    "as": {
+                      "type": "number",
+                      "description": "비소"
+                    },
+                    "hg": {
+                      "type": "number",
+                      "description": "수은"
+                    },
+                    "pb": {
+                      "type": "number",
+                      "description": "납"
+                    },
+                    "cr": {
+                      "type": "number",
+                      "description": "크롬"
+                    }
+                  }
+                }
+              }
+            },
+            "pageNo": {
+              "type": "string",
+              "description": "페이지번호"
+            },
+            "numOfRows": {
+              "type": "string",
+              "description": "한 페이지 결과 수"
+            },
+            "totalCount": {
+              "type": "string",
+              "description": "전체 결과 수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "http://opendata.kwater.or.kr/openapi-data/service/pubd/waternow/twdOrgwtSmscl/seawHtList",
+      "oprtinNm": "원수 소규모 수도시설 해수(반기) 수질검사 조회서비스",
+      "oprtinDc": "원수 소규모 수도시설 해수(반기) 수질검사 조회서비스",
+      "gwSvcNm": "seawHtList",
+      "operationId": "seawHtList",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "공공데이터포털에서 받은 인증키",
+          "paramtrBassValue": "-",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "_type",
+          "paramtrDc": "xml/json 선택",
+          "paramtrBassValue": "xml",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "inspctHt",
+          "paramtrDc": "검사반기",
+          "paramtrBassValue": "하반기",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "itkplNm",
+          "paramtrDc": "취수장명",
+          "paramtrBassValue": "당산",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtwkBsnm",
+          "paramtrDc": "수도사업자",
+          "paramtrBassValue": "인천광역시",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-6-header",
+          "subDefNm": "oper-6-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "결과코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "결과메세지",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-6-body",
+          "subDefNm": "oper-6-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "items",
+              "arrayYn": "N",
+              "paramtrDefNm": "#/definitions/oper-6-items",
+              "subDefNm": "oper-6-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "item",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-6-item",
+                  "subDefNm": "oper-6-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "nhexane",
+                      "paramtrDc": "노말헥산추출물질(동식물유지류)함유량",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "inspctYear",
+                      "paramtrDc": "검사년도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "inspctHt",
+                      "paramtrDc": "검사반기",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtwkBsnm",
+                      "paramtrDc": "수도사업자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "itkplNm",
+                      "paramtrDc": "취수장명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "필수",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "mesureNm",
+                      "paramtrDc": "측정지점명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "mesureAddr",
+                      "paramtrDc": "측정지점주소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtwkScale",
+                      "paramtrDc": "수도규모",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "watsrc",
+                      "paramtrDc": "수원",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "collDt",
+                      "paramtrDc": "채수일자",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "ph",
+                      "paramtrDc": "수소이온농도",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "toc",
+                      "paramtrDc": "총유기탄소",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "tc",
+                      "paramtrDc": "총대장균군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "efc",
+                      "paramtrDc": "대장균/분원성대장균군",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "전체 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2333 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "비점오염원은 도시, 도로, 농지, 산지, 공사장 등으로서 불특정장소에서 불특정하게 수질오염물질을 배출하는 배출원으로 비점오염원으로부터 배출되는 수질오염물질을 제거하거나 감소시키는 시설이 비점오염 저감시설입니다.\n일정 규모 이상의 개발사업 및 비점오염물질 배출가능성이 큰 사업장에 대하여 비점오염원 설치를 신고하고, 비점오염저감시설을 설치하도록 규정하고 있습니다.\n비점오염원관리 정보시스템에 등록된 저감시설 종류 코드, 수계 번호, 관할 기관명 정보를 통해 저감시설 종류/시도/관할구역별을 기준으로 유형별 저감시설 현재 수 정보와 규모 용량 값, 예상 처리 부유물질 효율 값, 예상 처리 생물학적 산소요구량 효율 값 정보 등을 제공하는 비점오염원 저감시설 현황 서비스 입니다.",
+    "version": "1.0.0",
+    "title": "한국환경공단_비점오염저감시설 현황"
+  },
+  "host": "apis.data.go.kr/B552584/kecoapi/NppSttService",
+  "basePath": "",
+  "schemes": [
+    "https",
+    "http"
+  ],
+  "paths": {
+    "/getNofAdmZone": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-1-item 항목태그",
+                            "properties": {
+                              "decrFcltNowCnt": {
+                                "type": "number",
+                                "description": "저감시설 수",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설종류명",
+                                "properties": {}
+                              },
+                              "ctpvNm": {
+                                "type": "string",
+                                "description": "시도명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 개소수 행정구역 현황",
+        "description": "저감시설 종류 코드를 통해 저감시설과 시도 행정구역을 기준으로, 저감시설 수를 조회하는 유형별 개소수 행정구역 현황 조회 기능",
+        "operationId": "getNofAdmZone",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getCpcAdmZone": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "items",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-4-item 항목태그",
+                            "properties": {
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "ctpvNm": {
+                                "type": "string",
+                                "description": "시도명",
+                                "properties": {}
+                              },
+                              "maxSclCpctVl": {
+                                "type": "number",
+                                "description": "최대 규모 용량값",
+                                "properties": {}
+                              },
+                              "minSclCpctVl": {
+                                "type": "number",
+                                "description": "최소 규모 용량값",
+                                "properties": {}
+                              },
+                              "avgSclCpctVl": {
+                                "type": "number",
+                                "description": "평균 규모 용량값",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 용량 행정구역 현황",
+        "description": "저감시설 종류 코드와 기관명을 통해 저감시설과 관할 기관을 기준으로 최대/최소/평균 규모 용량 값(㎥/hr) 을 조회하는 유형별 용량 행정구역 현황 조회 기능",
+        "operationId": "getCpcAdmZone",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getCpcMng": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "description": "items",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-6-item 항목태그",
+                            "properties": {
+                              "avgSclCpctVl": {
+                                "type": "number",
+                                "description": "평균 규모 용량값",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "cmptncInstNm": {
+                                "type": "string",
+                                "description": "관할기관 명",
+                                "properties": {}
+                              },
+                              "maxSclCpctVl": {
+                                "type": "number",
+                                "description": "최대 규모 용량값",
+                                "properties": {}
+                              },
+                              "minSclCpctVl": {
+                                "type": "number",
+                                "description": "최소 규모 용량값",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 용량 관할청 현황",
+        "description": "저감시설 종류 코드와 기관명을 통해 저감시설과 관할 기관을 기준으로 최대/최소/평균 규모 용량 값(㎥/hr)을 조회하는 유형별 용량 관할청 현황 조회 기능",
+        "operationId": "getCpcMng",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "cmptncInstNm",
+          "description": "관할기관 명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getExpPrcEfcAdmZone": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "items",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-7-item 항목태그",
+                            "properties": {
+                              "expctPrcsBodMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최소효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량평균효율값",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "ctpvNm": {
+                                "type": "string",
+                                "description": "시도명",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최대효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최소효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질평균효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최대효율값",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 예상처리효율 행정구역 현황",
+        "description": "저감시설 종류 코드를 통해 저감시설과 시도 행정구역을 기준으로 예상 처리 부유물질 효율 값(%), 예상 처리 생물학적 산소요구량 효율 값(%) 등을 조회하는 유형별 예상 처리 효율 행정구역 현황 조회 기능",
+        "operationId": "getExpPrcEfcAdmZone",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getExpPrcEfcMng": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-9-item 항목태그",
+                            "properties": {
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최대효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최소효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질평균효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최대효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최소효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량평균효율값",
+                                "properties": {}
+                              },
+                              "cmptncInstNm": {
+                                "type": "string",
+                                "description": "관할기관명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 예상처리효율 관할청 현황",
+        "description": "저감시설 종류 코드와 기관명을 통해 저감시설과 관할 기관을 기준으로 예상 처리 부유물질 효율 값(%), 예상 처리 생물학적 산소요구량(%) 효율 값 등을 조회하는 유형별 예상 처리 효율 관할청 현황 조회 기능",
+        "operationId": "getExpPrcEfcMng",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "cmptncInstNm",
+          "description": "관할기관 명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getCpcWs": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    },
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "array",
+                      "description": "items",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-5-item 항목태그",
+                            "properties": {
+                              "wtstNm": {
+                                "type": "string",
+                                "description": "수계명",
+                                "properties": {}
+                              },
+                              "maxSclCpctVl": {
+                                "type": "number",
+                                "description": "최대 규모 용량값",
+                                "properties": {}
+                              },
+                              "minSclCpctVl": {
+                                "type": "number",
+                                "description": "최소 규모 용량값",
+                                "properties": {}
+                              },
+                              "avgSclCpctVl": {
+                                "type": "number",
+                                "description": "평균 규모 용량값",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 용량 수계 현황",
+        "description": "저감시설 종류 코드와 수계 번호를 통해 저감시설과 수계를 기준으로 최대/최소/평균 규모 용량 값(㎥/hr) 을 조회하는 유형별 용량 수계 현황 조회 기능",
+        "operationId": "getCpcWs",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtstNo",
+          "description": "수계번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getNofWs": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-2-item 항목태그",
+                            "properties": {
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설종류명",
+                                "properties": {}
+                              },
+                              "wtstNm": {
+                                "type": "string",
+                                "description": "수계명",
+                                "properties": {}
+                              },
+                              "decrFcltNowCnt": {
+                                "type": "number",
+                                "description": "저감시설 수",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 개소수 수계 현황",
+        "description": "저감시설 종류 코드와 수계 번호를 통해 저감시설과 수계를 기준으로 저감시설 수를 조회하는 유형별 개소수 수계 현황 조회 기능",
+        "operationId": "getNofWs",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtstNo",
+          "description": "수계번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    },
+    "/getNofMng": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과 수",
+                      "properties": {}
+                    },
+                    "items": {
+                      "type": "object",
+                      "description": "목록",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "description": "oper-3-item 항목태그",
+                          "properties": {
+                            "decrFcltKndNm": {
+                              "type": "string",
+                              "description": "저감시설종류명",
+                              "properties": {}
+                            },
+                            "cmptncInstNm": {
+                              "type": "string",
+                              "description": "관할기관 명",
+                              "properties": {}
+                            },
+                            "decrFcltNowCnt": {
+                              "type": "number",
+                              "description": "저감시설 수",
+                              "properties": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 개소수 관할청 현황",
+        "description": "저감시설 종류 코드와 기관명을 통해 저감시설과 관할 기관을 기준으로 저감시설 수를 조회하는 유형별 개소수 관할청 현황 조회 기능",
+        "operationId": "getNofMng",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "cmptncInstNm",
+          "description": "관할기관 명",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        }
+      ]
+    },
+    "/getExpPrcEfcWs": {
+      "get": {
+        "responses": {
+          "91": {
+            "description": "잘못된 파라미터 요청"
+          },
+          "93": {
+            "description": "필수 입력 값 누락"
+          },
+          "98": {
+            "description": "파라미터(숫자형) 최대 입력 수치 초과"
+          },
+          "200": {
+            "description": "성공",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "object",
+                  "description": "header",
+                  "properties": {
+                    "resultCode": {
+                      "type": "string",
+                      "description": "응답 메시지 코드",
+                      "properties": {}
+                    },
+                    "resultMsg": {
+                      "type": "string",
+                      "description": "응답 메시지 내용",
+                      "properties": {}
+                    }
+                  }
+                },
+                "body": {
+                  "type": "object",
+                  "description": "body",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "description": "목록",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "item": {
+                            "type": "object",
+                            "description": "oper-8-item 항목태그",
+                            "properties": {
+                              "expctPrcsBodAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량평균효율값",
+                                "properties": {}
+                              },
+                              "decrFcltKndNm": {
+                                "type": "string",
+                                "description": "저감시설 종류명",
+                                "properties": {}
+                              },
+                              "wtstNm": {
+                                "type": "string",
+                                "description": "수계명",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최대효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질최소효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsSpnsAvgEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리부유물질평균효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodMaxEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최대효율값",
+                                "properties": {}
+                              },
+                              "expctPrcsBodMinEfcncVl": {
+                                "type": "number",
+                                "description": "예상처리생물학적산소요구량최소효율값",
+                                "properties": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "totalCount": {
+                      "type": "number",
+                      "description": "응답 결과 수",
+                      "properties": {}
+                    },
+                    "pageNo": {
+                      "type": "number",
+                      "description": "페이지 번호",
+                      "properties": {}
+                    },
+                    "numOfRows": {
+                      "type": "number",
+                      "description": "한 페이지 결과수",
+                      "properties": {}
+                    }
+                  }
+                }
+              },
+              "xml": {
+                "name": "response"
+              }
+            }
+          }
+        },
+        "tags": [
+          "API 목록"
+        ],
+        "summary": "유형별 예상처리효율 수계 현황",
+        "description": "저감시설 종류 코드와 수계 번호를 통해 저감시설과 수계를 기준으로 예상 처리 부유물질 효율 값(%), 예상 처리 생물학적 산소요구량 효율 값(%) 등을 조회하는 유형별 예상 처리 효율 수계 현황 조회 기능",
+        "operationId": "getExpPrcEfcWs",
+        "consumes": [
+          "application/json"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "serviceKey",
+          "description": "API 인증키",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "pageNo",
+          "description": "페이지번호",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "numOfRows",
+          "description": "한 페이지 결과 수",
+          "type": "number",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "returnType",
+          "description": "데이터 타입",
+          "type": "string",
+          "required": true,
+          "in": "query"
+        },
+        {
+          "name": "decrFcltKndCd",
+          "description": "저감시설 종류코드",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        },
+        {
+          "name": "wtstNo",
+          "description": "수계번호",
+          "type": "string",
+          "required": false,
+          "in": "query"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "getNofAdmZone_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-1-item 항목태그",
+                    "properties": {
+                      "decrFcltNowCnt": {
+                        "type": "number",
+                        "description": "저감시설 수"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설종류명"
+                      },
+                      "ctpvNm": {
+                        "type": "string",
+                        "description": "시도명"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            }
+          }
+        }
+      }
+    },
+    "getExpPrcEfcMng_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-9-item 항목태그",
+                    "properties": {
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "expctPrcsSpnsMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최대효율값"
+                      },
+                      "expctPrcsSpnsMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최소효율값"
+                      },
+                      "expctPrcsSpnsAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질평균효율값"
+                      },
+                      "expctPrcsBodMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최대효율값"
+                      },
+                      "expctPrcsBodMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최소효율값"
+                      },
+                      "expctPrcsBodAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량평균효율값"
+                      },
+                      "cmptncInstNm": {
+                        "type": "string",
+                        "description": "관할기관명"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            }
+          }
+        }
+      }
+    },
+    "getNofWs_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-2-item 항목태그",
+                    "properties": {
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설종류명"
+                      },
+                      "wtstNm": {
+                        "type": "string",
+                        "description": "수계명"
+                      },
+                      "decrFcltNowCnt": {
+                        "type": "number",
+                        "description": "저감시설 수"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            }
+          }
+        }
+      }
+    },
+    "getNofMng_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과 수"
+            },
+            "items": {
+              "type": "object",
+              "description": "목록",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "description": "oper-3-item 항목태그",
+                  "properties": {
+                    "decrFcltKndNm": {
+                      "type": "string",
+                      "description": "저감시설종류명"
+                    },
+                    "cmptncInstNm": {
+                      "type": "string",
+                      "description": "관할기관 명"
+                    },
+                    "decrFcltNowCnt": {
+                      "type": "number",
+                      "description": "저감시설 수"
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            }
+          }
+        }
+      }
+    },
+    "getCpcAdmZone_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "items",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-4-item 항목태그",
+                    "properties": {
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "ctpvNm": {
+                        "type": "string",
+                        "description": "시도명"
+                      },
+                      "maxSclCpctVl": {
+                        "type": "number",
+                        "description": "최대 규모 용량값"
+                      },
+                      "minSclCpctVl": {
+                        "type": "number",
+                        "description": "최소 규모 용량값"
+                      },
+                      "avgSclCpctVl": {
+                        "type": "number",
+                        "description": "평균 규모 용량값"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            }
+          }
+        }
+      }
+    },
+    "getCpcWs_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            },
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "items",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-5-item 항목태그",
+                    "properties": {
+                      "wtstNm": {
+                        "type": "string",
+                        "description": "수계명"
+                      },
+                      "maxSclCpctVl": {
+                        "type": "number",
+                        "description": "최대 규모 용량값"
+                      },
+                      "minSclCpctVl": {
+                        "type": "number",
+                        "description": "최소 규모 용량값"
+                      },
+                      "avgSclCpctVl": {
+                        "type": "number",
+                        "description": "평균 규모 용량값"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "getCpcMng_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "items",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-6-item 항목태그",
+                    "properties": {
+                      "avgSclCpctVl": {
+                        "type": "number",
+                        "description": "평균 규모 용량값"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "cmptncInstNm": {
+                        "type": "string",
+                        "description": "관할기관 명"
+                      },
+                      "maxSclCpctVl": {
+                        "type": "number",
+                        "description": "최대 규모 용량값"
+                      },
+                      "minSclCpctVl": {
+                        "type": "number",
+                        "description": "최소 규모 용량값"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            }
+          }
+        }
+      }
+    },
+    "getExpPrcEfcAdmZone_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            },
+            "items": {
+              "type": "array",
+              "description": "items",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-7-item 항목태그",
+                    "properties": {
+                      "expctPrcsBodMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최소효율값"
+                      },
+                      "expctPrcsBodAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량평균효율값"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "ctpvNm": {
+                        "type": "string",
+                        "description": "시도명"
+                      },
+                      "expctPrcsSpnsMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최대효율값"
+                      },
+                      "expctPrcsSpnsMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최소효율값"
+                      },
+                      "expctPrcsSpnsAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질평균효율값"
+                      },
+                      "expctPrcsBodMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최대효율값"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            }
+          }
+        }
+      }
+    },
+    "getExpPrcEfcWs_response": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "object",
+          "description": "header",
+          "properties": {
+            "resultCode": {
+              "type": "string",
+              "description": "응답 메시지 코드"
+            },
+            "resultMsg": {
+              "type": "string",
+              "description": "응답 메시지 내용"
+            }
+          }
+        },
+        "body": {
+          "type": "object",
+          "description": "body",
+          "properties": {
+            "items": {
+              "type": "array",
+              "description": "목록",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "object",
+                    "description": "oper-8-item 항목태그",
+                    "properties": {
+                      "expctPrcsBodAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량평균효율값"
+                      },
+                      "decrFcltKndNm": {
+                        "type": "string",
+                        "description": "저감시설 종류명"
+                      },
+                      "wtstNm": {
+                        "type": "string",
+                        "description": "수계명"
+                      },
+                      "expctPrcsSpnsMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최대효율값"
+                      },
+                      "expctPrcsSpnsMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질최소효율값"
+                      },
+                      "expctPrcsSpnsAvgEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리부유물질평균효율값"
+                      },
+                      "expctPrcsBodMaxEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최대효율값"
+                      },
+                      "expctPrcsBodMinEfcncVl": {
+                        "type": "number",
+                        "description": "예상처리생물학적산소요구량최소효율값"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "totalCount": {
+              "type": "number",
+              "description": "응답 결과 수"
+            },
+            "pageNo": {
+              "type": "number",
+              "description": "페이지 번호"
+            },
+            "numOfRows": {
+              "type": "number",
+              "description": "한 페이지 결과수"
+            }
+          }
+        }
+      }
+    }
+  },
+  "swaggerOprtinVOs": [
+    {
+      "oprtinUrl": "https://www.kecoapi.or.kr/kecoapi/NppSttService/getExpPrcEfcWs",
+      "oprtinNm": "유형별 예상처리효율 수계 현황",
+      "oprtinDc": "저감시설 종류 코드와 수계 번호를 통해 저감시설과 수계를 기준으로 예상 처리 부유물질 효율 값(%), 예상 처리 생물학적 산소요구량 효율 값(%) 등을 조회하는 유형별 예상 처리 효율 수계 현황 조회 기능",
+      "gwSvcNm": "getExpPrcEfcWs",
+      "operationId": "getExpPrcEfcWs",
+      "publicDataTyDetailCode": "PRDE02",
+      "reqList": [
+        {
+          "paramtrNm": "serviceKey",
+          "paramtrDc": "API 인증키",
+          "paramtrBassValue": "",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "pageNo",
+          "paramtrDc": "페이지번호",
+          "paramtrBassValue": "1",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "numOfRows",
+          "paramtrDc": "한 페이지 결과 수",
+          "paramtrBassValue": "10",
+          "paramtrTy": "number",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "returnType",
+          "paramtrDc": "데이터 타입",
+          "paramtrBassValue": "json",
+          "paramtrTy": "string",
+          "paramtrDivision": "필수",
+          "ck": true
+        },
+        {
+          "paramtrNm": "decrFcltKndCd",
+          "paramtrDc": "저감시설 종류코드",
+          "paramtrBassValue": "RD0200",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        },
+        {
+          "paramtrNm": "wtstNo",
+          "paramtrDc": "수계번호",
+          "paramtrBassValue": "11",
+          "paramtrTy": "string",
+          "paramtrDivision": "옵션",
+          "ck": true
+        }
+      ],
+      "resList": [
+        {
+          "paramtrNm": "header",
+          "paramtrDc": "header",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-8-header",
+          "subDefNm": "oper-8-header",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "resultCode",
+              "paramtrDc": "응답 메시지 코드",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "resultMsg",
+              "paramtrDc": "응답 메시지 내용",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "string",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        },
+        {
+          "paramtrNm": "body",
+          "paramtrDc": "body",
+          "arrayYn": "N",
+          "paramtrDefNm": "#/definitions/oper-8-body",
+          "subDefNm": "oper-8-body",
+          "paramtrTy": "object",
+          "paramtrDivision": "필수",
+          "ck": true,
+          "subParam": [
+            {
+              "paramtrNm": "items",
+              "paramtrDc": "목록",
+              "arrayYn": "Y",
+              "paramtrDefNm": "#/definitions/oper-8-items",
+              "subDefNm": "oper-8-items",
+              "paramtrTy": "object",
+              "paramtrDivision": "필수",
+              "ck": true,
+              "subParam": [
+                {
+                  "paramtrNm": "item",
+                  "paramtrDc": "oper-8-item 항목태그",
+                  "arrayYn": "N",
+                  "paramtrDefNm": "#/definitions/oper-8-item",
+                  "subDefNm": "oper-8-item",
+                  "paramtrTy": "object",
+                  "paramtrDivision": "필수",
+                  "ck": true,
+                  "subParam": [
+                    {
+                      "paramtrNm": "expctPrcsBodAvgEfcncVl",
+                      "paramtrDc": "예상처리생물학적산소요구량평균효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "decrFcltKndNm",
+                      "paramtrDc": "저감시설 종류명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "wtstNm",
+                      "paramtrDc": "수계명",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "string",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "expctPrcsSpnsMaxEfcncVl",
+                      "paramtrDc": "예상처리부유물질최대효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "expctPrcsSpnsMinEfcncVl",
+                      "paramtrDc": "예상처리부유물질최소효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "expctPrcsSpnsAvgEfcncVl",
+                      "paramtrDc": "예상처리부유물질평균효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "expctPrcsBodMaxEfcncVl",
+                      "paramtrDc": "예상처리생물학적산소요구량최대효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    },
+                    {
+                      "paramtrNm": "expctPrcsBodMinEfcncVl",
+                      "paramtrDc": "예상처리생물학적산소요구량최소효율값",
+                      "arrayYn": "N",
+                      "paramtrDefNm": "",
+                      "paramtrTy": "number",
+                      "paramtrDivision": "옵션",
+                      "ck": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paramtrNm": "totalCount",
+              "paramtrDc": "응답 결과 수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "pageNo",
+              "paramtrDc": "페이지 번호",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            },
+            {
+              "paramtrNm": "numOfRows",
+              "paramtrDc": "한 페이지 결과수",
+              "arrayYn": "N",
+              "paramtrDefNm": "",
+              "paramtrTy": "number",
+              "paramtrDivision": "필수",
+              "ck": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

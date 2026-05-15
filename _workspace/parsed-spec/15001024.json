@@ -1,0 +1,218 @@
+{
+  "id": "15001024",
+  "title": "대구광역시_수질정보 조회 서비스",
+  "org_nm": "대구광역시",
+  "list_type": "OPEN API",
+  "page_url": "https://www.data.go.kr/data/15001024/openapi.do",
+  "source": "html-parsed",
+  "endpoints": [
+    "http://www.dgwater.go.kr/api/openData/WtrQuality"
+  ],
+  "meta": {
+    "분류체계": "환경 - 상하수도·수질",
+    "제공기관": "대구광역시",
+    "관리부서명": "상수도사업본부 정보통신과",
+    "관리부서 전화번호": "var telNo = \"0536702168\"; if (telNo !== null && telNo !== \"null\" && telNo !== \"nullnullnull\") { $(\"#telNo\").text(telNo.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, \"$1-$2-$3\")); }",
+    "API 유형": "REST",
+    "데이터포맷": "JSON",
+    "활용신청": "251",
+    "키워드": "대구,상수도,수질,수질통계,수질측정정보",
+    "등록일": "2014-05-15",
+    "수정일": "2025-12-31",
+    "비용부과유무": "무료",
+    "신청가능 트래픽": "개발계정 : 1,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽 증가 가능",
+    "업데이트 주기": "실시간",
+    "심의유형": "개발단계 : 자동승인 / 운영단계 : 자동승인",
+    "공간범위": "",
+    "시간범위": "",
+    "이용허락범위": "제3자 권리 포함 : 저작권 표시 공공저작물 : 출처표시 (제 1유형)",
+    "참고문서": "대구광역시상수도사업본부 OpenAPI 활용 가이드_수질정보 조회 서비스.docx"
+  },
+  "operations": [
+    {
+      "name": "수질통계정보 조회를 제공하는 서비스",
+      "parameters": [
+        {
+          "ko": "년도",
+          "name": "searchDate",
+          "size": "4",
+          "required": "optional",
+          "sample": "2025",
+          "desc": "년도"
+        },
+        {
+          "ko": "인증키",
+          "name": "serviceKey",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "포털에서 받은 인증키"
+        }
+      ],
+      "response": [
+        {
+          "ko": "결과정보",
+          "name": "rsMsg",
+          "size": "100",
+          "required": "optional",
+          "sample": "",
+          "desc": "응답 상태 정보"
+        },
+        {
+          "ko": "결과코드",
+          "name": "statusCode",
+          "size": "2",
+          "required": "optional",
+          "sample": "S",
+          "desc": "처리 결과 코드(S:성공)"
+        },
+        {
+          "ko": "결과메시지",
+          "name": "message",
+          "size": "50",
+          "required": "optional",
+          "sample": "",
+          "desc": "응답 메시지"
+        },
+        {
+          "ko": "항목구분",
+          "name": "header",
+          "size": "50",
+          "required": "optional",
+          "sample": "정수장, 항목 등",
+          "desc": "컬럼명 배열"
+        },
+        {
+          "ko": "목록",
+          "name": "list",
+          "size": "50",
+          "required": "optional",
+          "sample": "",
+          "desc": "조회 결과 목록"
+        },
+        {
+          "ko": "정수장명",
+          "name": "name",
+          "size": "10",
+          "required": "optional",
+          "sample": "매곡",
+          "desc": "정수장명"
+        },
+        {
+          "ko": "구분",
+          "name": "codenm",
+          "size": "10",
+          "required": "optional",
+          "sample": "정수지 1차",
+          "desc": "구분"
+        },
+        {
+          "ko": "항목",
+          "name": "type",
+          "size": "10",
+          "required": "optional",
+          "sample": "탁도",
+          "desc": "항목"
+        },
+        {
+          "ko": "1월 데이터",
+          "name": "m1",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 1월 데이터"
+        },
+        {
+          "ko": "2월 데이터",
+          "name": "m2",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 2월 데이터"
+        },
+        {
+          "ko": "3월 데이터",
+          "name": "m3",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 3월 데이터"
+        },
+        {
+          "ko": "4월 데이터",
+          "name": "m4",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 4월 데이터"
+        },
+        {
+          "ko": "5월 데이터",
+          "name": "m5",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 5월 데이터"
+        },
+        {
+          "ko": "6월 데이터",
+          "name": "m6",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 6월 데이터"
+        },
+        {
+          "ko": "7월 데이터",
+          "name": "m7",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 7월 데이터"
+        },
+        {
+          "ko": "8월 데이터",
+          "name": "m8",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 8월 데이터"
+        },
+        {
+          "ko": "9월 데이터",
+          "name": "m9",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 9월 데이터"
+        },
+        {
+          "ko": "10월 데이터",
+          "name": "m10",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 10월 데이터"
+        },
+        {
+          "ko": "11월 데이터",
+          "name": "m11",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 11월 데이터"
+        },
+        {
+          "ko": "12월 데이터",
+          "name": "m12",
+          "size": "10",
+          "required": "optional",
+          "sample": "0.05",
+          "desc": "정수장 및 항목에 따른 12월 데이터"
+        }
+      ],
+      "endpoint": "http://www.dgwater.go.kr/api/openData/WtrQuality"
+    }
+  ],
+  "attachments": []
+}
